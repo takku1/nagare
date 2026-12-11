@@ -1,0 +1,180 @@
+{"arm": "A2", "seed": 100, "test": "swap", "cond": "intact_A", "follow_A": 0.7860000133514404, "follow_B": 0.0010000000474974513}
+{"arm": "A2", "seed": 100, "test": "swap", "cond": "identity", "follow_A": 0.640999972820282, "follow_B": 0.024000000208616257}
+{"arm": "A2", "seed": 100, "test": "swap", "cond": "swap_I", "follow_A": 0.3869999945163727, "follow_B": 0.08299999684095383}
+{"arm": "A2", "seed": 100, "test": "swap", "cond": "swap_I_zero_z", "follow_A": 0.4620000123977661, "follow_B": 0.06400000303983688}
+{"arm": "A2", "seed": 100, "test": "swap", "cond": "no_I", "follow_A": 0.2980000078678131, "follow_B": 0.07800000160932541}
+{"arm": "A2", "seed": 100, "test": "swap", "cond": "full_S_from_B", "follow_A": 0.0020000000949949026, "follow_B": 0.8050000071525574}
+{"arm": "A2", "seed": 100, "test": "rowspace", "cos": 0.27964924027522403, "cos_shuffled": 0.18355439840156274, "I_norm": 6.584469795227051, "S_norm": 8.66916275024414}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 0, "q": 0.0}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 1, "q": 0.0}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 2, "q": 0.0194260161370039}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 3, "q": 0.3234213888645172}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 4, "q": 0.05713540315628052}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 5, "q": 0.6200016140937805}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 6, "q": 1.4658470153808594}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 7, "q": 1.2489475011825562}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 8, "q": 1.2589561939239502}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 9, "q": 2.1597466468811035}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 10, "q": 2.832695245742798}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 11, "q": 3.424014091491699}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 12, "q": 3.9183475971221924}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 13, "q": 4.4678425788879395}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 14, "q": 4.938603401184082}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 15, "q": 5.160516738891602}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 16, "q": 5.45852518081665}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 17, "q": 5.6891279220581055}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 18, "q": 5.729910373687744}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 19, "q": 5.79536247253418}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 20, "q": 5.918147563934326}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 21, "q": 5.947171211242676}
+{"arm": "A2", "seed": 100, "test": "recall_fraction", "t": 22, "q": 1.2808350324630737}
+{"arm": "A2", "seed": 101, "test": "swap", "cond": "intact_A", "follow_A": 0.6890000104904175, "follow_B": 0.0}
+{"arm": "A2", "seed": 101, "test": "swap", "cond": "identity", "follow_A": 0.6690000295639038, "follow_B": 0.0}
+{"arm": "A2", "seed": 101, "test": "swap", "cond": "swap_I", "follow_A": 0.5130000114440918, "follow_B": 0.01600000075995922}
+{"arm": "A2", "seed": 101, "test": "swap", "cond": "swap_I_zero_z", "follow_A": 0.5580000281333923, "follow_B": 0.0020000000949949026}
+{"arm": "A2", "seed": 101, "test": "swap", "cond": "no_I", "follow_A": 0.40799999237060547, "follow_B": 0.028999999165534973}
+{"arm": "A2", "seed": 101, "test": "swap", "cond": "full_S_from_B", "follow_A": 0.0, "follow_B": 0.6909999847412109}
+{"arm": "A2", "seed": 101, "test": "rowspace", "cos": 0.3089342237512271, "cos_shuffled": 0.24939989608402052, "I_norm": 5.657728672027588, "S_norm": 7.967025279998779}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 0, "q": 0.0}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 1, "q": 0.0}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 2, "q": 0.028828095644712448}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 3, "q": 0.41456761956214905}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 4, "q": 0.051789749413728714}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 5, "q": 0.6468828320503235}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 6, "q": 1.0601783990859985}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 7, "q": 0.6118191480636597}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 8, "q": 1.7773981094360352}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 9, "q": 3.634819746017456}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 10, "q": 3.666550874710083}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 11, "q": 4.137607097625732}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 12, "q": 4.156154632568359}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 13, "q": 4.329322814941406}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 14, "q": 4.34047269821167}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 15, "q": 4.436470031738281}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 16, "q": 4.53428316116333}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 17, "q": 4.5918378829956055}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 18, "q": 4.606307506561279}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 19, "q": 4.677104949951172}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 20, "q": 4.724001884460449}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 21, "q": 4.777748107910156}
+{"arm": "A2", "seed": 101, "test": "recall_fraction", "t": 22, "q": 1.0266118049621582}
+{"arm": "A2", "seed": 102, "test": "swap", "cond": "intact_A", "follow_A": 0.7089999914169312, "follow_B": 0.0}
+{"arm": "A2", "seed": 102, "test": "swap", "cond": "identity", "follow_A": 0.6579999923706055, "follow_B": 0.0020000000949949026}
+{"arm": "A2", "seed": 102, "test": "swap", "cond": "swap_I", "follow_A": 0.5090000033378601, "follow_B": 0.017000000923871994}
+{"arm": "A2", "seed": 102, "test": "swap", "cond": "swap_I_zero_z", "follow_A": 0.5509999990463257, "follow_B": 0.00800000037997961}
+{"arm": "A2", "seed": 102, "test": "swap", "cond": "no_I", "follow_A": 0.43299999833106995, "follow_B": 0.02500000037252903}
+{"arm": "A2", "seed": 102, "test": "swap", "cond": "full_S_from_B", "follow_A": 0.0010000000474974513, "follow_B": 0.7229999899864197}
+{"arm": "A2", "seed": 102, "test": "rowspace", "cos": 0.3191512086056173, "cos_shuffled": 0.22881913999134365, "I_norm": 5.500771522521973, "S_norm": 7.893601417541504}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 0, "q": 0.0}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 1, "q": 0.0}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 2, "q": 0.027719538658857346}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 3, "q": 0.3729414641857147}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 4, "q": 0.06625120341777802}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 5, "q": 0.6555243134498596}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 6, "q": 1.152777075767517}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 7, "q": 0.6941999793052673}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 8, "q": 1.2705265283584595}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 9, "q": 2.2375147342681885}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 10, "q": 2.7354214191436768}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 11, "q": 3.2793173789978027}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 12, "q": 3.566627025604248}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 13, "q": 3.7476229667663574}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 14, "q": 3.838336944580078}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 15, "q": 3.904798746109009}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 16, "q": 3.9603734016418457}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 17, "q": 4.005644798278809}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 18, "q": 4.023785591125488}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 19, "q": 4.091470718383789}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 20, "q": 4.166726589202881}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 21, "q": 4.133831977844238}
+{"arm": "A2", "seed": 102, "test": "recall_fraction", "t": 22, "q": 0.8821996450424194}
+{"arm": "A3s", "seed": 100, "test": "swap", "cond": "intact_A", "follow_A": 0.5220000147819519, "follow_B": 0.0}
+{"arm": "A3s", "seed": 100, "test": "swap", "cond": "identity", "follow_A": 0.5270000100135803, "follow_B": 0.0}
+{"arm": "A3s", "seed": 100, "test": "swap", "cond": "swap_I", "follow_A": 0.6060000061988831, "follow_B": 0.0010000000474974513}
+{"arm": "A3s", "seed": 100, "test": "swap", "cond": "swap_I_zero_z", "follow_A": 0.6629999876022339, "follow_B": 0.0}
+{"arm": "A3s", "seed": 100, "test": "swap", "cond": "no_I", "follow_A": 0.47200000286102295, "follow_B": 0.006000000052154064}
+{"arm": "A3s", "seed": 100, "test": "swap", "cond": "full_S_from_B", "follow_A": 0.0, "follow_B": 0.515999972820282}
+{"arm": "A3s", "seed": 100, "test": "rowspace", "cos": 0.2787186883440396, "cos_shuffled": 0.22435378008832535, "I_norm": 2.297136068344116, "S_norm": 5.208751678466797}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 0, "q": 0.0}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 1, "q": 0.0}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 2, "q": 0.01921343430876732}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 3, "q": 0.18271692097187042}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 4, "q": 0.03451995551586151}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 5, "q": 0.4883953928947449}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 6, "q": 1.1375811100006104}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 7, "q": 1.396721601486206}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 8, "q": 1.2330445051193237}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 9, "q": 1.0548474788665771}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 10, "q": 1.0608021020889282}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 11, "q": 1.1653698682785034}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 12, "q": 1.2513498067855835}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 13, "q": 1.3060554265975952}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 14, "q": 1.3240747451782227}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 15, "q": 1.360733985900879}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 16, "q": 1.348836064338684}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 17, "q": 1.3817232847213745}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 18, "q": 1.4080082178115845}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 19, "q": 1.4796273708343506}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 20, "q": 1.5266505479812622}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 21, "q": 1.562601923942566}
+{"arm": "A3s", "seed": 100, "test": "recall_fraction", "t": 22, "q": 0.3036440908908844}
+{"arm": "A3s", "seed": 101, "test": "swap", "cond": "intact_A", "follow_A": 0.49300000071525574, "follow_B": 0.0}
+{"arm": "A3s", "seed": 101, "test": "swap", "cond": "identity", "follow_A": 0.49300000071525574, "follow_B": 0.0}
+{"arm": "A3s", "seed": 101, "test": "swap", "cond": "swap_I", "follow_A": 0.6100000143051147, "follow_B": 0.0}
+{"arm": "A3s", "seed": 101, "test": "swap", "cond": "swap_I_zero_z", "follow_A": 0.6830000281333923, "follow_B": 0.0}
+{"arm": "A3s", "seed": 101, "test": "swap", "cond": "no_I", "follow_A": 0.46700000762939453, "follow_B": 0.004999999888241291}
+{"arm": "A3s", "seed": 101, "test": "swap", "cond": "full_S_from_B", "follow_A": 0.0, "follow_B": 0.49399998784065247}
+{"arm": "A3s", "seed": 101, "test": "rowspace", "cos": 0.43390335847934086, "cos_shuffled": 0.3927912292753657, "I_norm": 2.5838732719421387, "S_norm": 5.647542476654053}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 0, "q": 0.0}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 1, "q": 0.0}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 2, "q": 0.009473918937146664}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 3, "q": 0.18204382061958313}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 4, "q": 0.01664055325090885}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 5, "q": 0.42919981479644775}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 6, "q": 0.8920174837112427}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 7, "q": 1.103898525238037}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 8, "q": 1.1036031246185303}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 9, "q": 1.1212002038955688}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 10, "q": 1.2622275352478027}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 11, "q": 1.4005991220474243}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 12, "q": 1.502919316291809}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 13, "q": 1.5706701278686523}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 14, "q": 1.6551156044006348}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 15, "q": 1.7015219926834106}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 16, "q": 1.7600300312042236}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 17, "q": 1.7887762784957886}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 18, "q": 1.85927152633667}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 19, "q": 1.8677465915679932}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 20, "q": 1.9129055738449097}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 21, "q": 1.9277242422103882}
+{"arm": "A3s", "seed": 101, "test": "recall_fraction", "t": 22, "q": 0.4446428120136261}
+{"arm": "A3s", "seed": 102, "test": "swap", "cond": "intact_A", "follow_A": 0.4959999918937683, "follow_B": 0.0}
+{"arm": "A3s", "seed": 102, "test": "swap", "cond": "identity", "follow_A": 0.4869999885559082, "follow_B": 0.0}
+{"arm": "A3s", "seed": 102, "test": "swap", "cond": "swap_I", "follow_A": 0.5979999899864197, "follow_B": 0.0010000000474974513}
+{"arm": "A3s", "seed": 102, "test": "swap", "cond": "swap_I_zero_z", "follow_A": 0.6190000176429749, "follow_B": 0.0}
+{"arm": "A3s", "seed": 102, "test": "swap", "cond": "no_I", "follow_A": 0.4790000021457672, "follow_B": 0.004000000189989805}
+{"arm": "A3s", "seed": 102, "test": "swap", "cond": "full_S_from_B", "follow_A": 0.0, "follow_B": 0.5070000290870667}
+{"arm": "A3s", "seed": 102, "test": "rowspace", "cos": 0.2869185230935303, "cos_shuffled": 0.2680078886604557, "I_norm": 1.9658628702163696, "S_norm": 4.690773963928223}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 0, "q": 0.0}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 1, "q": 0.0}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 2, "q": 0.011683144606649876}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 3, "q": 0.17892827093601227}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 4, "q": 0.01446333434432745}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 5, "q": 0.32661113142967224}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 6, "q": 1.053670048713684}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 7, "q": 1.2347854375839233}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 8, "q": 1.0525109767913818}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 9, "q": 1.1122477054595947}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 10, "q": 1.1694086790084839}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 11, "q": 1.2732086181640625}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 12, "q": 1.3593679666519165}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 13, "q": 1.4378671646118164}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 14, "q": 1.5000696182250977}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 15, "q": 1.5338985919952393}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 16, "q": 1.597090244293213}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 17, "q": 1.6042163372039795}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 18, "q": 1.6843467950820923}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 19, "q": 1.6742770671844482}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 20, "q": 1.674482822418213}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 21, "q": 1.7078944444656372}
+{"arm": "A3s", "seed": 102, "test": "recall_fraction", "t": 22, "q": 0.3314722776412964}

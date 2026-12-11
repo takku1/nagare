@@ -1,0 +1,24 @@
+{"arm": "A2", "seed": 100, "bg4": 1.0, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "acc_settled": 0.109375, "step_change": 0.013322361744940281, "rho_mean": 0.9296216554939747, "rho_max": 1.0893610715866089, "frac_contracting": 0.78125}
+{"arm": "A2", "seed": 100, "bg4": 1.0, "probe": "basin", "r": 0.1, "return_rate": 0.84375}
+{"arm": "A2", "seed": 100, "bg4": 1.0, "probe": "basin", "r": 0.3, "return_rate": 0.84375}
+{"arm": "A2", "seed": 100, "bg4": 1.0, "probe": "basin", "r": 1.0, "return_rate": 0.84375}
+{"arm": "A2", "seed": 101, "bg4": 1.0, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "acc_settled": 0.390625, "step_change": 0.009283897466957569, "rho_mean": 0.9036875851452351, "rho_max": 1.0036838054656982, "frac_contracting": 0.96875}
+{"arm": "A2", "seed": 101, "bg4": 1.0, "probe": "basin", "r": 0.1, "return_rate": 0.890625}
+{"arm": "A2", "seed": 101, "bg4": 1.0, "probe": "basin", "r": 0.3, "return_rate": 0.90625}
+{"arm": "A2", "seed": 101, "bg4": 1.0, "probe": "basin", "r": 1.0, "return_rate": 0.90625}
+{"arm": "A2", "seed": 102, "bg4": 1.0, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "acc_settled": 0.1875, "step_change": 0.017967237159609795, "rho_mean": 0.9330538418143988, "rho_max": 1.0488457679748535, "frac_contracting": 0.8125}
+{"arm": "A2", "seed": 102, "bg4": 1.0, "probe": "basin", "r": 0.1, "return_rate": 0.921875}
+{"arm": "A2", "seed": 102, "bg4": 1.0, "probe": "basin", "r": 0.3, "return_rate": 0.90625}
+{"arm": "A2", "seed": 102, "bg4": 1.0, "probe": "basin", "r": 1.0, "return_rate": 0.84375}
+{"arm": "A2lin", "seed": 100, "bg4": 1.0, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "acc_settled": 0.265625, "step_change": 780.1248168945312, "rho_mean": 1.2155429981648922, "rho_max": 1.3043410778045654, "frac_contracting": 0.0}
+{"arm": "A2lin", "seed": 100, "bg4": 1.0, "probe": "basin", "r": 0.1, "return_rate": 0.859375}
+{"arm": "A2lin", "seed": 100, "bg4": 1.0, "probe": "basin", "r": 0.3, "return_rate": 0.84375}
+{"arm": "A2lin", "seed": 100, "bg4": 1.0, "probe": "basin", "r": 1.0, "return_rate": 0.84375}
+{"arm": "A2lin", "seed": 101, "bg4": 1.0, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "acc_settled": 0.125, "step_change": 2237.07421875, "rho_mean": 1.2214681766927242, "rho_max": 1.3373973369598389, "frac_contracting": 0.0}
+{"arm": "A2lin", "seed": 101, "bg4": 1.0, "probe": "basin", "r": 0.1, "return_rate": 0.859375}
+{"arm": "A2lin", "seed": 101, "bg4": 1.0, "probe": "basin", "r": 0.3, "return_rate": 0.828125}
+{"arm": "A2lin", "seed": 101, "bg4": 1.0, "probe": "basin", "r": 1.0, "return_rate": 0.84375}
+{"arm": "A2lin", "seed": 102, "bg4": 1.0, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "acc_settled": 0.296875, "step_change": 234.12225341796875, "rho_mean": 1.1733673550188541, "rho_max": 1.2973350286483765, "frac_contracting": 0.0}
+{"arm": "A2lin", "seed": 102, "bg4": 1.0, "probe": "basin", "r": 0.1, "return_rate": 0.765625}
+{"arm": "A2lin", "seed": 102, "bg4": 1.0, "probe": "basin", "r": 0.3, "return_rate": 0.765625}
+{"arm": "A2lin", "seed": 102, "bg4": 1.0, "probe": "basin", "r": 1.0, "return_rate": 0.734375}

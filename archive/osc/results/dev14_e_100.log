@@ -1,0 +1,3 @@
+100 compose2_opkey GX14q0 0.003 acc=0.999 15s
+100 transform20 GX14q0 0.003 acc=1.000 47s
+100 transform_perm20 GX14q0 0.003 acc=1.000 58s

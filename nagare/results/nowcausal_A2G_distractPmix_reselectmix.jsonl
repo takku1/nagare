@@ -1,0 +1,270 @@
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "slot", "P": 2, "a_old": 0.2344588339328766, "b_new": 0.39678922295570374, "eta_eff_mean": 0.10019579529762268, "rho_window": 0.3228321671485901}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "base", "correct": 0.3310000002384186, "stale": 0.31200000643730164}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "read_off", "correct": 0.33000001311302185, "stale": 0.28299999237060547}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "write_off", "correct": 0.1120000034570694, "stale": 0.8579999804496765}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "noread_target", "correct": 0.3310000002384186, "stale": 0.31200000643730164}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "clear", "correct": 0.3700000047683716, "stale": 0.17100000381469727}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "transplant_new", "correct": 0.7649999856948853, "stale": 0.1860000044107437}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "transplant_old", "correct": 0.11299999803304672, "stale": 0.843999981880188}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "gate_read", "correct": 0.31200000643730164, "stale": 0.2800000011920929}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 2, "mode": "release", "correct": 0.34200000762939453, "stale": 0.24799999594688416}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 2, "beta": 0.0, "reselect": 0.2919999957084656, "stale": 0.23000000417232513, "hold": 0.7829999923706055}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 2, "beta": 0.5, "reselect": 0.31700000166893005, "stale": 0.28299999237060547, "hold": 0.8690000176429749}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 2, "beta": 1.0, "reselect": 0.3310000002384186, "stale": 0.31200000643730164, "hold": 0.8870000243186951}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 2, "beta": 2.0, "reselect": 0.2849999964237213, "stale": 0.2930000126361847, "hold": 0.7839999794960022}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 2, "beta": 4.0, "reselect": 0.20000000298023224, "stale": 0.2329999953508377, "hold": 0.43799999356269836}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "slot", "P": 3, "a_old": 0.21312643587589264, "b_new": 0.4282059371471405, "eta_eff_mean": 0.10019579529762268, "rho_window": 0.3228321671485901}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "base", "correct": 0.2590000033378601, "stale": 0.22599999606609344}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "read_off", "correct": 0.26499998569488525, "stale": 0.20900000631809235}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "write_off", "correct": 0.11699999868869781, "stale": 0.6990000009536743}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "noread_target", "correct": 0.26100000739097595, "stale": 0.22499999403953552}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "clear", "correct": 0.2720000147819519, "stale": 0.1550000011920929}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "transplant_new", "correct": 0.5910000205039978, "stale": 0.20499999821186066}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "transplant_old", "correct": 0.12999999523162842, "stale": 0.6800000071525574}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "gate_read", "correct": 0.25600001215934753, "stale": 0.21699999272823334}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 3, "mode": "release", "correct": 0.27799999713897705, "stale": 0.17599999904632568}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 3, "beta": 0.0, "reselect": 0.2409999966621399, "stale": 0.17399999499320984, "hold": 0.6179999709129333}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 3, "beta": 0.5, "reselect": 0.26100000739097595, "stale": 0.20399999618530273, "hold": 0.7020000219345093}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 3, "beta": 1.0, "reselect": 0.2590000033378601, "stale": 0.22599999606609344, "hold": 0.7419999837875366}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 3, "beta": 2.0, "reselect": 0.21899999678134918, "stale": 0.2290000021457672, "hold": 0.6420000195503235}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 3, "beta": 4.0, "reselect": 0.16099999845027924, "stale": 0.18700000643730164, "hold": 0.40799999237060547}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "slot", "P": 4, "a_old": 0.1904892921447754, "b_new": 0.4631292223930359, "eta_eff_mean": 0.10019579529762268, "rho_window": 0.3228321671485901}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "base", "correct": 0.20499999821186066, "stale": 0.20000000298023224}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "read_off", "correct": 0.1889999955892563, "stale": 0.1889999955892563}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "write_off", "correct": 0.11100000143051147, "stale": 0.5509999990463257}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "noread_target", "correct": 0.20499999821186066, "stale": 0.20000000298023224}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "clear", "correct": 0.24300000071525574, "stale": 0.1289999932050705}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "transplant_new", "correct": 0.4830000102519989, "stale": 0.18299999833106995}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "transplant_old", "correct": 0.14100000262260437, "stale": 0.5509999990463257}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "gate_read", "correct": 0.210999995470047, "stale": 0.1940000057220459}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "causal", "P": 4, "mode": "release", "correct": 0.2240000069141388, "stale": 0.16599999368190765}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 4, "beta": 0.0, "reselect": 0.1889999955892563, "stale": 0.16500000655651093, "hold": 0.5120000243186951}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 4, "beta": 0.5, "reselect": 0.19200000166893005, "stale": 0.19200000166893005, "hold": 0.5820000171661377}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 4, "beta": 1.0, "reselect": 0.20499999821186066, "stale": 0.20000000298023224, "hold": 0.6019999980926514}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 4, "beta": 2.0, "reselect": 0.20100000500679016, "stale": 0.19599999487400055, "hold": 0.5419999957084656}
+{"arm": "A2G", "task": "distractPmix", "seed": 100, "probe": "beta", "P": 4, "beta": 4.0, "reselect": 0.16699999570846558, "stale": 0.1550000011920929, "hold": 0.3269999921321869}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "slot", "P": 2, "a_old": 0.13958466053009033, "b_new": 0.4701137840747833, "eta_eff_mean": 0.09940508008003235, "rho_window": 0.3298145532608032}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "base", "correct": 0.24699999392032623, "stale": 0.23899999260902405}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "read_off", "correct": 0.25, "stale": 0.24500000476837158}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "write_off", "correct": 0.22200000286102295, "stale": 0.5910000205039978}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "noread_target", "correct": 0.2460000067949295, "stale": 0.23999999463558197}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "clear", "correct": 0.25699999928474426, "stale": 0.16500000655651093}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "transplant_new", "correct": 0.49799999594688416, "stale": 0.2720000147819519}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "transplant_old", "correct": 0.22300000488758087, "stale": 0.5759999752044678}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "gate_read", "correct": 0.2409999966621399, "stale": 0.2370000034570694}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 2, "mode": "release", "correct": 0.22100000083446503, "stale": 0.20399999618530273}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 2, "beta": 0.0, "reselect": 0.20200000703334808, "stale": 0.18400000035762787, "hold": 0.4050000011920929}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 2, "beta": 0.5, "reselect": 0.21799999475479126, "stale": 0.2240000069141388, "hold": 0.5370000004768372}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 2, "beta": 1.0, "reselect": 0.24699999392032623, "stale": 0.23899999260902405, "hold": 0.5830000042915344}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 2, "beta": 2.0, "reselect": 0.25600001215934753, "stale": 0.2540000081062317, "hold": 0.5109999775886536}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 2, "beta": 4.0, "reselect": 0.18700000643730164, "stale": 0.19599999487400055, "hold": 0.23800000548362732}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "slot", "P": 3, "a_old": 0.17998257279396057, "b_new": 0.47514820098876953, "eta_eff_mean": 0.09940508008003235, "rho_window": 0.3298145532608032}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "base", "correct": 0.25200000405311584, "stale": 0.20999999344348907}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "read_off", "correct": 0.2280000001192093, "stale": 0.2070000022649765}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "write_off", "correct": 0.18799999356269836, "stale": 0.39899998903274536}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "noread_target", "correct": 0.25099998712539673, "stale": 0.210999995470047}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "clear", "correct": 0.24500000476837158, "stale": 0.16500000655651093}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "transplant_new", "correct": 0.37400001287460327, "stale": 0.23899999260902405}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "transplant_old", "correct": 0.20399999618530273, "stale": 0.4090000092983246}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "gate_read", "correct": 0.2329999953508377, "stale": 0.20600000023841858}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 3, "mode": "release", "correct": 0.22200000286102295, "stale": 0.19499999284744263}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 3, "beta": 0.0, "reselect": 0.22100000083446503, "stale": 0.16500000655651093, "hold": 0.32499998807907104}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 3, "beta": 0.5, "reselect": 0.2280000001192093, "stale": 0.20800000429153442, "hold": 0.4020000100135803}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 3, "beta": 1.0, "reselect": 0.25200000405311584, "stale": 0.20999999344348907, "hold": 0.43799999356269836}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 3, "beta": 2.0, "reselect": 0.23199999332427979, "stale": 0.20499999821186066, "hold": 0.3930000066757202}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 3, "beta": 4.0, "reselect": 0.18700000643730164, "stale": 0.15700000524520874, "hold": 0.20200000703334808}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "slot", "P": 4, "a_old": 0.1788494735956192, "b_new": 0.5134020447731018, "eta_eff_mean": 0.09940508008003235, "rho_window": 0.3298145532608032}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "base", "correct": 0.1889999955892563, "stale": 0.1860000044107437}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "read_off", "correct": 0.1860000044107437, "stale": 0.18700000643730164}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "write_off", "correct": 0.17000000178813934, "stale": 0.3179999887943268}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "noread_target", "correct": 0.1889999955892563, "stale": 0.1860000044107437}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "clear", "correct": 0.1809999942779541, "stale": 0.1550000011920929}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "transplant_new", "correct": 0.28200000524520874, "stale": 0.23100000619888306}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "transplant_old", "correct": 0.16599999368190765, "stale": 0.3269999921321869}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "gate_read", "correct": 0.20200000703334808, "stale": 0.1720000058412552}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "causal", "P": 4, "mode": "release", "correct": 0.18199999630451202, "stale": 0.16899999976158142}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 4, "beta": 0.0, "reselect": 0.1809999942779541, "stale": 0.15199999511241913, "hold": 0.28600001335144043}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 4, "beta": 0.5, "reselect": 0.1850000023841858, "stale": 0.17000000178813934, "hold": 0.33500000834465027}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 4, "beta": 1.0, "reselect": 0.1889999955892563, "stale": 0.1860000044107437, "hold": 0.3409999907016754}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 4, "beta": 2.0, "reselect": 0.1899999976158142, "stale": 0.18299999833106995, "hold": 0.28299999237060547}
+{"arm": "A2G", "task": "distractPmix", "seed": 101, "probe": "beta", "P": 4, "beta": 4.0, "reselect": 0.16200000047683716, "stale": 0.15000000596046448, "hold": 0.17100000381469727}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "slot", "P": 2, "a_old": 0.06492207199335098, "b_new": 0.36744552850723267, "eta_eff_mean": 0.093497134745121, "rho_window": 0.30745765566825867}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "base", "correct": 0.1720000058412552, "stale": 0.164000004529953}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "read_off", "correct": 0.18199999630451202, "stale": 0.16200000047683716}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "write_off", "correct": 0.29600000381469727, "stale": 0.5799999833106995}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "noread_target", "correct": 0.1720000058412552, "stale": 0.164000004529953}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "clear", "correct": 0.1509999930858612, "stale": 0.10499999672174454}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "transplant_new", "correct": 0.49300000071525574, "stale": 0.32899999618530273}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "transplant_old", "correct": 0.28600001335144043, "stale": 0.5360000133514404}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "gate_read", "correct": 0.17299999296665192, "stale": 0.1599999964237213}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 2, "mode": "release", "correct": 0.15299999713897705, "stale": 0.11500000208616257}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 2, "beta": 0.0, "reselect": 0.19499999284744263, "stale": 0.14300000667572021, "hold": 0.5180000066757202}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 2, "beta": 0.5, "reselect": 0.1809999942779541, "stale": 0.16099999845027924, "hold": 0.5630000233650208}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 2, "beta": 1.0, "reselect": 0.1720000058412552, "stale": 0.164000004529953, "hold": 0.578000009059906}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 2, "beta": 2.0, "reselect": 0.17599999904632568, "stale": 0.16500000655651093, "hold": 0.5550000071525574}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 2, "beta": 4.0, "reselect": 0.13500000536441803, "stale": 0.1379999965429306, "hold": 0.3440000116825104}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "slot", "P": 3, "a_old": 0.05154523625969887, "b_new": 0.4147948622703552, "eta_eff_mean": 0.093497134745121, "rho_window": 0.30745765566825867}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "base", "correct": 0.16500000655651093, "stale": 0.14100000262260437}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "read_off", "correct": 0.14499999582767487, "stale": 0.13899999856948853}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "write_off", "correct": 0.2290000021457672, "stale": 0.4050000011920929}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "noread_target", "correct": 0.164000004529953, "stale": 0.1420000046491623}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "clear", "correct": 0.16099999845027924, "stale": 0.1080000028014183}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "transplant_new", "correct": 0.36899998784065247, "stale": 0.25200000405311584}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "transplant_old", "correct": 0.23199999332427979, "stale": 0.40700000524520874}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "gate_read", "correct": 0.1469999998807907, "stale": 0.13500000536441803}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 3, "mode": "release", "correct": 0.1509999930858612, "stale": 0.1379999965429306}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 3, "beta": 0.0, "reselect": 0.15000000596046448, "stale": 0.14100000262260437, "hold": 0.382999986410141}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 3, "beta": 0.5, "reselect": 0.1509999930858612, "stale": 0.14499999582767487, "hold": 0.39899998903274536}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 3, "beta": 1.0, "reselect": 0.16500000655651093, "stale": 0.14100000262260437, "hold": 0.39500001072883606}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 3, "beta": 2.0, "reselect": 0.1720000058412552, "stale": 0.14499999582767487, "hold": 0.3779999911785126}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 3, "beta": 4.0, "reselect": 0.15800000727176666, "stale": 0.14100000262260437, "hold": 0.26899999380111694}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "slot", "P": 4, "a_old": 0.08189104497432709, "b_new": 0.4267585277557373, "eta_eff_mean": 0.093497134745121, "rho_window": 0.30745765566825867}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "base", "correct": 0.17499999701976776, "stale": 0.16099999845027924}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "read_off", "correct": 0.15199999511241913, "stale": 0.14300000667572021}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "write_off", "correct": 0.18000000715255737, "stale": 0.33000001311302185}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "noread_target", "correct": 0.17499999701976776, "stale": 0.16099999845027924}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "clear", "correct": 0.15600000321865082, "stale": 0.12200000137090683}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "transplant_new", "correct": 0.30300000309944153, "stale": 0.2070000022649765}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "transplant_old", "correct": 0.18299999833106995, "stale": 0.34200000762939453}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "gate_read", "correct": 0.16200000047683716, "stale": 0.14100000262260437}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "causal", "P": 4, "mode": "release", "correct": 0.15399999916553497, "stale": 0.11699999868869781}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 4, "beta": 0.0, "reselect": 0.16200000047683716, "stale": 0.14100000262260437, "hold": 0.3310000002384186}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 4, "beta": 0.5, "reselect": 0.164000004529953, "stale": 0.15600000321865082, "hold": 0.34700000286102295}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 4, "beta": 1.0, "reselect": 0.17499999701976776, "stale": 0.16099999845027924, "hold": 0.34200000762939453}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 4, "beta": 2.0, "reselect": 0.1720000058412552, "stale": 0.15299999713897705, "hold": 0.33799999952316284}
+{"arm": "A2G", "task": "distractPmix", "seed": 102, "probe": "beta", "P": 4, "beta": 4.0, "reselect": 0.15199999511241913, "stale": 0.14000000059604645, "hold": 0.23100000619888306}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "slot", "P": 2, "a_old": 0.1787918359041214, "b_new": 0.8385957479476929, "eta_eff_mean": 0.11277840286493301, "rho_window": 0.3664868474006653}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "base", "correct": 0.5260000228881836, "stale": 0.4729999899864197}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "read_off", "correct": 0.49000000953674316, "stale": 0.5049999952316284}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "write_off", "correct": 0.4869999885559082, "stale": 0.5120000243186951}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "noread_target", "correct": 0.5260000228881836, "stale": 0.4729999899864197}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "clear", "correct": 0.503000020980835, "stale": 0.4819999933242798}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "transplant_new", "correct": 0.5350000262260437, "stale": 0.46399998664855957}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "transplant_old", "correct": 0.4830000102519989, "stale": 0.515999972820282}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "gate_read", "correct": 0.527999997138977, "stale": 0.47200000286102295}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 2, "mode": "release", "correct": 0.5350000262260437, "stale": 0.4650000035762787}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 2, "beta": 0.0, "reselect": 0.3009999990463257, "stale": 0.29600000381469727, "hold": 0.31200000643730164}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 2, "beta": 0.5, "reselect": 0.5070000290870667, "stale": 0.4830000102519989, "hold": 0.49900001287460327}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 2, "beta": 1.0, "reselect": 0.5260000228881836, "stale": 0.4729999899864197, "hold": 0.5239999890327454}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 2, "beta": 2.0, "reselect": 0.4869999885559082, "stale": 0.47699999809265137, "hold": 0.5080000162124634}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 2, "beta": 4.0, "reselect": 0.22300000488758087, "stale": 0.24799999594688416, "hold": 0.1889999955892563}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "slot", "P": 3, "a_old": 0.22512973845005035, "b_new": 0.7987534999847412, "eta_eff_mean": 0.11277840286493301, "rho_window": 0.3664868474006653}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "base", "correct": 0.3700000047683716, "stale": 0.3269999921321869}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "read_off", "correct": 0.3440000116825104, "stale": 0.3160000145435333}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "write_off", "correct": 0.3330000042915344, "stale": 0.35199999809265137}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "noread_target", "correct": 0.3709999918937683, "stale": 0.3269999921321869}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "clear", "correct": 0.3490000069141388, "stale": 0.3400000035762787}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "transplant_new", "correct": 0.35899999737739563, "stale": 0.33399999141693115}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "transplant_old", "correct": 0.3240000009536743, "stale": 0.3700000047683716}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "gate_read", "correct": 0.36500000953674316, "stale": 0.335999995470047}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 3, "mode": "release", "correct": 0.3499999940395355, "stale": 0.34299999475479126}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 3, "beta": 0.0, "reselect": 0.2590000033378601, "stale": 0.20600000023841858, "hold": 0.23600000143051147}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 3, "beta": 0.5, "reselect": 0.3580000102519989, "stale": 0.31299999356269836, "hold": 0.3529999852180481}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 3, "beta": 1.0, "reselect": 0.3700000047683716, "stale": 0.3269999921321869, "hold": 0.36399999260902405}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 3, "beta": 2.0, "reselect": 0.3240000009536743, "stale": 0.3089999854564667, "hold": 0.33000001311302185}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 3, "beta": 4.0, "reselect": 0.20000000298023224, "stale": 0.1899999976158142, "hold": 0.1679999977350235}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "slot", "P": 4, "a_old": 0.2344302237033844, "b_new": 0.7932271957397461, "eta_eff_mean": 0.11277840286493301, "rho_window": 0.3664868474006653}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "base", "correct": 0.2540000081062317, "stale": 0.24400000274181366}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "read_off", "correct": 0.22499999403953552, "stale": 0.257999986410141}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "write_off", "correct": 0.24500000476837158, "stale": 0.26100000739097595}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "noread_target", "correct": 0.2540000081062317, "stale": 0.24400000274181366}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "clear", "correct": 0.23999999463558197, "stale": 0.25}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "transplant_new", "correct": 0.25699999928474426, "stale": 0.24400000274181366}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "transplant_old", "correct": 0.2409999966621399, "stale": 0.2549999952316284}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "gate_read", "correct": 0.25600001215934753, "stale": 0.24799999594688416}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "causal", "P": 4, "mode": "release", "correct": 0.2549999952316284, "stale": 0.2370000034570694}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 4, "beta": 0.0, "reselect": 0.16599999368190765, "stale": 0.19699999690055847, "hold": 0.2150000035762787}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 4, "beta": 0.5, "reselect": 0.24500000476837158, "stale": 0.24799999594688416, "hold": 0.2549999952316284}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 4, "beta": 1.0, "reselect": 0.2540000081062317, "stale": 0.24400000274181366, "hold": 0.2639999985694885}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 4, "beta": 2.0, "reselect": 0.2409999966621399, "stale": 0.2160000056028366, "hold": 0.25200000405311584}
+{"arm": "A2G", "task": "reselectmix", "seed": 100, "probe": "beta", "P": 4, "beta": 4.0, "reselect": 0.18799999356269836, "stale": 0.14900000393390656, "hold": 0.15199999511241913}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "slot", "P": 2, "a_old": 0.4216010272502899, "b_new": 0.5841884016990662, "eta_eff_mean": 0.11090129613876343, "rho_window": 0.36780276894569397}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "base", "correct": 0.492000013589859, "stale": 0.5080000162124634}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "read_off", "correct": 0.5040000081062317, "stale": 0.4959999918937683}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "write_off", "correct": 0.4909999966621399, "stale": 0.5090000033378601}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "noread_target", "correct": 0.492000013589859, "stale": 0.5080000162124634}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "clear", "correct": 0.5070000290870667, "stale": 0.4909999966621399}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "transplant_new", "correct": 0.49900001287460327, "stale": 0.5009999871253967}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "transplant_old", "correct": 0.5019999742507935, "stale": 0.49799999594688416}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "gate_read", "correct": 0.4950000047683716, "stale": 0.5049999952316284}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 2, "mode": "release", "correct": 0.5049999952316284, "stale": 0.4950000047683716}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 2, "beta": 0.0, "reselect": 0.34700000286102295, "stale": 0.35499998927116394, "hold": 0.3400000035762787}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 2, "beta": 0.5, "reselect": 0.47200000286102295, "stale": 0.5199999809265137, "hold": 0.49399998784065247}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 2, "beta": 1.0, "reselect": 0.492000013589859, "stale": 0.5080000162124634, "hold": 0.48399999737739563}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 2, "beta": 2.0, "reselect": 0.49399998784065247, "stale": 0.48899999260902405, "hold": 0.5040000081062317}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 2, "beta": 4.0, "reselect": 0.36899998784065247, "stale": 0.3199999928474426, "hold": 0.29100000858306885}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "slot", "P": 3, "a_old": 0.34498217701911926, "b_new": 0.6738393902778625, "eta_eff_mean": 0.11090129613876343, "rho_window": 0.36780276894569397}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "base", "correct": 0.3499999940395355, "stale": 0.30799999833106995}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "read_off", "correct": 0.33399999141693115, "stale": 0.3140000104904175}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "write_off", "correct": 0.3490000069141388, "stale": 0.3100000023841858}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "noread_target", "correct": 0.3499999940395355, "stale": 0.30799999833106995}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "clear", "correct": 0.3370000123977661, "stale": 0.32600000500679016}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "transplant_new", "correct": 0.3529999852180481, "stale": 0.3149999976158142}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "transplant_old", "correct": 0.35600000619888306, "stale": 0.3149999976158142}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "gate_read", "correct": 0.3479999899864197, "stale": 0.3179999887943268}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 3, "mode": "release", "correct": 0.33399999141693115, "stale": 0.3310000002384186}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 3, "beta": 0.0, "reselect": 0.27900001406669617, "stale": 0.26499998569488525, "hold": 0.2759999930858612}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 3, "beta": 0.5, "reselect": 0.33899998664855957, "stale": 0.3190000057220459, "hold": 0.3529999852180481}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 3, "beta": 1.0, "reselect": 0.3499999940395355, "stale": 0.30799999833106995, "hold": 0.35600000619888306}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 3, "beta": 2.0, "reselect": 0.33500000834465027, "stale": 0.3100000023841858, "hold": 0.32899999618530273}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 3, "beta": 4.0, "reselect": 0.2549999952316284, "stale": 0.22599999606609344, "hold": 0.19900000095367432}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "slot", "P": 4, "a_old": 0.31489571928977966, "b_new": 0.712644636631012, "eta_eff_mean": 0.11090129613876343, "rho_window": 0.36780276894569397}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "base", "correct": 0.27000001072883606, "stale": 0.22200000286102295}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "read_off", "correct": 0.2759999930858612, "stale": 0.21400000154972076}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "write_off", "correct": 0.27799999713897705, "stale": 0.22300000488758087}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "noread_target", "correct": 0.27000001072883606, "stale": 0.22200000286102295}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "clear", "correct": 0.23899999260902405, "stale": 0.24300000071525574}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "transplant_new", "correct": 0.2750000059604645, "stale": 0.21799999475479126}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "transplant_old", "correct": 0.2759999930858612, "stale": 0.21899999678134918}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "gate_read", "correct": 0.2759999930858612, "stale": 0.22300000488758087}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "causal", "P": 4, "mode": "release", "correct": 0.25099998712539673, "stale": 0.22599999606609344}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 4, "beta": 0.0, "reselect": 0.23000000417232513, "stale": 0.21899999678134918, "hold": 0.19200000166893005}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 4, "beta": 0.5, "reselect": 0.27300000190734863, "stale": 0.24500000476837158, "hold": 0.23100000619888306}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 4, "beta": 1.0, "reselect": 0.27000001072883606, "stale": 0.22200000286102295, "hold": 0.24699999392032623}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 4, "beta": 2.0, "reselect": 0.2669999897480011, "stale": 0.23199999332427979, "hold": 0.2540000081062317}
+{"arm": "A2G", "task": "reselectmix", "seed": 101, "probe": "beta", "P": 4, "beta": 4.0, "reselect": 0.21400000154972076, "stale": 0.20200000703334808, "hold": 0.15800000727176666}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "slot", "P": 2, "a_old": 0.34699851274490356, "b_new": 0.6605809330940247, "eta_eff_mean": 0.11098304390907288, "rho_window": 0.36531269550323486}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "base", "correct": 0.4880000054836273, "stale": 0.5120000243186951}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "read_off", "correct": 0.4880000054836273, "stale": 0.5090000033378601}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "write_off", "correct": 0.48100000619888306, "stale": 0.5170000195503235}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "noread_target", "correct": 0.4880000054836273, "stale": 0.5120000243186951}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "clear", "correct": 0.5090000033378601, "stale": 0.4869999885559082}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "transplant_new", "correct": 0.4869999885559082, "stale": 0.5130000114440918}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "transplant_old", "correct": 0.49799999594688416, "stale": 0.5019999742507935}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "gate_read", "correct": 0.49300000071525574, "stale": 0.5049999952316284}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 2, "mode": "release", "correct": 0.5059999823570251, "stale": 0.49000000953674316}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 2, "beta": 0.0, "reselect": 0.3319999873638153, "stale": 0.335999995470047, "hold": 0.35600000619888306}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 2, "beta": 0.5, "reselect": 0.4779999852180481, "stale": 0.5130000114440918, "hold": 0.5120000243186951}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 2, "beta": 1.0, "reselect": 0.4880000054836273, "stale": 0.5120000243186951, "hold": 0.5090000033378601}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 2, "beta": 2.0, "reselect": 0.4569999873638153, "stale": 0.49399998784065247, "hold": 0.4779999852180481}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 2, "beta": 4.0, "reselect": 0.2840000092983246, "stale": 0.28299999237060547, "hold": 0.26100000739097595}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "slot", "P": 3, "a_old": 0.37519046664237976, "b_new": 0.6303045749664307, "eta_eff_mean": 0.11098304390907288, "rho_window": 0.36531269550323486}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "base", "correct": 0.30300000309944153, "stale": 0.3540000021457672}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "read_off", "correct": 0.3070000112056732, "stale": 0.33000001311302185}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "write_off", "correct": 0.3019999861717224, "stale": 0.3400000035762787}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "noread_target", "correct": 0.30300000309944153, "stale": 0.3540000021457672}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "clear", "correct": 0.3050000071525574, "stale": 0.33799999952316284}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "transplant_new", "correct": 0.289000004529953, "stale": 0.3619999885559082}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "transplant_old", "correct": 0.2879999876022339, "stale": 0.367000013589859}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "gate_read", "correct": 0.30000001192092896, "stale": 0.3569999933242798}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 3, "mode": "release", "correct": 0.29899999499320984, "stale": 0.3479999899864197}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 3, "beta": 0.0, "reselect": 0.26499998569488525, "stale": 0.2540000081062317, "hold": 0.27000001072883606}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 3, "beta": 0.5, "reselect": 0.3179999887943268, "stale": 0.3310000002384186, "hold": 0.3540000021457672}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 3, "beta": 1.0, "reselect": 0.30300000309944153, "stale": 0.3540000021457672, "hold": 0.34200000762939453}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 3, "beta": 2.0, "reselect": 0.2809999883174896, "stale": 0.2930000126361847, "hold": 0.3050000071525574}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 3, "beta": 4.0, "reselect": 0.1860000044107437, "stale": 0.19200000166893005, "hold": 0.17100000381469727}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "slot", "P": 4, "a_old": 0.252008855342865, "b_new": 0.7579318881034851, "eta_eff_mean": 0.11098304390907288, "rho_window": 0.36531269550323486}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "base", "correct": 0.25999999046325684, "stale": 0.24899999797344208}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "read_off", "correct": 0.26499998569488525, "stale": 0.22300000488758087}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "write_off", "correct": 0.2630000114440918, "stale": 0.24300000071525574}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "noread_target", "correct": 0.26100000739097595, "stale": 0.24899999797344208}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "clear", "correct": 0.26600000262260437, "stale": 0.23899999260902405}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "transplant_new", "correct": 0.2639999985694885, "stale": 0.24400000274181366}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "transplant_old", "correct": 0.26600000262260437, "stale": 0.24199999868869781}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "gate_read", "correct": 0.2669999897480011, "stale": 0.25}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "causal", "P": 4, "mode": "release", "correct": 0.2759999930858612, "stale": 0.2370000034570694}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 4, "beta": 0.0, "reselect": 0.1979999989271164, "stale": 0.22599999606609344, "hold": 0.23499999940395355}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 4, "beta": 0.5, "reselect": 0.2590000033378601, "stale": 0.25099998712539673, "hold": 0.25099998712539673}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 4, "beta": 1.0, "reselect": 0.25999999046325684, "stale": 0.24899999797344208, "hold": 0.2540000081062317}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 4, "beta": 2.0, "reselect": 0.23199999332427979, "stale": 0.22499999403953552, "hold": 0.22499999403953552}
+{"arm": "A2G", "task": "reselectmix", "seed": 102, "probe": "beta", "P": 4, "beta": 4.0, "reselect": 0.15800000727176666, "stale": 0.18700000643730164, "hold": 0.18400000035762787}

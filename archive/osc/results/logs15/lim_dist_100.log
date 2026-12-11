@@ -1,0 +1,10 @@
+100 distract16 GX15s 0.003 34 acc=0.534  47s
+100 distract16 GX15s3 0.003 34 acc=0.516  41s
+100 distract16 GX15sa 0.003 32 acc=0.536  60s
+100 distract16 GX15sa3 0.003 32 acc=0.514  60s
+100 distract16 GX15ra 0.003 32 acc=0.534  63s
+100 distract64 GX15s 0.003 34 acc=0.118  190s
+100 distract64 GX15s3 0.003 34 acc=0.477  188s
+100 distract64 GX15sa 0.003 32 acc=0.126  172s
+100 distract64 GX15sa3 0.003 32 acc=0.135  120s
+100 distract64 GX15ra 0.003 32 acc=0.137  147s

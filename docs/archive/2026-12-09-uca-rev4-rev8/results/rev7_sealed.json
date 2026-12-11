@@ -1,0 +1,168 @@
+{
+  "selected": {
+    "split": {
+      "spec": "split:on",
+      "epochs": 200,
+      "lr": 0.003,
+      "d": 32,
+      "val_mean": 0.686,
+      "val": [
+        0.292,
+        0.775,
+        0.992
+      ],
+      "in": [
+        0.867,
+        1.0,
+        0.992
+      ]
+    },
+    "full": {
+      "spec": "full:off",
+      "epochs": 200,
+      "lr": 0.003,
+      "d": 32,
+      "val_mean": 0.792,
+      "val": [
+        0.742,
+        0.683,
+        0.95
+      ],
+      "in": [
+        0.892,
+        1.0,
+        0.992
+      ]
+    },
+    "mlp": {
+      "epochs": 200,
+      "lr": 0.003,
+      "H": 64,
+      "val_mean": 0.181,
+      "val": [
+        0.325,
+        0.017,
+        0.2
+      ],
+      "in": [
+        1.0,
+        0.975,
+        1.0
+      ]
+    }
+  },
+  "runs": [
+    {
+      "seed": 10,
+      "label_charged_per_task": 594.0,
+      "uniform_s2": 0.0,
+      "uniform_s6": 0.025,
+      "routing_reference_s2": 1.0,
+      "untrained_s2": 0.0,
+      "token_split_comm_s2": 0.8666666666666667,
+      "token_split_comm_s6": 0.8666666666666667,
+      "token_split_shuffled_s2": 0.2916666666666667,
+      "token_split_comm_rotate_s2": 0.8666666666666667,
+      "credit": {
+        "t0": 0.8666666666666667,
+        "out": 0.8666666666666667
+      },
+      "token_split_nocomm_s2": 0.0,
+      "C2_central_relational_s2": 0.8666666666666667,
+      "C1_central_mlp_s2": 0.0,
+      "gru_split_comm_s2": 0.075,
+      "params": {
+        "token": 4625,
+        "C2": 4625,
+        "C1": 7264
+      },
+      "seconds": 556.8
+    },
+    {
+      "seed": 11,
+      "label_charged_per_task": 594.0,
+      "uniform_s2": 0.016666666666666666,
+      "uniform_s6": 0.041666666666666664,
+      "routing_reference_s2": 1.0,
+      "untrained_s2": 0.0,
+      "token_split_comm_s2": 0.6916666666666667,
+      "token_split_comm_s6": 0.6916666666666667,
+      "token_split_shuffled_s2": 0.25,
+      "token_split_comm_rotate_s2": 0.6916666666666667,
+      "credit": {
+        "t0": 0.6916666666666667,
+        "out": 0.6916666666666667
+      },
+      "token_split_nocomm_s2": 0.016666666666666666,
+      "C2_central_relational_s2": 0.8083333333333333,
+      "C1_central_mlp_s2": 0.26666666666666666,
+      "gru_split_comm_s2": 0.03333333333333333,
+      "params": {
+        "token": 4625,
+        "C2": 4625,
+        "C1": 7264
+      },
+      "seconds": 604.0
+    },
+    {
+      "seed": 12,
+      "label_charged_per_task": 594.0,
+      "uniform_s2": 0.041666666666666664,
+      "uniform_s6": 0.058333333333333334,
+      "routing_reference_s2": 1.0,
+      "untrained_s2": 0.0,
+      "token_split_comm_s2": 0.8083333333333333,
+      "token_split_comm_s6": 0.8083333333333333,
+      "token_split_shuffled_s2": 0.3,
+      "token_split_comm_rotate_s2": 0.8083333333333333,
+      "credit": {
+        "t0": 0.8083333333333333,
+        "out": 0.8083333333333333
+      },
+      "token_split_nocomm_s2": 0.08333333333333333,
+      "C2_central_relational_s2": 0.8083333333333333,
+      "C1_central_mlp_s2": 0.016666666666666666,
+      "gru_split_comm_s2": 0.03333333333333333,
+      "params": {
+        "token": 4625,
+        "C2": 4625,
+        "C1": 7264
+      },
+      "seconds": 594.2
+    }
+  ],
+  "verdicts": {
+    "P7-L3": {
+      "per_seed": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    "P7-COMM": {
+      "margins": [
+        0.575,
+        0.44166666666666665,
+        0.5083333333333333
+      ],
+      "pass": true
+    },
+    "P7-DIST": {
+      "per_seed": [
+        "non-inferior",
+        "inferior",
+        "non-inferior"
+      ],
+      "verdict": "mixed"
+    },
+    "P7-ENC": {
+      "margins": [
+        0.7916666666666667,
+        0.6583333333333333,
+        0.775
+      ],
+      "pass": true
+    }
+  }
+}

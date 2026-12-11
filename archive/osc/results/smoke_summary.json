@@ -1,0 +1,96 @@
+{
+  "code_hash": "99ee89c1b9c9d14c93872c5bcb39e0980fa4aa528d08676c0a19c1e5df745486",
+  "target_params": 7256,
+  "sizes": {
+    "C": 48,
+    "A": 39,
+    "B": 48,
+    "D": 40,
+    "E": 37,
+    "F": 37
+  },
+  "steps": 1500,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "gates": {
+    "G1_stable": true,
+    "G2_learnable": false,
+    "G3_parity": true,
+    "G3_by_task": {
+      "delayed_recall": true,
+      "binding": true
+    },
+    "G4_phase_used": true,
+    "G4_drop": 0.8651666690905889,
+    "verdict_worth_full_study": false
+  },
+  "table": {
+    "delayed_recall": {
+      "A": {
+        "acc": 1.0,
+        "acc_phase": NaN,
+        "acc_amp": NaN
+      },
+      "B": {
+        "acc": 1.0,
+        "acc_phase": 0.15449999769528708,
+        "acc_amp": 1.0
+      },
+      "C": {
+        "acc": 1.0,
+        "acc_phase": 0.1348333309094111,
+        "acc_amp": 1.0
+      },
+      "D": {
+        "acc": 1.0,
+        "acc_phase": 0.1653333306312561,
+        "acc_amp": 1.0
+      },
+      "E": {
+        "acc": 1.0,
+        "acc_phase": 0.1568333307902018,
+        "acc_amp": 1.0
+      },
+      "F": {
+        "acc": 1.0,
+        "acc_phase": 0.24949999650319418,
+        "acc_amp": 1.0
+      }
+    },
+    "binding": {
+      "A": {
+        "acc": 0.41449999809265137,
+        "acc_phase": NaN,
+        "acc_amp": NaN
+      },
+      "B": {
+        "acc": 0.41616666316986084,
+        "acc_phase": 0.35349999864896137,
+        "acc_amp": 0.4154999951521556
+      },
+      "C": {
+        "acc": 0.41483333706855774,
+        "acc_phase": 0.3356666664282481,
+        "acc_amp": 0.41333332657814026
+      },
+      "D": {
+        "acc": 0.396833340326945,
+        "acc_phase": 0.37650000055631,
+        "acc_amp": 0.39616666237513226
+      },
+      "E": {
+        "acc": 0.40049999952316284,
+        "acc_phase": 0.367166668176651,
+        "acc_amp": 0.3971666693687439
+      },
+      "F": {
+        "acc": 0.40049999952316284,
+        "acc_phase": 0.36650000015894574,
+        "acc_amp": 0.3893333276112874
+      }
+    }
+  }
+}

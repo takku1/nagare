@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldgn"
+version = "2.1.0"
+description = "LDGN 2.1 Typed Computational Architecture"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["ldgn*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: slow tests that can be skipped with -m 'not slow'"]

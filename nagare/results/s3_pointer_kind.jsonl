@@ -1,0 +1,9 @@
+{"arm": "A2", "seed": 100, "cond": "identity", "follow_A": 0.6570000052452087, "follow_other": 0.23100000619888306}
+{"arm": "A2", "seed": 100, "cond": "swap_I_same_position_other_pairs", "follow_A": 0.3580000102519989, "follow_other": 0.39899998903274536}
+{"arm": "A2", "seed": 100, "cond": "no_I", "follow_A": 0.30000001192092896, "follow_other": 0.32199999690055847}
+{"arm": "A2", "seed": 101, "cond": "identity", "follow_A": 0.6510000228881836, "follow_other": 0.3409999907016754}
+{"arm": "A2", "seed": 101, "cond": "swap_I_same_position_other_pairs", "follow_A": 0.4490000009536743, "follow_other": 0.41999998688697815}
+{"arm": "A2", "seed": 101, "cond": "no_I", "follow_A": 0.3720000088214874, "follow_other": 0.3919999897480011}
+{"arm": "A2", "seed": 102, "cond": "identity", "follow_A": 0.6740000247955322, "follow_other": 0.3100000023841858}
+{"arm": "A2", "seed": 102, "cond": "swap_I_same_position_other_pairs", "follow_A": 0.453000009059906, "follow_other": 0.46299999952316284}
+{"arm": "A2", "seed": 102, "cond": "no_I", "follow_A": 0.4300000071525574, "follow_other": 0.4259999990463257}

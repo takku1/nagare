@@ -1,0 +1,1 @@
+s3 LSTM:64 s101 params 34054 loss 0.000 T64 tok 1.000 seq 1.000 T256 tok 1.000 seq 1.000 T512 tok 1.000 seq 1.000 T1024 tok 1.000 seq 1.000 200s

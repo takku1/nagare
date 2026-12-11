@@ -1,0 +1,1 @@
+s3 N1:128 s100 params 18699 loss 1.756 T64 tok 0.180 seq 0.000 T128 tok 0.176 seq 0.000 T256 tok 0.170 seq 0.000 2274s

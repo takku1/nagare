@@ -1,0 +1,36 @@
+{"arm": "A0", "task": "bg8", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.13300000131130219, "params": 6217, "sec": 15.0, "loss": 2.077925205230713, "pc": 0.0020000000949949026}
+{"arm": "A0", "task": "bg8", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.12999999523162842, "params": 6217, "sec": 14.7, "loss": 2.074481725692749, "pc": 0.0020000000949949026}
+{"arm": "A0", "task": "bg8", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.13600000739097595, "params": 6217, "sec": 15.3, "loss": 2.082843780517578, "pc": 0.0010000000474974513}
+{"arm": "A1", "task": "bg8", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.13099999725818634, "params": 6217, "sec": 36.7, "loss": 2.0751774311065674, "pc": 0.0}
+{"arm": "A1", "task": "bg8", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.14100000262260437, "params": 6217, "sec": 36.5, "loss": 2.0968680381774902, "pc": 0.0}
+{"arm": "A1", "task": "bg8", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.11999999731779099, "params": 6217, "sec": 38.0, "loss": 2.061718463897705, "pc": 0.0}
+{"arm": "A2", "task": "bg8", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "sec": 51.6, "loss": 0.001581398188136518, "pc": 1.0}
+{"arm": "A2", "task": "bg8", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "sec": 46.5, "loss": 0.002043546410277486, "pc": 1.0}
+{"arm": "A2", "task": "bg8", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "sec": 46.7, "loss": 0.0020482875406742096, "pc": 1.0}
+{"arm": "A3s", "task": "bg8", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6224, "sec": 59.1, "loss": 0.0008717357995919883, "pc": 1.0}
+{"arm": "A3s", "task": "bg8", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6224, "sec": 60.0, "loss": 0.0011073581408709288, "pc": 1.0}
+{"arm": "A3s", "task": "bg8", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6224, "sec": 57.5, "loss": 0.0012251908192411065, "pc": 1.0}
+{"arm": "A2", "task": "distract16", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.8130000233650208, "params": 6217, "sec": 61.0, "loss": 0.4317437410354614}
+{"arm": "A2", "task": "distract16", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.6930000185966492, "params": 6217, "sec": 58.7, "loss": 0.6128606200218201}
+{"arm": "A2", "task": "distract16", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.7210000157356262, "params": 6217, "sec": 60.0, "loss": 0.7211042642593384}
+{"arm": "A3s", "task": "distract16", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5149999856948853, "params": 6224, "sec": 75.7, "loss": 0.6906522512435913}
+{"arm": "A3s", "task": "distract16", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5189999938011169, "params": 6224, "sec": 71.2, "loss": 0.8101420998573303}
+{"arm": "A3s", "task": "distract16", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5080000162124634, "params": 6224, "sec": 76.9, "loss": 0.8037349581718445}
+{"arm": "A3h", "task": "distract16", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.6980000138282776, "params": 6224, "sec": 70.1, "loss": 0.5784212946891785}
+{"arm": "A3h", "task": "distract16", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5889999866485596, "params": 6224, "sec": 76.3, "loss": 0.7511493563652039}
+{"arm": "A3h", "task": "distract16", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.7630000114440918, "params": 6224, "sec": 77.5, "loss": 0.698492169380188}
+{"arm": "A3s_perturb", "task": "distract16", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.7900000214576721, "params": 6224, "sec": 75.0, "loss": 0.5184677243232727}
+{"arm": "A3s_perturb", "task": "distract16", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.6110000014305115, "params": 6224, "sec": 74.7, "loss": 0.8188148140907288}
+{"arm": "A3s_perturb", "task": "distract16", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.671999990940094, "params": 6224, "sec": 75.4, "loss": 0.5300031304359436}
+{"arm": "A2", "task": "recall120to240", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "sec": 422.2, "loss": 0.00020277804287616163}
+{"arm": "A2", "task": "recall120to240", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "sec": 456.0, "loss": 0.00022260539117269218}
+{"arm": "A2", "task": "recall120to240", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "sec": 445.4, "loss": 0.0001921407092595473}
+{"arm": "A3s", "task": "recall120to240", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6224, "sec": 579.4, "loss": 0.00013168719306122512}
+{"arm": "A3s", "task": "recall120to240", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6224, "sec": 469.7, "loss": 0.0001465867244405672}
+{"arm": "A3s", "task": "recall120to240", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6224, "sec": 442.7, "loss": 0.00011395356705179438}
+{"arm": "A2", "task": "chain4", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5260000228881836, "params": 6217, "sec": 24.9, "loss": 1.153551459312439}
+{"arm": "A2", "task": "chain4", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5199999809265137, "params": 6217, "sec": 25.0, "loss": 1.0718252658843994}
+{"arm": "A2", "task": "chain4", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.6019999980926514, "params": 6217, "sec": 25.1, "loss": 1.1888060569763184}
+{"arm": "A3s", "task": "chain4", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.5239999890327454, "params": 6224, "sec": 31.8, "loss": 1.162311315536499}
+{"arm": "A3s", "task": "chain4", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.527999997138977, "params": 6224, "sec": 31.7, "loss": 1.042395830154419}
+{"arm": "A3s", "task": "chain4", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.6050000190734863, "params": 6224, "sec": 31.7, "loss": 1.0583528280258179}

@@ -1,0 +1,30 @@
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "train", "loss_first": 1.9998834896087647, "loss_last": 0.0024583924724720417, "sec": 53.58579063415527, "acc": 1.0}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "full_settle40": 0.125, "full_ping": 0.171875, "full_requery": 1.0, "acc_settled": 0.171875, "step_change": 0.01145838387310505, "rho_mean": 0.9359671846032143, "rho_max": 1.060149073600769, "frac_contracting": 0.875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "r": 0.1, "return_rate": 0.96875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "r": 0.3, "return_rate": 0.96875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "r": 1.0, "return_rate": 0.96875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "train", "loss_first": 1.989243311882019, "loss_last": 0.0027578081446699796, "sec": 48.39594841003418, "acc": 1.0}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "full_settle40": 0.0625, "full_ping": 0.125, "full_requery": 1.0, "acc_settled": 0.140625, "step_change": 0.01343766413629055, "rho_mean": 0.8703085351735353, "rho_max": 1.009840726852417, "frac_contracting": 0.96875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "r": 0.1, "return_rate": 0.921875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "r": 0.3, "return_rate": 0.921875}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "r": 1.0, "return_rate": 0.9375}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "train", "loss_first": 2.0028721833229066, "loss_last": 0.005313520622439683, "sec": 48.56549620628357, "acc": 1.0}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "full_settle40": 0.234375, "full_ping": 0.296875, "full_requery": 0.8125, "acc_settled": 0.25, "step_change": 74.15470123291016, "rho_mean": 1.161058820784092, "rho_max": 1.2253212928771973, "frac_contracting": 0.0}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "r": 0.1, "return_rate": 0.796875}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "r": 0.3, "return_rate": 0.796875}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "basin", "r": 1.0, "return_rate": 0.734375}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "train", "loss_first": 2.004392993450165, "loss_last": 0.003934166734106839, "sec": 47.09290027618408, "acc": 1.0}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "full_settle40": 0.21875, "full_ping": 0.1875, "full_requery": 0.921875, "acc_settled": 0.296875, "step_change": 234.12225341796875, "rho_mean": 1.1733673550188541, "rho_max": 1.2973350286483765, "frac_contracting": 0.0}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "r": 0.1, "return_rate": 0.765625}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "r": 0.3, "return_rate": 0.765625}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "r": 1.0, "return_rate": 0.734375}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "train", "loss_first": 1.9878527235984802, "loss_last": 0.003910457571037113, "sec": 45.41046190261841, "acc": 1.0}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "full_settle40": 0.265625, "full_ping": 0.234375, "full_requery": 0.765625, "acc_settled": 0.125, "step_change": 2237.07421875, "rho_mean": 1.2214681766927242, "rho_max": 1.3373973369598389, "frac_contracting": 0.0}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "r": 0.1, "return_rate": 0.859375}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "r": 0.3, "return_rate": 0.828125}
+{"job": "basin", "arm": "A2lin", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "basin", "r": 1.0, "return_rate": 0.84375}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "train", "loss_first": 2.011601457595825, "loss_last": 0.0024481597542762757, "sec": 38.24315595626831, "acc": 1.0}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "valid": true, "P": 4, "acc_readout": 1.0, "full_settle40": 0.125, "full_ping": 0.171875, "full_requery": 1.0, "acc_settled": 0.265625, "step_change": 0.01543701346963644, "rho_mean": 0.9251255579292774, "rho_max": 1.0334367752075195, "frac_contracting": 0.9375}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "r": 0.1, "return_rate": 0.90625}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "r": 0.3, "return_rate": 0.90625}
+{"job": "basin", "arm": "A2", "task": "bg4", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "basin", "r": 1.0, "return_rate": 0.859375}

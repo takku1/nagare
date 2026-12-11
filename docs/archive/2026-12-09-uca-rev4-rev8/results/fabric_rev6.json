@@ -1,0 +1,109 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "train_traces": 336,
+      "search_episodes": 76744,
+      "uniform": 0.05,
+      "oracle": 1.0,
+      "untrained": 0.0,
+      "own_comm": 0.4166666666666667,
+      "split_comm": 0.38333333333333336,
+      "split_shuffled": 0.16666666666666666,
+      "credit_split_comm": {
+        "t0": 0.26666666666666666,
+        "out": 0.38333333333333336
+      },
+      "train_in_dist_split_comm": 0.8166666666666667,
+      "split_nocomm": 0.13333333333333333,
+      "central_full": 0.18333333333333332,
+      "gen": {
+        "recall": 1.0,
+        "precision": 0.03671679197994988,
+        "branching_mean": 33.25,
+        "random_selection_success": 0.05,
+        "oracle_selection_success": 1.0
+      },
+      "seconds": 150.2
+    },
+    {
+      "seed": 1,
+      "train_traces": 338,
+      "search_episodes": 74568,
+      "uniform": 0.03333333333333333,
+      "oracle": 1.0,
+      "untrained": 0.016666666666666666,
+      "own_comm": 0.4583333333333333,
+      "split_comm": 0.3416666666666667,
+      "split_shuffled": 0.125,
+      "credit_split_comm": {
+        "t0": 0.2833333333333333,
+        "out": 0.3416666666666667
+      },
+      "train_in_dist_split_comm": 0.7416666666666667,
+      "split_nocomm": 0.06666666666666667,
+      "central_full": 0.10833333333333334,
+      "gen": {
+        "recall": 1.0,
+        "precision": 0.037092731829573934,
+        "branching_mean": 33.25,
+        "random_selection_success": 0.03333333333333333,
+        "oracle_selection_success": 1.0
+      },
+      "seconds": 181.8
+    },
+    {
+      "seed": 2,
+      "train_traces": 352,
+      "search_episodes": 69784,
+      "uniform": 0.06666666666666667,
+      "oracle": 1.0,
+      "untrained": 0.1,
+      "own_comm": 0.39166666666666666,
+      "split_comm": 0.36666666666666664,
+      "split_shuffled": 0.18333333333333332,
+      "credit_split_comm": {
+        "t0": 0.23333333333333334,
+        "out": 0.36666666666666664
+      },
+      "train_in_dist_split_comm": 0.7666666666666667,
+      "split_nocomm": 0.16666666666666666,
+      "central_full": 0.15833333333333333,
+      "gen": {
+        "recall": 1.0,
+        "precision": 0.03634085213032581,
+        "branching_mean": 33.25,
+        "random_selection_success": 0.06666666666666667,
+        "oracle_selection_success": 1.0
+      },
+      "seconds": 183.1
+    }
+  ],
+  "verdicts": {
+    "P-GEN": true,
+    "P-L3": {
+      "per_seed": [
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    "P-COMM": {
+      "per_seed": [
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    "P-DIST": {
+      "per_seed": [
+        "advantage",
+        "advantage",
+        "advantage"
+      ],
+      "verdict": "advantage"
+    }
+  }
+}

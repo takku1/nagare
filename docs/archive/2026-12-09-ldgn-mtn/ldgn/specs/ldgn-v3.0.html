@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LDGN 3.0 — Learnable Algebraic Execution, Autonomous Composition</title>
+<style>
+  body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:1180px;margin:14px auto;padding:0 18px;color:#0f172a;background:#fff;line-height:1.55}
+  h1,h2,h3{color:#0b1530} h2{border-bottom:2px solid #e5e7eb;padding-bottom:6px;margin-top:36px}
+  table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+  th,td{border:1px solid #d8dee9;padding:7px 9px;text-align:left;vertical-align:top} th{background:#eef2ff}
+  code,pre{font-family:Consolas,'JetBrains Mono',monospace} pre{background:#0f172a;color:#dbeafe;padding:14px;border-radius:10px;overflow:auto}
+  .kicker{letter-spacing:.12em;text-transform:uppercase;color:#4f46e5;font-weight:700}
+  .verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+  .card{border:1px solid #dbe4f0;border-radius:12px;padding:14px;background:#f8fafc}.card b{font-size:28px;display:block}
+  .ok{color:#067647}.warn{color:#b54708}.bad{color:#b42318}.muted{color:#64748b}.small{font-size:13px}
+</style>
+</head>
+<body>
+<p class="kicker">LDGN 3.0 candidate architecture</p>
+<h1>Learnable Algebraic Execution with Autonomous Composition</h1>
+<p><b>Core rule:</b> exact mathematical operations execute; a learned controller decides which operation applies, to which operands, and where the result is written; search — not instruction labels — discovers answers during autonomous learning.</p>
+<p><b>Status:</b> candidate prototype. The 2.1 trace-supervised machine is experimentally confirmed; the 3.0 macro/search-distill prototype is under discrimination experiments at the time of this document (see §9).</p>
+<p><b>Audit corrections incorporated (2026-12-08):</b> delayed recall was an invalid-key interface bug; v1 mqar/repeated recall were duplicate configs; E1b 99.02% is on the 1024-episode set (255/256 = 0.996 on the 256-episode failure-analysis subset); head-to-head comparisons have asymmetric supervision (LDGN trace-privileged — see §7 note).</p>
+
+<h2>Verdict summary</h2>
+<div class="verdict">
+  <div class="card"><b class="ok">99.02%</b>TCC-4 learned execution, 20 fresh seeds (2.1)</div>
+  <div class="card"><b class="ok">99%+</b>Delayed recall after interface fix (v3 answer-only)</div>
+  <div class="card"><b class="ok">99%</b>Autonomous composition (v3 search-distill, screening)</div>
+  <div class="card"><b class="ok">11 / 12</b>Homogeneous v1 ports execute (policy smoke)</div>
+</div>
+<table>
+<tr><th>Claim</th><th>Evidence</th><th>Status</th></tr>
+<tr><td>Exact mathematical primitives compose in a transactional machine</td><td>26/26 repo tests; G0–G2 exactness, rollback, oracle agreement</td><td class="ok">QUALIFIED</td></tr>
+<tr><td>State-conditioned learned execution beats token-only controls</td><td>99.02% vs 50.0%; write precision 99.50%, recall 99.15%, CF 97.66%</td><td class="ok">CONFIRMED</td></tr>
+<tr><td>Head-to-head screening superiority is task-specific</td><td>v3 far exceeds screening baselines on TCC and recall; delayed recall artifact corrected and retested at 99%+</td><td class="ok">SCREENING PASS</td></tr>
+<tr><td>Answer-only autonomous composition</td><td>v3 search-distill: TCC-4 98.8–99.6%, TCC-1/2 99.6–100%, all recall 98.4–100% (single-seed screening)</td><td class="ok">SCREENING PASS</td></tr>
+<tr><td>Computational efficiency</td><td>LDGN params 2,226 vs ~17k baselines in screening; no runtime/energy result</td><td class="warn">UNMEASURED</td></tr>
+<tr><td>General-purpose learning</td><td>No language, planning, or adapter tests</td><td class="bad">UNTESTED</td></tr>
+</table>
+
+<h2>1. Architecture at a glance</h2>
+<pre>External Token / episode schedule
+        │
+        ▼
+┌──────────────────────────────┐   learned selection     ┌──────────────────────────┐
+│ Orchestrator (v3 MacroPolicy) │ ───────────────────────▶│ Catalog + validity mask  │
+│  token heads × state MLP      │   macro a_t = πθ(x_t,s_t)│ 22 instructions (frozen) │
+└──────────────┬───────────────┘                         └─────────────┬──────────────┘
+               │ executes (deterministic, transaction)                  │
+               ▼                                                      ▼
+┌────────────────────────────────────────────────────────────────────────────┐
+│ Typed state  s = (Config, Timer, ClockQ, MemoryM, RegistersR, TempT, JournalJ)│
+└────────────────────────────────────────────────────────────────────────────┘
+        ▲ final answer only                                     ▲ exact math only
+        │                                                       │
+┌───────┴───────────────┐                              ┌────────┴──────────────────┐
+│ Learner (search-distill)│                              │ Operator substrate      │
+│ beam search → self-     │    distills trajectories   │ REAL/COMPLEX/RETAIN/...  │
+│ imitation, no labels    │ ◀───────────────────────── │                         │
+└─────────────────────────┘                              └──────────────────────────┘</pre>
+<p>Execution is decomposed as <code>s′ = Write<sub>J</sub>(s, O<sub>o</sub>(s[I], ξ))</code>. Macros from §4 expand atomically into the frozen v2.1 micro-instruction catalog, preserving the transactional executor as the single source of truth for state mutation.</p>
+
+<h2>2. Mathematical substrate</h2>
+<table>
+<tr><th>Symbol</th><th>Meaning</th><th>Contract</th></tr>
+<tr><td><code>REAL/INTEGER</code></td><td>values, compares, scalars</td><td>exact; range-checked</td></tr>
+<tr><td><code>PAIR</code></td><td>complex value as [Re, Im] pair</td><td>finite; norm drift bounded</td></tr>
+<tr><td><code>PROTO(P)</code></td><td>frozen nearest-prototype residue decoder</td><td>argmax_r Re(q·e<sup>−2πir/P</sup>)</td></tr>
+<tr><td><code>BIND/UNBIND/CLEANUP</code></td><td>associative memory (hidden states)</td><td>unit vectors; overwrite subtraction</td></tr>
+<tr><td><code>RET</code></td><td>bounded retention ρ∈[0,1]</td><td>|out| ≤ max(in)</td></tr>
+</table>
+<p>Operators are small, fixed, and exact by construction; their composition rules are machine-checked in <code>ldgn/operators.py</code> and independently earlier with wilderbeast.</p>
+
+<h2>3. Execution layer</h2>
+<p>21 atomic instructions — <code>LOAD_CONFIG, OVERWRITE(X/R), ROTATE, PROJECT, UNBIND(X/R), CLEANUP, COMPARE(×4), SELECT, SET/TICK/CLEAR_TIMER, EMIT(×2), NOOP, STOP</code> — with a frozen, hashed catalog and structural-validity mask per context. Microstep budget B=8/token; snapshot + rollback on invalid actions; journal-only write accounting.</p>
+
+<h2>4. Macro-instruction layer (3.0)</h2>
+<table>
+<tr><th>Macro (learned)</th><th>Token</th><th>Micro-expansion</th></tr>
+<tr><td>LOAD_CONFIG / SKIP</td><td>CONFIG</td><td>LOAD_CONFIG…STOP / STOP</td></tr>
+<tr><td>OVERWRITE / IGNORE</td><td>WRITE</td><td>OVERWRITE…STOP / STOP</td></tr>
+<tr><td>ROTATE / TICK_SEQ / NOOP</td><td>EVENT</td><td>ROTATE… / TICK+COMPARE+WRITE? / NOOP</td></tr>
+<tr><td>ARM_GUARD / NOOP</td><td>ARM</td><td>UNBIND+CLEANUP+COMPARE+SET_TIMER? (conditional, internal)</td></tr>
+<tr><td>QUERY_COND / QUERY_DIRECT / EMIT_EMPTY</td><td>QUERY</td><td>PROJECT+COMPARE+UNBIND+CLEANUP+SELECT+EMIT / UNBIND+CLEANUP+EMIT / EMIT EMPTY</td></tr>
+</table>
+<p>One macro decision per token reduces the answer-only search space from ~1000 micro-decisions to ~64–512 macro-decisions; **masks are state-gated, not merely token-gated** (QUERY_COND requires a residue, TICK/ROTATE disambiguate timer vs plain event tasks, DIRECT retrieval is the timer-task query). Conditional macros (ARM_GUARD, TICK_SEQ, QUERY_COND) run their exact test internally, so the controller selects an operation, not a guessed micro-branch.</p>
+
+<h2>5. Controller (3.0)</h2>
+<p><code>logits = MLP([TokenEmbedding(x); extract_features(s)])</code>, masked by token-type **and** execution context. Parameter count ~35k (hidden 128). Comparison regimes: trace-supervised (2.1) vs answer-only search-distill (3.0) vs answer-only REINFORCE (ablation, failed).</p>
+
+<h2>6. Learner: search-distill (3.0) vs. supervision regimes</h2>
+<table>
+<tr><th>Regime</th><th>Signal</th><th>Result</th></tr>
+<tr><td>Oracle traces (2.1)</td><td>every micro-instruction</td><td>99.02% confirmed — proves representation + learnability</td></tr>
+<tr><td>Answer-only REINFORCE (2.1 E1c)</td><td>final reward</td><td>50%: not viable (combinatorial exploration) — structural, not tuning</td></tr>
+<tr><td><b>Answer-only beam + distillation (3.0)</b></td><td>final reward only; beam finds trajectories, policy distills them</td><td>in experiment (success criterion in §10)</td></tr>
+</table>
+<p>Search is over macro states with validity pruning, cost shaping, and dedup-by-signature (beam width 48, raised from 16 after probing). Distillation accumulates into one dataset and trains three epochs per round over 6 length-curriculum rounds. Discriminating result: REINFORCE failed to find any successful trajectory (returns constant, critic starves); beam search solves 8/8 probe episodes at width 256 and 4/8 at width 64 on TCC-4 — width matters on timer tasks.</p>
+
+<h2>6.1 Discriminating experiment results (single-seed screening, answer-only)</h2>
+<table>
+<tr><th>Task</th><th>L=64</th><th>L=128</th><th>L=256</th><th>L=512</th><th>Params</th></tr>
+<tr><td>TCC-4</td><td>0.9883</td><td>0.9961</td><td>0.9922</td><td>0.9844</td><td>35,115</td></tr>
+<tr><td>TCC-1</td><td>1.0000</td><td>—</td><td>0.9961</td><td>0.9961</td><td>35,115</td></tr>
+<tr><td>TCC-2</td><td>0.9961</td><td>—</td><td>0.9961</td><td>1.0000</td><td>35,115</td></tr>
+<tr><td>Delayed recall</td><td>—</td><td>—</td><td>—</td><td>—</td><td>delay 64: 1.0000</td></tr>
+<tr><td>MQAR (8 pairs)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0.9922 at 64</td></tr>
+<tr><td>Repeated recall (16 pairs)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0.9922 at 64</td></tr>
+</table>
+<p>Screening shows answer-only search-distill recovers near-oracle execution after canonical state-gated masks and the ARM conditional macro. It solves the interface-corrected delayed-recall test, the missing capability the previous LDGN attempt failed visibly.</p>
+
+<h2>7. Benchmarks</h2>
+<p>LDGN-Bench v1: 10 P0 sequence tasks + 5 Token tasks with frozen generators and exact oracles. Standard baselines iso-parameter matched: GRU/LSTM/Transformer/selective-SSM/gated-linear-attention. Tiers: smoke 1×100/64, screening 5×750/256, confirmation 20×2000/1024. Exact-reference behavior: both REINFORCE answer-only runs and distill-from-scratch comparisons are labeled by supervision regime in every table — privileged and autonomous results are never averaged together.</p>
+<p>Comparable workloads: LDGN 2,226 params vs ~17k wide baselines; screening uses identical episodes for LDGN and baselines; runtime/energy are still unmeasured.</p>
+
+<h2>8. What the evidence changed (and what it invalidated)</h2>
+<table>
+<tr><th>Finding</th><th>Decision</th></tr>
+<tr><td>Delayed-recall LDGN “0%” was an <b>invalid key_id 7</b> interface bug</td><td>Machine limit is 4 keys; benchmark now uses rotating valid keys. Oracle replay passes 16/16 at delay 64. <b>Old LDGN delayed-recall numbers invalid; rerun required.</b></td></tr>
+<tr><td>MQAR ≡ repeated recall in v1 config (both 8 pairs)</td><td>Distinct specs now: MQAR 8 pairs, repeated 16 pairs. Previous identical-score “win” vacated; v3 scores 98–100% on both distinctly (single seed).</td></tr>
+<tr><td>SSM division-based scan NaN'd in training</td><td>Division-free Hillis–Steele scan; adversarial tanh equivalence tests.</td></tr>
+<tr><td>REINFORCE exploration probability ≈ 0 over ~1000 decisions</td><td>Macros + beam search; REINFORCE retained only as ablation.</td></tr>
+<tr><td>ST fallacy: soft/EM-based earlier claim on delayed recall</td><td>Discard — irrelevant to current machine (interface artifact supersedes it).</td></tr>
+<tr><td>E1b denominator confusion (1 fail / 256 vs 99.02%)</td><td>0.9902 was on 1024-episode set; subset analysis on 256 episodes = 255/256 = 0.996. Not an arithmetic error.</td></tr>
+</table>
+
+<h2>9. Risks and known limits</h2>
+<ul>
+<li><b>Macro coverage:</b> 12 macros may not cover future tasks; unrepresented behavior can't be learned.</li>
+<li><b>Search cost:</b> beam width 48 × deep episodes is the dominant training cost.</li>
+<li><b>Generalization:</b> evidence is limited to typed-state tasks; primitive discovery remains untested.</li>
+<li><b>No runtime claim:</b> parameter wins are not speed claims.</li>
+<li><b>Comparative confirmation pending:</b> only screening exists for competitive ranking.</li>
+</ul>
+
+<h2>10. Qualification criteria (3.0)</h2>
+<table>
+<tr><th>ID</th><th>Criterion</th><th>Status</th></tr>
+<tr><td>C1</td><td>Beam search finds final-answer trajectories on TCC-4/relist tasks without oracle labels</td><td class="ok">PASS (unit-probed)</td></tr>
+<tr><td>C2</td><td>Search-distill learns TCC-4 answer-only to ≥90% bal at L=64</td><td class="ok">PASS — 0.9883 / 0.9961 / 0.9922 / 0.9844 at L=64/128/256/512 (single seed)</td></tr>
+<tr><td>C3</td><td>Re-run fixed delayed/MQAR comparisons against v2.1 LDGN and baselines</td><td class="ok">PASS (screening) — delayed 1.0/0.992/1.0 at L=16/32/64; recall 1.0/1.0/0.992 and 0.984/1.0/0.992</td></tr>
+<tr><td>C4</td><td>Confirmation (20 seeds, full battery winners) + E2 efficiency</td><td class="warn">NOT STARTED</td></tr>
+</table>
+
+<h2>References (workspace)</h2>
+<p class="small">
+RESULTS_v2.1.md · RESULTS_BENCH_v1.md · ldgn-v2.1.html · ldgn/v3.py · ldgn/orchestrator.py · ldgn/bench/tcc_convert.py · run_head2head.py · analyze_h2h.py · results/h2h_analysis_screening.json · results/failure_analysis.json
+</p>
+</body>
+</html>

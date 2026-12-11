@@ -1,0 +1,3 @@
+A2Gl 100 phase1 sel 0.80 0.65 0.46 | resel 0.32/0.62 0.25/0.52 0.21/0.40 | presence new 0.51 old-stale 0.75
+A2Gl 100 phase2 sel 0.84 0.69 0.51 | resel 0.80/0.20 0.60/0.20 0.47/0.16 | presence new 0.81 old-stale 0.55
+done 981s

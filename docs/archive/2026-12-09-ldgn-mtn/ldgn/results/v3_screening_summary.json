@@ -1,0 +1,13 @@
+{
+  "version": "3.0-prototype",
+  "status": "single-seed screening",
+  "tcc4": {"64": 0.9883, "128": 0.9961, "256": 0.9922, "512": 0.9844},
+  "tcc1": {"64": 1.0, "256": 0.9961, "512": 0.9961},
+  "tcc2": {"64": 0.9961, "256": 0.9961, "512": 1.0},
+  "recall_del_delay64": 1.0,
+  "recall_mqar_64": 0.9921875,
+  "recall_repeated_64": 0.9921875,
+  "params": 35115,
+  "learner": "answer-only beam search plus self-distillation; no oracle instruction labels",
+  "limitations": "single-seed prototype; confirmation and measured efficiency pending"
+}

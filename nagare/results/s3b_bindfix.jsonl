@@ -1,0 +1,27 @@
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "train", "loss_first": 2.0762841081619263, "loss_last": 0.990762665271759, "sec": 121.64213919639587, "acc": 0.257999986410141}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "bindpermg", "held_out": false, "acc": 0.656000018119812}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "bindpermg", "held_out": true, "acc": 0.27399998903274536}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "train", "loss_first": 2.0783277320861817, "loss_last": 0.9848789608478546, "sec": 124.10155868530273, "acc": 0.3140000104904175}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "bindpermg", "held_out": false, "acc": 0.6110000014305115}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "bindpermg", "held_out": true, "acc": 0.3050000071525574}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "train", "loss_first": 2.0673492908477784, "loss_last": 0.515862581729889, "sec": 226.26302981376648, "acc": 0.36500000953674316}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "bindpermg", "held_out": false, "acc": 0.8519999980926514}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "bindpermg", "held_out": true, "acc": 0.3840000033378601}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "train", "loss_first": 2.0659526586532593, "loss_last": 0.4007640179991722, "sec": 173.64465761184692, "acc": 0.3889999985694885}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "bindpermg", "held_out": false, "acc": 0.9129999876022339}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "bindpermg", "held_out": true, "acc": 0.36399999260902405}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "train", "loss_first": 2.0815653896331785, "loss_last": 0.9695667016506195, "sec": 69.6356110572815, "acc": 0.29600000381469727}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "bindpermg", "held_out": false, "acc": 0.6140000224113464}
+{"job": "bindfix", "arm": "A2", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "bindpermg", "held_out": true, "acc": 0.2639999985694885}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "train", "loss_first": 2.0684082460403443, "loss_last": 0.4192537760734558, "sec": 139.06445407867432, "acc": 0.2919999957084656}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "bindpermg", "held_out": false, "acc": 0.9039999842643738}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 101, "probe": "bindpermg", "held_out": true, "acc": 0.296999990940094}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "train", "loss_first": 2.069561104774475, "loss_last": 0.32793314069509505, "sec": 142.89975261688232, "acc": 0.42800000309944153}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "bindpermg", "held_out": false, "acc": 0.9350000023841858}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "bindpermg", "held_out": true, "acc": 0.4099999964237213}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "train", "loss_first": 2.0724421548843384, "loss_last": 0.5002645701169968, "sec": 109.06360006332397, "acc": 0.3619999885559082}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "bindpermg", "held_out": false, "acc": 0.8650000095367432}
+{"job": "bindfix", "arm": "A2Nr", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 102, "probe": "bindpermg", "held_out": true, "acc": 0.3540000021457672}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "train", "loss_first": 2.0695407247543334, "loss_last": 0.25598876595497133, "sec": 110.5851936340332, "acc": 0.45100000500679016}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "bindpermg", "held_out": false, "acc": 0.9620000123977661}
+{"job": "bindfix", "arm": "A2G", "task": "bindpermg", "steps": 1500, "lr": 0.003, "seed": 100, "probe": "bindpermg", "held_out": true, "acc": 0.45399999618530273}

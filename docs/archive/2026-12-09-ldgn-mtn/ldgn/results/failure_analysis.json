@@ -1,0 +1,187 @@
+{
+ "state_conditioned": {
+  "n_failed_eps_per_seed": {
+   "101": 1,
+   "102": 1,
+   "103": 1,
+   "104": 1,
+   "105": 1,
+   "106": 1,
+   "107": 1,
+   "108": 1,
+   "109": 1,
+   "110": 1,
+   "111": 1,
+   "112": 1,
+   "113": 1,
+   "114": 1,
+   "115": 1,
+   "116": 1,
+   "117": 1,
+   "118": 1,
+   "119": 1,
+   "120": 1
+  },
+  "error_overlap_across_seeds": 1,
+  "top_first_divergences": [],
+  "top_actions": [
+   [
+    "state_conditioned|NOOP",
+    1474640
+   ],
+   [
+    "state_conditioned|STOP",
+    1305600
+   ],
+   [
+    "state_conditioned|TICK(R.timer)->R.timer",
+    648860
+   ],
+   [
+    "state_conditioned|COMPARE(R.timer_remaining,CONST_0)->T.flag",
+    648860
+   ],
+   [
+    "state_conditioned|OVERWRITE(X.key,X.value)->M",
+    455240
+   ],
+   [
+    "state_conditioned|CLEANUP(T.vec)->T.val",
+    201500
+   ],
+   [
+    "state_conditioned|UNBIND(R.trig_key)->T.vec",
+    196380
+   ],
+   [
+    "state_conditioned|COMPARE(T.val,R.trig_val)->T.flag",
+    196380
+   ],
+   [
+    "state_conditioned|SET_TIMER(R.delay)->R.timer",
+    6540
+   ],
+   [
+    "state_conditioned|OVERWRITE(R.dest_key,X.value)->M",
+    6460
+   ]
+  ],
+  "missed_writes": {}
+ },
+ "token_only": {
+  "n_failed_eps_per_seed": {
+   "101": 128,
+   "102": 128,
+   "103": 128,
+   "104": 128,
+   "105": 128,
+   "106": 128,
+   "107": 128,
+   "108": 128,
+   "109": 128,
+   "110": 128,
+   "111": 128,
+   "112": 128,
+   "113": 128,
+   "114": 128,
+   "115": 128,
+   "116": 128,
+   "117": 128,
+   "118": 128,
+   "119": 128,
+   "120": 128
+  },
+  "error_overlap_across_seeds": 128,
+  "top_first_divergences": [
+   [
+    "token_only|ARM|NOOP|SET_TIMER(R.delay)->R.timer",
+    2560
+   ]
+  ],
+  "top_actions": [
+   [
+    "token_only|NOOP",
+    1494100
+   ],
+   [
+    "token_only|STOP",
+    1305600
+   ],
+   [
+    "token_only|TICK(R.timer)->R.timer",
+    648860
+   ],
+   [
+    "token_only|COMPARE(R.timer_remaining,CONST_0)->T.flag",
+    648860
+   ],
+   [
+    "token_only|OVERWRITE(X.key,X.value)->M",
+    455240
+   ],
+   [
+    "token_only|CLEANUP(T.vec)->T.val",
+    201500
+   ],
+   [
+    "token_only|UNBIND(R.trig_key)->T.vec",
+    196380
+   ],
+   [
+    "token_only|COMPARE(T.val,R.trig_val)->T.flag",
+    196380
+   ],
+   [
+    "token_only|LOAD_CONFIG(X.config)->R,Q",
+    5120
+   ],
+   [
+    "token_only|UNBIND(X.key)->T.vec",
+    5120
+   ]
+  ],
+  "missed_writes": {
+   "token_only|missed_write": 6520
+  }
+ },
+ "mask_only": {
+  "n_failed_eps_per_seed": {
+   "101": 256,
+   "102": 256,
+   "103": 256,
+   "104": 256,
+   "105": 256,
+   "106": 256,
+   "107": 256,
+   "108": 256,
+   "109": 256,
+   "110": 256,
+   "111": 256,
+   "112": 256,
+   "113": 256,
+   "114": 256,
+   "115": 256,
+   "116": 256,
+   "117": 256,
+   "118": 256,
+   "119": 256,
+   "120": 256
+  },
+  "error_overlap_across_seeds": 256,
+  "top_first_divergences": [
+   [
+    "mask_only|CONFIG|LOAD_CONFIG(X.config)->R,Q|STOP",
+    5120
+   ]
+  ],
+  "top_actions": [
+   [
+    "mask_only|LOAD_CONFIG(X.config)->R,Q",
+    40960
+   ]
+  ],
+  "missed_writes": {
+   "mask_only|missed_write": 6520
+  }
+ }
+}

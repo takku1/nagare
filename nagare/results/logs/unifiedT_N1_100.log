@@ -1,0 +1,1 @@
+N1 singleT s100 sel D0 1.00/0.96 D16 0.98/0.85 D64 0.96 | resel D16 0.74/0.09 D0 1.00/0.00 | pres 0.89 | comp 0.63/0.38 | mid-swap heldcross 0.35 | 714s

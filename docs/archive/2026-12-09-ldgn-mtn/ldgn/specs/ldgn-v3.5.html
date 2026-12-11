@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LDGN 3.5 — Typed Factorized Operator Transition</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--ink:#0b1530;--muted:#667085;--line:#dbe4f0;--blue:#4f46e5;--green:#067647;--amber:#b54708;--red:#b42318;--bg:#f8fafc}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.58;max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+h1,h2,h3{line-height:1.16;color:var(--ink)} h1{font-size:42px;margin:14px 0 10px} h2{font-size:27px;border-bottom:2px solid var(--line);padding-bottom:7px;margin-top:42px} h3{font-size:19px;margin-top:26px}
+.kicker{letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:700;font-size:13px}
+.sub{font-size:20px;color:#344054}.muted{color:var(--muted)}.small{font-size:13px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px} th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left} th{background:#eef2ff}
+code{font-family:Consolas,'JetBrains Mono',monospace;background:#eef2ff;padding:1px 5px;border-radius:4px}
+pre{background:#0f172a;color:#dbeafe;padding:16px;border-radius:12px;overflow:auto}
+.callout{border-left:5px solid var(--blue);background:#eef2ff;padding:14px 16px;margin:16px 0}
+.warn{border-left-color:var(--amber);background:#fff7e8}.danger{border-left-color:var(--red);background:#fef3f2}.ok{border-left-color:var(--green);background:#ecfdf3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:13px}.card{border:1px solid var(--line);border-radius:12px;padding:15px;background:var(--bg)}
+.ok-text{color:var(--green)}.warn-text{color:var(--amber)}.bad-text{color:var(--red)}
+ul,ol{padding-left:24px} li{margin:5px 0}
+.toc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 22px}
+.formula{font-size:21px;text-align:center;margin:20px 0;overflow-x:auto}
+.caption{font-size:13px;color:var(--muted)}
+@media(max-width:700px){h1{font-size:31px}.formula{font-size:17px}}
+</style>
+</head>
+<body>
+<p class="kicker">LDGN 3.5 candidate architecture · factorized typed operator transition</p>
+<h1>Typed State + Operator Algebra + Learned Factorized Transition</h1>
+<p class="sub">A candidate experimental branch that unifies execution without pretending that operator selection, operand routing, parameter choice, timing, and memory writing are the same decision.</p>
+<p class="muted"><strong>Scope:</strong> design only. This context does not implement the candidate or run new experiments.</p>
+<p><a href="ldgn-v3.0.html">LDGN 3.0 reference</a> · <a href="RESULTS_BENCH_v1.md">Benchmark evidence</a> · <a href="RESULTS_v2.1.md">Execution results</a> · <a href="docs/STATUS.md">Project status</a></p>
+
+<h2>Executive thesis</h2>
+<div class="formula">LDGN = Typed State + Operator Algebra + Learned Factorized Transition</div>
+<p>The controller learns which mathematical computation to invoke, with which operands and parameters, and whether its result is written; exact typed updates preserve the mathematical meaning of the state. Learning, search, consolidation, and discovery are strategies layered on this architecture—not replacements for its execution semantics.</p>
+<p>Making shared observation, mask, and objective explicit is the design's central unification move: the factorization remains a single typed transition, not a collection of unrelated heads or a single scalar write gate.</p>
+
+<div class="toc">
+<h3>Contents</h3>
+<ol>
+<li><a href="#problem">Architectural problem</a></li>
+<li><a href="#state">Typed state</a></li>
+<li><a href="#operators">Operator algebra</a></li>
+<li><a href="#transition">Unified factorized transition</a></li>
+<li><a href="#observation">Query-conditioned controller observation</a></li>
+<li><a href="#learning">Unified objective, typed learning mechanisms</a></li>
+<li><a href="#macros">Macros as emergent compositions</a></li>
+<li><a href="#experiments">Discriminating experiments</a></li>
+<li><a href="#qualify">Qualification gates</a></li>
+<li><a href="#roadmap">Compatibility and roadmap</a></li>
+</ol>
+</div>
+
+<h2 id="problem">1. Architectural problem</h2>
+<p>The current 3.0 prototype composes exact executor operations into hand-authored macros and learns a token-level macro classifier. That is experimentally useful, but macros remain an architectural restriction in three directions:</p>
+<ol>
+<li><strong>Coverage:</strong> only predefined compositions can be selected.</li>
+<li><strong>Credit coupling:</strong> search handles all macro decisions at once, so a single wrong decision can invalidate an otherwise correct multi-step computation.</li>
+<li><strong>Arbitrary repetition:</strong> computational depth is constrained by macro authoring rather than operator composition.</li>
+</ol>
+<p>DeepSeek's proposed simplification—<code>s<sub>t+1</sub>=g<sub>t</sub>⊙O(s<sub>t</sub>)+(1−g<sub>t</sub>)⊙s<sub>t</sub></code>—rightly distinguishes orchestration from exact operations but over-simplifies the computation. A single gate says <em>that</em> a write may occur, not which operator, operands, parameters, ordering, or dependent effects should occur.</p>
+<div class="callout warn"><strong>Central design constraint:</strong> unify execution through one factorized transition, not through one scalar write gate.</div>
+
+<h2 id="state">2. Typed state</h2>
+<p>LDGN's state is a product of typed partitions:</p>
+<div class="formula"><code>s<sub>t</sub> ∈ 𝓢₁ × 𝓢₂ × ⋯ × 𝓢ₙ</code></div>
+<table>
+<tr><th>Partition</th><th>Domain</th><th>Examples</th><th>Update rule</th></tr>
+<tr><td>Continuous / vector</td><td><code>ℝᵈ</code>, unit phase pairs <code>𝕊¹</code></td><td>memory vectors, clock phases</td><td>domain-preserving rotation, normalized interpolation</td></tr>
+<tr><td>Discrete</td><td><code>{0,1}ᵈ</code>, integers, Boolean</td><td>occupancy, timers, flags</td><td>hard selection; no unprojected arithmetic blending</td></tr>
+<tr><td>Object / algebra</td><td>symbolic IDs and operands</td><td>current key, destination, parameters</td><td>routing/selection, not averaging</td></tr>
+<tr><td>Control/journal</td><td>transaction metadata</td><td>writes, rollback, emitted answer</td><td>executor-owned; not a learned state</td></tr>
+</table>
+<p>Soft relaxation is only valid when the destination type can represent the interpolated result. A relaxed unit phase must be projected back to the unit circle; a Boolean or occupancy flag cannot be averaged into a probability and treated as a valid register.</p>
+<div class="callout danger"><strong>Soft-mixture counterexample:</strong> if <code>q</code> is a unit phase and <code>R q</code> is a 90° rotation, then at <code>g=0.5</code>, <code>‖(q+Rq)/2‖ = 0.7071</code>, not 1. Multiplication of exact rotations does not imply that their convex mixtures preserve unit norm. §4 gives the normalization-preserving alternative for phase destinations.</div>
+
+<h2 id="operators">3. Operator algebra</h2>
+<p>The operator library is fixed mathematically but not semantically restricted to a few authored sequences.</p>
+<table>
+<tr><th>Operation family</th><th>Examples</th><th>Domain</th></tr>
+<tr><td>Phase</td><td><code>ROTATE(P), PROJECT(P)</code></td><td>unit pairs, residues</td></tr>
+<tr><td>Memory</td><td><code>BIND, UNBIND, CLEANUP, OVERWRITE</code></td><td>unit vectors, vectors</td></tr>
+<tr><td>Temporal control</td><td><code>SET_TIMER, TICK, CLEAR_TIMER</code></td><td>discrete timer values</td></tr>
+<tr><td>Comparison</td><td><code>COMPARE, SELECT</code></td><td>scalars, Booleans</td></tr>
+<tr><td>Persistence</td><td><code>RET, ASSIGN, EMIT, STOP</code></td><td>type-restricted writes</td></tr>
+</table>
+<p>An instruction may require an ordered sequence of operations. The executor is still transactional; macros become a cache/discovery layer rather than a permanent gate on expressivity.</p>
+
+<h2 id="transition">4. Unified factorized transition</h2>
+<p><b>The factorized transition is single because every component shares one observation <code>φ</code>, one validity mask <code>M</code>, and one constrained objective; it is not single because it has one scalar gate.</b></p>
+<p>The controller outputs a factorized action, sampled componentwise by heads of one policy:</p>
+<div class="formula"><code>a<sub>t</sub> ~ ∏<sub>c∈{o,i,j,ξ,g}</sub> softmax( W<sub>c</sub> φ(x<sub>t</sub>,s<sub>t</sub>) + b<sub>c</sub> + log M<sub>c</sub>(x<sub>t</sub>,s<sub>t</sub>) )</code></div>
+<p>Without the per-component masks, independent heads can produce compositionally illegal actions (e.g. an operand written to a destination it cannot address). <code>M_c</code> is frozen and typed; heads are learned.</p>
+<table>
+<tr><th>Component</th><th>Question answered</th></tr>
+<tr><td><code>o<sub>t</sub></code></td><td>Which operator family should execute?</td></tr>
+<tr><td><code>i<sub>t</sub></code></td><td>Which operands are exposed to it?</td></tr>
+<tr><td><code>j<sub>t</sub></code></td><td>Which typed partition receives the result?</td></tr>
+<tr><td><code>ξ<sub>t</sub></code></td><td>What period, residue, decay, key, value, or other parameters apply?</td></tr>
+<tr><td><code>g<sub>t</sub></code></td><td>Should the candidate result replace the old value, and continuously or discretely?</td></tr>
+</table>
+<p>The transition is:</p>
+<div class="formula"><code>s<sub>t+1</sub> = 𝒰( s<sub>t</sub>, j<sub>t</sub>, O<sub>oₜ</sub>(s<sub>t</sub>[i<sub>t</sub>]; ξ<sub>t</sub>), g<sub>t</sub> )</code></div>
+
+<p>Typed update semantics by destination:</p>
+<ul>
+<li><b>Unit phase:</b> rotate, or interpolate along a normalization-preserving path; never mix incompatible domains.</li>
+<li><b>Continuous vector:</b> convex interpolation may be specialized; endpoints remain valid.</li>
+<li><b>Discrete register:</b> choose exactly one of the candidates; soft probabilities are controller uncertainty, not register values.</li>
+<li><b>Occupancy/timer:</b> discrete select and content-valid update.</li>
+<li><b>Journal:</b> transaction bookkeeping remains outside the learned policy.</li>
+</ul>
+
+<h2 id="observation">5. Query-conditioned controller observation</h2>
+<p>The controller never receives the full architectural state. It receives a factored observation:</p>
+<div class="formula"><code>φ(x<sub>t</sub>, s<sub>t</sub>) = [global(x,s), local(x,s)]</code></div>
+<table>
+<tr><th>Feature class</th><th>Examples</th></tr>
+<tr><td>Global</td><td>phase, timer remaining, battery/budget, register-init bits, token type</td></tr>
+<tr><td>Local query</td><td>similarity <code>Re(⟨qᵢ, M⟩)</code>, queried register value, cleanup confidence, relative phase <code>Re(q · q̄_rule)</code>, current key/value</td></tr>
+<tr><td>Action-local</td><td>operator mask <code>M_c</code> for the current typed context (same notation as §4)</td></tr>
+</table>
+<p>Aggregate-only summaries are insufficient (two memories can share norms while differing in the queried association). Conversely, exposing the full memory bank would repeat current controller bloat. Query-conditioned extraction is the negotiated middle ground.</p>
+<p><b>Scaling assumption, stated:</b> local query features cost O(#queries × state width). They are in scope while queries are ≤16; beyond that, an explicit retrieval step becomes mandatory and efficiency is out of scope until ported and measured.</p>
+
+<h2 id="learning">6. Unified objective, typed gradient treatment</h2>
+<p>Training answers the same question under a <b>lexicographic objective</b>, not a four-λ weighted sum:</p>
+<div class="formula">ℒ = <b>lexmin</b>( ℒ<sub>invariants</sub>, ℒ<sub>answer</sub>, ℒ<sub>sparsity/cost</sub> )</div>
+<ol>
+<li><code>ℒ_invariants ≈ 0</code> is a hard constraint. Violations reject the checkpoint; they are not traded off against accuracy.</li>
+<li>Subject to (1), minimize <code>ℒ_answer</code>.</li>
+<li>Subject to (1)–(2), minimize logged cost <code>ℒ_sparsity</code>. <code>λ_C</code> is selected on a held-out screening split by sweeping a fixed log grid; gate 7 passes only if some λ_C on the grid achieves matched accuracy at lower measured cost. If no grid point does, the efficiency claim is withdrawn, not tuned around.</li>
+</ol>
+<h3>Per-component gradient treatment</h3>
+<table>
+<tr><th>Component</th><th>Initial treatment</th></tr>
+<tr><td>Continuous operations</td><td>exact backpropagation</td></tr>
+<tr><td>Hard comparison / argmax</td><td>surrogate gradient or STE as a declared ablation</td></tr>
+<tr><td>Categorical operator/operand selection</td><td>relaxed categorical, Gumbel-style, or STE; annealed toward hard</td></tr>
+<tr><td>Discrete writes</td><td>hard forward, soft backward initially; measure invariant drift</td></tr>
+<tr><td>Long horizon / difficult composition</td><td>search-assisted distillation or self-imitation as optional mechanism</td></tr>
+</table>
+<p>Hard-execution evaluation is mandatory: every soft-trained checkpoint is evaluated with discrete execution, not with its training relaxation.</p>
+
+<h2 id="macros">7. Macros become consolidated compositions</h2>
+<p>A macro is a learned consolidation candidate, not a permanently separate layer:</p>
+<div class="formula"><code>F<sub>θ</sub><sup>(k)</sup> = F<sub>θₖ</sub> ∘ ⋯ ∘ F<sub>θ₁</sub></code></div>
+<ol>
+<li>Repeated successful operation sequences are eligible for consolidation.</li>
+<li>A consolidated macro is verified by replaying its primitive expansion on qualification episodes and asserting bit-identical state transitions.</li>
+<li>Benefit is measured in training/evaluation cost, not in a larger candidate vocabulary.</li>
+<li>Consolidated macros remain enumerable programs.</li>
+<li>Unconsolidated compositions remain available for discovery.</li>
+</ol>
+
+<h2 id="experiments">8. Small discriminating experiments before scale</h2>
+<p>First comparison: one seed, small workloads, then only winners expand.</p>
+<table>
+<tr><th>Arm</th><th>Implementation</th></tr>
+<tr><td>A</td><td>Current 3.0 search-distillation reference</td></tr>
+<tr><td>B</td><td>DeepSeek-style continuous slot gate; quantifies norm and hard-transfer damage</td></tr>
+<tr><td>C</td><td>Factorized typed controller, soft selection</td></tr>
+<tr><td>D</td><td>Factorized typed controller, hard-forward STE</td></tr>
+<tr><td>E</td><td><b>Diagnostic only:</b> factorized controller + search assistance. Not a candidate architecture.</td></tr>
+<tr><td>F</td><td>Fixed deterministic orchestration control</td></tr>
+</table>
+<table>
+<tr><th>Probe</th><th>Isolates</th><th>Gates discriminated</th></tr>
+<tr><td>modular counting</td><td>exact phase</td><td>G1, G3, G6</td></tr>
+<tr><td>associative recall</td><td>differentiable binding</td><td>G2, G8</td></tr>
+<tr><td>conditional write</td><td>branch execution</td><td>G1, G3</td></tr>
+<tr><td>TCC-2</td><td>temporal–content composition</td><td>G4, G6, G8</td></tr>
+<tr><td>TCC-4</td><td>multi-step state-dependent computation</td><td>G4, G6, G8</td></tr>
+<tr><td>held-out operator combos</td><td>composition, not coverage memorization</td><td>G5, G6</td></tr>
+</table>
+
+<h2 id="qualify">9. Qualification gates</h2>
+<table>
+<tr><th>#</th><th>Gate</th><th>Pass evidence</th></tr>
+<tr><td>1</td><td>Mathematical integrity</td><td>typed invariants remain valid through hard execution</td></tr>
+<tr><td>2</td><td>Gradient qualification</td><td>finite/nonzero gradients reach relevant controller parameters</td></tr>
+<tr><td>3</td><td>Soft-to-hard transfer</td><td>hard deployment retains soft-trained performance</td></tr>
+<tr><td>4</td><td>Answer-only learning</td><td>no external instruction traces; gradients alone solve the qualification episodes</td></tr>
+<tr><td>5</td><td>Reduced authored knowledge</td><td>no task-specific conditional macros needed</td></tr>
+<tr><td>6</td><td>Composition generalization</td><td>held-out operator combinations solve</td></tr>
+<tr><td>7</td><td>Efficiency</td><td>measured, lower training cost at matched accuracy on held-out screening split with a fixed log grid for λ_C</td></tr>
+<tr><td>8</td><td>Competitive performance</td><td>matches or exceeds qualified 3.0 reference</td></tr>
+</table>
+
+<h2 id="roadmap">10. Compatibility and roadmap</h2>
+<ol>
+<li><b>Ship 3.0 reference.</b> Preserve current qualified behavior as the comparison point.</li>
+<li><b>Implement arms C and D:</b> factorized typed controller, soft and hard-forward STE, no authored macros.</li>
+<li><b>Measure gate behavior:</b> parameter count, rollout latency, gradient norms, invariant drift, training FLOPs/wall time.</li>
+<li><b>Measure soft→hard transfer:</b> reject any candidate whose relaxed execution violates typed invariants.</li>
+<li><b>Test answer-only:</b> same frozen eval splits; tune no controller weights after freezing the evaluation split.</li>
+<li><b>Expand winners:</b> 5 seeds, then 20-seed confirmation on TCC plus one new held-out task.</li>
+<li><b>Add discovery loop:</b> consolidate successful factorized programs; evaluate primitive reuse.</li>
+</ol>
+<p class="caption">Design source: DeepSeek review critique (2026-12-08), corrected for operator/operand structure, soft-state validity, per-component masks, and learning evidence. No code in this document changes the existing 3.0 baseline. All new claims in §§4–9 are candidates until implemented and measured.</p>
+</body>
+</html>

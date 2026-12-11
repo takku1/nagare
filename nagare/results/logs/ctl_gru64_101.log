@@ -1,0 +1,1 @@
+GRU:64 singleT s101 sel D0 0.79/0.37 D16 0.83/0.41 D64 0.79 | resel D16 0.78/0.22 D0 0.77/0.23 | pres nan | comp 0.83/0.76 | mid-swap heldcross nan | 129s

@@ -1,0 +1,47 @@
+{
+  "spec": "uca-tests/unified-computational-architecture-rev12.md, Section 7",
+  "frozen": "2026-12-09, before the first run",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "tasks": {
+    "delayed_recall": {
+      "symbols": 8,
+      "delay": 20
+    },
+    "binding": {
+      "keys": 8,
+      "values": 8,
+      "pairs": 4
+    }
+  },
+  "train": {
+    "steps": 1500,
+    "batch": 64,
+    "lr": 0.003,
+    "clip": 1.0,
+    "eval_batch": 2000
+  },
+  "oscillator": {
+    "units": 48,
+    "dt": 0.1,
+    "substeps": 2,
+    "spectral_window": 8,
+    "sparse_k": 8
+  },
+  "param_match_tolerance": 0.15,
+  "interventions": {
+    "phase_scramble": "uniform angle per unit, once at mid-sequence",
+    "amplitude_scramble": "factor uniform in [0.5, 1.5] per unit, once at mid-sequence"
+  },
+  "gates": {
+    "G1_stable": "all oscillator runs: no NaN, max |z| < 1e3",
+    "G2_learnable": "model C mean accuracy >= 0.5 on both tasks",
+    "G3_parity": "max over B-F of mean accuracy >= mean accuracy of A - 0.10, on each task",
+    "G4_phase_used": "model C delayed-recall accuracy drop under phase scramble >= 0.10"
+  },
+  "verdict": "worth a full study iff G1-G4 all pass",
+  "param_matching": "target = model C's parameter count at 48 units; every other model's size (GRU hidden width, oscillator units) is chosen as the integer giving the closest count, and must land within 15%"
+}

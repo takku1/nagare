@@ -1,0 +1,90 @@
+{"arm": "A2", "seed": 100, "probe": "tag_margin", "P": 2, "D": 16, "acc": 0.8029999732971191, "pred": 0.7}
+{"arm": "A2", "seed": 100, "probe": "tag_margin", "P": 3, "D": 16, "acc": 0.4180000126361847, "pred": 0.55}
+{"arm": "A2", "seed": 100, "probe": "tag_margin", "P": 4, "D": 16, "acc": 0.2639999985694885, "pred": 0.46}
+{"arm": "A2", "seed": 100, "probe": "tag_margin", "P": 6, "D": 16, "acc": 0.17000000178813934, "pred": 0.36}
+{"arm": "A2", "seed": 100, "probe": "tag_margin", "P": 8, "D": 16, "acc": 0.11800000071525574, "pred": 0.3}
+{"arm": "A2", "seed": 100, "probe": "pointer_swap", "cond": "intact", "follow_A": 0.796999990940094, "follow_C": null}
+{"arm": "A2", "seed": 100, "probe": "pointer_swap", "cond": "identity", "follow_A": 0.6589999794960022, "follow_C": 0.24699999392032623}
+{"arm": "A2", "seed": 100, "probe": "pointer_swap", "cond": "swap_I_from_C", "follow_A": 0.24199999868869781, "follow_C": 0.640999972820282}
+{"arm": "A2", "seed": 100, "probe": "pointer_swap", "cond": "no_I", "follow_A": 0.3070000112056732, "follow_C": 0.3230000138282776}
+{"arm": "A2", "seed": 100, "probe": "pointer_swap", "cond": "I_sparsity", "participation": 72.70130157470703, "live_edges": 512}
+{"arm": "A2", "seed": 100, "probe": "basin", "acc_readout": 0.0625, "acc_settled": 0.109375, "step_change": 0.20897206664085388, "rho_mean": 0.9607014935463667, "rho_max": 1.2293331623077393, "frac_contracting": 0.6875}
+{"arm": "A2", "seed": 100, "probe": "basin", "r": 0.1, "return_rate": 0.734375}
+{"arm": "A2", "seed": 100, "probe": "basin", "r": 0.3, "return_rate": 0.734375}
+{"arm": "A2", "seed": 100, "probe": "basin", "r": 1.0, "return_rate": 0.71875}
+{"arm": "A2", "seed": 100, "probe": "compute", "eff_params": 2633, "state_reals": 576, "flops_per_step": 24618.666666666668, "wall_ms_per_step_b64": 0.39459305541337625, "state_bytes_per_seq": 2304}
+{"arm": "A2", "seed": 101, "probe": "tag_margin", "P": 2, "D": 16, "acc": 0.6779999732971191, "pred": 0.7}
+{"arm": "A2", "seed": 101, "probe": "tag_margin", "P": 3, "D": 16, "acc": 0.3799999952316284, "pred": 0.55}
+{"arm": "A2", "seed": 101, "probe": "tag_margin", "P": 4, "D": 16, "acc": 0.23800000548362732, "pred": 0.46}
+{"arm": "A2", "seed": 101, "probe": "tag_margin", "P": 6, "D": 16, "acc": 0.17100000381469727, "pred": 0.36}
+{"arm": "A2", "seed": 101, "probe": "tag_margin", "P": 8, "D": 16, "acc": 0.12800000607967377, "pred": 0.3}
+{"arm": "A2", "seed": 101, "probe": "pointer_swap", "cond": "intact", "follow_A": 0.7070000171661377, "follow_C": null}
+{"arm": "A2", "seed": 101, "probe": "pointer_swap", "cond": "identity", "follow_A": 0.671999990940094, "follow_C": 0.3160000145435333}
+{"arm": "A2", "seed": 101, "probe": "pointer_swap", "cond": "swap_I_from_C", "follow_A": 0.3930000066757202, "follow_C": 0.5950000286102295}
+{"arm": "A2", "seed": 101, "probe": "pointer_swap", "cond": "no_I", "follow_A": 0.3959999978542328, "follow_C": 0.3930000066757202}
+{"arm": "A2", "seed": 101, "probe": "pointer_swap", "cond": "I_sparsity", "participation": 56.65959548950195, "live_edges": 512}
+{"arm": "A2", "seed": 101, "probe": "basin", "acc_readout": 0.0625, "acc_settled": 0.109375, "step_change": 0.10049856454133987, "rho_mean": 0.9370787534862757, "rho_max": 1.1699857711791992, "frac_contracting": 0.71875}
+{"arm": "A2", "seed": 101, "probe": "basin", "r": 0.1, "return_rate": 0.78125}
+{"arm": "A2", "seed": 101, "probe": "basin", "r": 0.3, "return_rate": 0.8125}
+{"arm": "A2", "seed": 101, "probe": "basin", "r": 1.0, "return_rate": 0.734375}
+{"arm": "A2", "seed": 101, "probe": "compute", "eff_params": 2633, "state_reals": 576, "flops_per_step": 24618.666666666668, "wall_ms_per_step_b64": 0.37159583330827045, "state_bytes_per_seq": 2304}
+{"arm": "A2", "seed": 102, "probe": "tag_margin", "P": 2, "D": 16, "acc": 0.7329999804496765, "pred": 0.7}
+{"arm": "A2", "seed": 102, "probe": "tag_margin", "P": 3, "D": 16, "acc": 0.37700000405311584, "pred": 0.55}
+{"arm": "A2", "seed": 102, "probe": "tag_margin", "P": 4, "D": 16, "acc": 0.28200000524520874, "pred": 0.46}
+{"arm": "A2", "seed": 102, "probe": "tag_margin", "P": 6, "D": 16, "acc": 0.1679999977350235, "pred": 0.36}
+{"arm": "A2", "seed": 102, "probe": "tag_margin", "P": 8, "D": 16, "acc": 0.13300000131130219, "pred": 0.3}
+{"arm": "A2", "seed": 102, "probe": "pointer_swap", "cond": "intact", "follow_A": 0.7269999980926514, "follow_C": null}
+{"arm": "A2", "seed": 102, "probe": "pointer_swap", "cond": "identity", "follow_A": 0.6700000166893005, "follow_C": 0.3149999976158142}
+{"arm": "A2", "seed": 102, "probe": "pointer_swap", "cond": "swap_I_from_C", "follow_A": 0.34599998593330383, "follow_C": 0.6269999742507935}
+{"arm": "A2", "seed": 102, "probe": "pointer_swap", "cond": "no_I", "follow_A": 0.4180000126361847, "follow_C": 0.43299999833106995}
+{"arm": "A2", "seed": 102, "probe": "pointer_swap", "cond": "I_sparsity", "participation": 92.44330596923828, "live_edges": 512}
+{"arm": "A2", "seed": 102, "probe": "basin", "acc_readout": 0.15625, "acc_settled": 0.171875, "step_change": 0.190586656332016, "rho_mean": 0.9383476413786411, "rho_max": 1.0739786624908447, "frac_contracting": 0.8125}
+{"arm": "A2", "seed": 102, "probe": "basin", "r": 0.1, "return_rate": 0.796875}
+{"arm": "A2", "seed": 102, "probe": "basin", "r": 0.3, "return_rate": 0.8125}
+{"arm": "A2", "seed": 102, "probe": "basin", "r": 1.0, "return_rate": 0.796875}
+{"arm": "A2", "seed": 102, "probe": "compute", "eff_params": 2633, "state_reals": 576, "flops_per_step": 24618.666666666668, "wall_ms_per_step_b64": 0.3378583332960261, "state_bytes_per_seq": 2304}
+{"arm": "A3s", "seed": 100, "probe": "tag_margin", "P": 2, "D": 16, "acc": 0.5389999747276306, "pred": 0.7}
+{"arm": "A3s", "seed": 100, "probe": "tag_margin", "P": 3, "D": 16, "acc": 0.34599998593330383, "pred": 0.55}
+{"arm": "A3s", "seed": 100, "probe": "tag_margin", "P": 4, "D": 16, "acc": 0.2540000081062317, "pred": 0.46}
+{"arm": "A3s", "seed": 100, "probe": "tag_margin", "P": 6, "D": 16, "acc": 0.16699999570846558, "pred": 0.36}
+{"arm": "A3s", "seed": 100, "probe": "tag_margin", "P": 8, "D": 16, "acc": 0.1289999932050705, "pred": 0.3}
+{"arm": "A3s", "seed": 100, "probe": "pointer_swap", "cond": "intact", "follow_A": 0.48899999260902405, "follow_C": null}
+{"arm": "A3s", "seed": 100, "probe": "pointer_swap", "cond": "identity", "follow_A": 0.48500001430511475, "follow_C": 0.5130000114440918}
+{"arm": "A3s", "seed": 100, "probe": "pointer_swap", "cond": "swap_I_from_C", "follow_A": 0.4740000069141388, "follow_C": 0.5220000147819519}
+{"arm": "A3s", "seed": 100, "probe": "pointer_swap", "cond": "no_I", "follow_A": 0.46299999952316284, "follow_C": 0.4869999885559082}
+{"arm": "A3s", "seed": 100, "probe": "pointer_swap", "cond": "I_sparsity", "participation": 91.36902618408203, "live_edges": 512}
+{"arm": "A3s", "seed": 100, "probe": "basin", "acc_readout": 0.078125, "acc_settled": 0.0625, "step_change": 0.30763766169548035, "rho_mean": 1.032829787582159, "rho_max": 1.2353404760360718, "frac_contracting": 0.4375}
+{"arm": "A3s", "seed": 100, "probe": "basin", "r": 0.1, "return_rate": 0.75}
+{"arm": "A3s", "seed": 100, "probe": "basin", "r": 0.3, "return_rate": 0.75}
+{"arm": "A3s", "seed": 100, "probe": "basin", "r": 1.0, "return_rate": 0.71875}
+{"arm": "A3s", "seed": 100, "probe": "compute", "eff_params": 2640, "state_reals": 704, "flops_per_step": 32810.666666666664, "wall_ms_per_step_b64": 0.4300111110448294, "state_bytes_per_seq": 2816}
+{"arm": "A3s", "seed": 101, "probe": "tag_margin", "P": 2, "D": 16, "acc": 0.48899999260902405, "pred": 0.7}
+{"arm": "A3s", "seed": 101, "probe": "tag_margin", "P": 3, "D": 16, "acc": 0.3160000145435333, "pred": 0.55}
+{"arm": "A3s", "seed": 101, "probe": "tag_margin", "P": 4, "D": 16, "acc": 0.24699999392032623, "pred": 0.46}
+{"arm": "A3s", "seed": 101, "probe": "tag_margin", "P": 6, "D": 16, "acc": 0.16500000655651093, "pred": 0.36}
+{"arm": "A3s", "seed": 101, "probe": "tag_margin", "P": 8, "D": 16, "acc": 0.12300000339746475, "pred": 0.3}
+{"arm": "A3s", "seed": 101, "probe": "pointer_swap", "cond": "intact", "follow_A": 0.49399998784065247, "follow_C": null}
+{"arm": "A3s", "seed": 101, "probe": "pointer_swap", "cond": "identity", "follow_A": 0.5009999871253967, "follow_C": 0.49900001287460327}
+{"arm": "A3s", "seed": 101, "probe": "pointer_swap", "cond": "swap_I_from_C", "follow_A": 0.49300000071525574, "follow_C": 0.5070000290870667}
+{"arm": "A3s", "seed": 101, "probe": "pointer_swap", "cond": "no_I", "follow_A": 0.492000013589859, "follow_C": 0.46399998664855957}
+{"arm": "A3s", "seed": 101, "probe": "pointer_swap", "cond": "I_sparsity", "participation": 102.04869079589844, "live_edges": 512}
+{"arm": "A3s", "seed": 101, "probe": "basin", "acc_readout": 0.15625, "acc_settled": 0.21875, "step_change": 0.1480206400156021, "rho_mean": 0.9858064241707325, "rho_max": 1.1264195442199707, "frac_contracting": 0.625}
+{"arm": "A3s", "seed": 101, "probe": "basin", "r": 0.1, "return_rate": 0.796875}
+{"arm": "A3s", "seed": 101, "probe": "basin", "r": 0.3, "return_rate": 0.796875}
+{"arm": "A3s", "seed": 101, "probe": "basin", "r": 1.0, "return_rate": 0.796875}
+{"arm": "A3s", "seed": 101, "probe": "compute", "eff_params": 2640, "state_reals": 704, "flops_per_step": 32810.666666666664, "wall_ms_per_step_b64": 0.4674902777171358, "state_bytes_per_seq": 2816}
+{"arm": "A3s", "seed": 102, "probe": "tag_margin", "P": 2, "D": 16, "acc": 0.503000020980835, "pred": 0.7}
+{"arm": "A3s", "seed": 102, "probe": "tag_margin", "P": 3, "D": 16, "acc": 0.3319999873638153, "pred": 0.55}
+{"arm": "A3s", "seed": 102, "probe": "tag_margin", "P": 4, "D": 16, "acc": 0.23800000548362732, "pred": 0.46}
+{"arm": "A3s", "seed": 102, "probe": "tag_margin", "P": 6, "D": 16, "acc": 0.16899999976158142, "pred": 0.36}
+{"arm": "A3s", "seed": 102, "probe": "tag_margin", "P": 8, "D": 16, "acc": 0.12700000405311584, "pred": 0.3}
+{"arm": "A3s", "seed": 102, "probe": "pointer_swap", "cond": "intact", "follow_A": 0.49799999594688416, "follow_C": null}
+{"arm": "A3s", "seed": 102, "probe": "pointer_swap", "cond": "identity", "follow_A": 0.48100000619888306, "follow_C": 0.5180000066757202}
+{"arm": "A3s", "seed": 102, "probe": "pointer_swap", "cond": "swap_I_from_C", "follow_A": 0.46799999475479126, "follow_C": 0.531000018119812}
+{"arm": "A3s", "seed": 102, "probe": "pointer_swap", "cond": "no_I", "follow_A": 0.460999995470047, "follow_C": 0.5059999823570251}
+{"arm": "A3s", "seed": 102, "probe": "pointer_swap", "cond": "I_sparsity", "participation": 108.10533905029297, "live_edges": 512}
+{"arm": "A3s", "seed": 102, "probe": "basin", "acc_readout": 0.171875, "acc_settled": 0.125, "step_change": 0.24133267998695374, "rho_mean": 0.9907149989157915, "rho_max": 1.159120798110962, "frac_contracting": 0.5625}
+{"arm": "A3s", "seed": 102, "probe": "basin", "r": 0.1, "return_rate": 0.671875}
+{"arm": "A3s", "seed": 102, "probe": "basin", "r": 0.3, "return_rate": 0.6875}
+{"arm": "A3s", "seed": 102, "probe": "basin", "r": 1.0, "return_rate": 0.546875}
+{"arm": "A3s", "seed": 102, "probe": "compute", "eff_params": 2640, "state_reals": 704, "flops_per_step": 32810.666666666664, "wall_ms_per_step_b64": 0.45052777770453967, "state_bytes_per_seq": 2816}

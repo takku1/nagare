@@ -1,0 +1,59 @@
+{
+  "registered_at": "2026-12-09T02:22:17.402351+00:00",
+  "benchmark": {
+    "inputs": [
+      "in0",
+      "in1",
+      "in2",
+      "in3"
+    ],
+    "ops": [
+      "add",
+      "sub",
+      "mul"
+    ],
+    "targets": "exact polynomial of a random expression tree; any expression equal to it with <= op budget is accepted",
+    "topologies": {
+      "chain": "depth 2-5",
+      "balanced": "depth 2-3",
+      "irregular": "random binary tree, 3-6 ops",
+      "shared": "a subtree reused (e.g. (A)op(A) or A op (A op x))"
+    },
+    "fresh_seeds": [
+      30,
+      31,
+      32
+    ],
+    "tasks_per_topology_per_seed": 100,
+    "learning_split": {
+      "train_topologies": [
+        "chain",
+        "balanced depth 2"
+      ],
+      "heldout_topologies": [
+        "balanced depth 3",
+        "irregular",
+        "shared"
+      ]
+    },
+    "check_cap_per_task": 20000,
+    "verification": "accepted constructions re-checked by exact polynomial identity AND numeric evaluation at 5 random integer points (independent verifier)"
+  },
+  "arms": {
+    "A": "forward bottom-up enumeration with observational-equivalence dedup, until target or cap",
+    "B": "exact backward construction (input outer operands only)",
+    "C": "B + exact multivariate factorization candidates (both factors become obligations)",
+    "D": "bidirectional: forward table (precomputed, cost reported separately) joined with backward residuals; outer operands may be any forward object",
+    "E": "C with learned candidate ordering",
+    "F": "D with learned candidate ordering",
+    "H": "D with a fixed heuristic ordering (join-available first, then fewest residual monomials) - reference for learning"
+  },
+  "thresholds": {
+    "R8b-Q": "arm B on fresh chains: coverage 1.0, 0 verification failures, all runs terminate under cap; 3/3",
+    "R8b-MATH": "best of C, D coverage on non-chain topologies >= B coverage + 0.05; 3/3",
+    "R8b-LEARN": "on held-out topologies, the better of E, F reaches coverage >= strongest mathematical arm (max coverage of B, C, D; ties to fewer checks) and <= 0.8x its mean checks, AND <= 0.9x the mean checks of H; 3/3",
+    "R8b-ECON": "learned arm mean wall time incl. inference <= strongest mathematical arm; 3/3",
+    "R8b-INT": "0 accepted constructions fail the independent verifier, all arms, all seeds"
+  },
+  "disclosure": "Arm B was discovered during rev8 and run on rev8 sealed tasks; this is its first confirmatory evaluation."
+}

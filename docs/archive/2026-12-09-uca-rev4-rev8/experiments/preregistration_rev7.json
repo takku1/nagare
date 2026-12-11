@@ -1,0 +1,56 @@
+{
+  "registered_at": "2026-12-09T00:22:37.173809+00:00",
+  "spec": "unified-computational-architecture-rev7.md Section 39.2",
+  "protocol": {
+    "train_combos": "all 9 minus sealed",
+    "validation": "3 leave-2-combos-out folds inside the 6 training combos (experiments/diag_rev7.FOLDS); all model selection uses validation only",
+    "sealed_test_combos": [
+      [
+        "sub",
+        "mul"
+      ],
+      [
+        "mul",
+        "add"
+      ],
+      [
+        "add",
+        "sub"
+      ]
+    ],
+    "sealed_test_instances": "fresh task seeds 10, 11, 12 (120 tasks each); never used before this run",
+    "note": "sealed combos were evaluated (not tuned) in rev6; rev7 selection never touched them",
+    "labels": "obligation-contract labels (enumerated, charged) for every arm",
+    "primary_metric": "single-shot success (steps=2: one commit opportunity per unit after its inputs are ready); 6-step success reported as secondary",
+    "selection_rule": "per architecture, the sweep config with the highest validation mean single-shot success; ties to fewer parameters"
+  },
+  "thresholds": {
+    "P7-L3": {
+      "arm": "token split+comm",
+      "heldout_success_min": 0.5,
+      "ratio_vs_strongest_control_min": 10,
+      "floor": 0.01,
+      "controls": [
+        "uniform",
+        "untrained"
+      ],
+      "seeds_required": "3/3"
+    },
+    "P7-COMM": {
+      "margin": 0.3,
+      "definition": "split+comm minus max(split no-comm retrained, split+comm with shuffled messages)",
+      "seeds_required": "3/3"
+    },
+    "P7-DIST": {
+      "vs": "best of C1 central MLP and C2 central relational, each selected on validation",
+      "advantage_margin": 0.05,
+      "noninferiority_margin": 0.05,
+      "seeds_required": "3/3 same verdict, else mixed"
+    },
+    "P7-ENC": {
+      "claim": "token encoder beats rev6 GRU fabric on split+comm",
+      "margin": 0.2,
+      "seeds_required": "3/3"
+    }
+  }
+}

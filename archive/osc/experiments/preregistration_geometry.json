@@ -1,0 +1,43 @@
+{
+  "question": "Is the rev12.5 dry-run memory advantage a property of directional (geometric) latent state and relational readout rather than of oscillation? If yes, rev13 (Adaptive Geometric Dynamical Fabric) becomes the canonical spec.",
+  "frozen": "2026-12-09, before the first run",
+  "seeds": [0, 1, 2],
+  "steps": 400,
+  "batch": 64,
+  "lr": 0.003,
+  "clip": 1.0,
+  "eval_n": 1000,
+  "param_target": "model C at 48 units (7,256 parameters); every model sized to the closest count, within 15%",
+  "tasks": {
+    "recall60": "symbol, 60 blanks, query -> symbol",
+    "recall120": "symbol, 120 blanks, query -> symbol",
+    "binding2": "2 key-value pairs, query key -> value",
+    "binding4": "4 key-value pairs, query key -> value",
+    "transform20": "symbol s, 20 blanks, operator token o in 0..3 -> (s + o) mod 8 (a transformation of stored information)"
+  },
+  "models": {
+    "A": "GRU",
+    "IRNN": "ReLU RNN, identity-initialized recurrence (neutral real memory)",
+    "ORNN": "tanh RNN, orthogonal-initialized recurrence (norm-preserving geometry at init)",
+    "LRU": "linear recurrent unit: complex diagonal recurrence, |lambda| initialized in [0.9, 0.999] (strong conventional long memory)",
+    "Cf": "nonlinear coupled oscillators (rev12 model C)",
+    "R": "Cf with omega = 0, frozen (zero-frequency real-pair directional state)",
+    "Hq": "Cf dynamics, relational-only readout: edge products z_i conj(z_j) on top-8 coupling edges, no raw activations",
+    "N": "Cf with every state normalized to unit modulus after each substep (amplitude removed)",
+    "Fz": "Cf with coupling frozen at its random initialization"
+  },
+  "interventions": "mid-sequence: relative-phase randomization, amplitude scramble x U[0.5,1.5], global rotation (one common angle)",
+  "criteria_for_true": {
+    "T1_not_oscillation": "on recall60 and recall120, mean accuracy of R >= mean accuracy of Cf - 0.05",
+    "T2_direction_not_amplitude": "for Cf and for R on recall60: amplitude-scramble accuracy >= unmodified - 0.05, and relative-phase randomization lowers accuracy by >= 0.50",
+    "T4_relational_robustness_is_readout": "on recall60: Hq global-rotation accuracy >= Hq accuracy - 0.05, and Cf global-rotation accuracy <= Cf accuracy - 0.20",
+    "T5_amplitude_unnecessary": "on recall60, mean accuracy of N >= mean accuracy of Cf - 0.05"
+  },
+  "canon_rule": "rev13 becomes canonical iff T1, T2, T4 and T5 all pass; otherwise rev13 is recorded as a proposal and the failing criteria are reported",
+  "descriptive_not_gated": [
+    "H2: best geometric-family model (Cf, R, Hq, N) vs best conventional (A, IRNN, ORNN, LRU) per task",
+    "learned vs frozen coupling (Cf vs Fz)",
+    "binding and transformation difficulty",
+    "dynamics diagnostics: energy, effective dimensionality, coherence"
+  ]
+}

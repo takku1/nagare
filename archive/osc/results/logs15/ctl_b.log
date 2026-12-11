@@ -1,0 +1,42 @@
+100 bg4 BGRU15 0.001 23 acc=0.526 pc=0.323 bg4=0.526 bg4_pc=0.323 10s
+100 bg4 BGRU15 0.003 23 acc=0.881 pc=0.790 bg4=0.881 bg4_pc=0.790 9s
+100 bg4 BGRU15 0.01 23 acc=0.985 pc=0.977 bg4=0.985 bg4_pc=0.977 9s
+101 bg4 BGRU15 0.001 23 acc=0.500 pc=0.262 bg4=0.500 bg4_pc=0.262 9s
+101 bg4 BGRU15 0.003 23 acc=0.853 pc=0.751 bg4=0.853 bg4_pc=0.751 10s
+101 bg4 BGRU15 0.01 23 acc=0.987 pc=0.967 bg4=0.987 bg4_pc=0.967 11s
+102 bg4 BGRU15 0.001 23 acc=0.525 pc=0.285 bg4=0.525 bg4_pc=0.285 10s
+102 bg4 BGRU15 0.003 23 acc=0.874 pc=0.787 bg4=0.874 bg4_pc=0.787 10s
+102 bg4 BGRU15 0.01 23 acc=0.982 pc=0.954 bg4=0.982 bg4_pc=0.954 10s
+100 bg4 TF15 0.001 28 acc=0.252 pc=0.021 bg4=0.252 bg4_pc=0.021 6s
+100 bg4 TF15 0.003 28 acc=0.253 pc=0.023 bg4=0.253 bg4_pc=0.023 6s
+100 bg4 TF15 0.01 28 acc=0.249 pc=0.009 bg4=0.249 bg4_pc=0.009 6s
+101 bg4 TF15 0.001 28 acc=0.264 pc=0.022 bg4=0.264 bg4_pc=0.022 6s
+101 bg4 TF15 0.003 28 acc=0.277 pc=0.025 bg4=0.277 bg4_pc=0.025 6s
+101 bg4 TF15 0.01 28 acc=0.225 pc=0.006 bg4=0.225 bg4_pc=0.006 6s
+102 bg4 TF15 0.001 28 acc=0.252 pc=0.028 bg4=0.252 bg4_pc=0.028 6s
+102 bg4 TF15 0.003 28 acc=0.237 pc=0.025 bg4=0.237 bg4_pc=0.025 6s
+102 bg4 TF15 0.01 28 acc=0.234 pc=0.012 bg4=0.234 bg4_pc=0.012 6s
+100 bg4 GRU 0.001 38 acc=0.249 pc=0.020 bg4=0.249 bg4_pc=0.020 6s
+100 bg4 GRU 0.003 38 acc=0.247 pc=0.027 bg4=0.247 bg4_pc=0.027 6s
+100 bg4 GRU 0.01 38 acc=0.248 pc=0.045 bg4=0.248 bg4_pc=0.045 6s
+101 bg4 GRU 0.001 38 acc=0.233 pc=0.025 bg4=0.233 bg4_pc=0.025 6s
+101 bg4 GRU 0.003 38 acc=0.246 pc=0.024 bg4=0.246 bg4_pc=0.024 6s
+101 bg4 GRU 0.01 38 acc=0.260 pc=0.035 bg4=0.260 bg4_pc=0.035 6s
+102 bg4 GRU 0.001 38 acc=0.233 pc=0.025 bg4=0.233 bg4_pc=0.025 6s
+102 bg4 GRU 0.003 38 acc=0.232 pc=0.042 bg4=0.232 bg4_pc=0.042 5s
+102 bg4 GRU 0.01 38 acc=0.243 pc=0.040 bg4=0.243 bg4_pc=0.040 6s
+100 bg4 MulGRU 0.001 30 acc=0.249 pc=0.045 bg4=0.249 bg4_pc=0.045 6s
+100 bg4 MulGRU 0.003 30 acc=0.402 pc=0.179 bg4=0.402 bg4_pc=0.179 6s
+100 bg4 MulGRU 0.01 30 acc=0.871 pc=0.776 bg4=0.871 bg4_pc=0.776 6s
+101 bg4 MulGRU 0.001 30 acc=0.259 pc=0.122 bg4=0.259 bg4_pc=0.122 6s
+101 bg4 MulGRU 0.003 30 acc=0.361 pc=0.106 bg4=0.361 bg4_pc=0.106 6s
+101 bg4 MulGRU 0.01 30 acc=0.684 pc=0.567 bg4=0.684 bg4_pc=0.567 6s
+102 bg4 MulGRU 0.001 30 acc=0.264 pc=0.058 bg4=0.264 bg4_pc=0.058 6s
+102 bg4 MulGRU 0.003 30 acc=0.301 pc=0.074 bg4=0.301 bg4_pc=0.074 6s
+102 bg4 MulGRU 0.01 30 acc=0.773 pc=0.598 bg4=0.773 bg4_pc=0.598 6s
+100 compose2 BGRU15 0.001 23 acc=0.518  7s
+100 compose2 BGRU15 0.003 23 acc=0.570  7s
+100 compose2 BGRU15 0.01 23 acc=0.797  7s
+101 compose2 BGRU15 0.001 23 acc=0.519  7s
+101 compose2 BGRU15 0.003 23 acc=0.501  7s
+101 compose2 BGRU15 0.01 23 acc=0.776  7s

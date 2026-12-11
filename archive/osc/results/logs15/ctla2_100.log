@@ -1,0 +1,18 @@
+100 bg4 FHRR15 0.001 35 acc=0.994 pc=0.989 bg4=0.994 bg4_pc=0.989 9s
+100 bg4 FHRR15 0.003 35 acc=0.999 pc=0.994 bg4=0.999 bg4_pc=0.994 9s
+100 bg4 FHRR15 0.01 35 acc=0.998 pc=0.998 bg4=0.998 bg4_pc=0.998 9s
+100 bg4 RBIL15 0.001 24 acc=0.945 pc=0.868 bg4=0.945 bg4_pc=0.868 9s
+100 bg4 RBIL15 0.003 24 acc=0.997 pc=0.987 bg4=0.997 bg4_pc=0.987 9s
+100 bg4 RBIL15 0.01 24 acc=0.991 pc=0.973 bg4=0.991 bg4_pc=0.973 10s
+100 compose2 FHRR15 0.001 35 acc=1.000  8s
+100 compose2 FHRR15 0.003 35 acc=1.000  8s
+100 compose2 FHRR15 0.01 35 acc=0.998  7s
+100 compose2 RBIL15 0.001 24 acc=0.574  7s
+100 compose2 RBIL15 0.003 24 acc=0.908  7s
+100 compose2 RBIL15 0.01 24 acc=0.973  7s
+100 role FHRR15 0.001 35 acc=0.790  10s
+100 role FHRR15 0.003 35 acc=0.952  9s
+100 role FHRR15 0.01 35 acc=0.986  10s
+100 role RBIL15 0.001 24 acc=0.380  10s
+100 role RBIL15 0.003 24 acc=0.765  10s
+100 role RBIL15 0.01 24 acc=0.435  10s

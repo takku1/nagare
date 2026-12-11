@@ -1,0 +1,4 @@
+101 compose2 GX14q0 0.003 acc=0.995 13s
+101 compose2 GX14q2 0.003 acc=0.821 13s
+101 bg4 GX14q0 0.003 acc=0.992 pc=0.988 21s
+101 bg4 GX14q2 0.003 acc=0.992 pc=0.987 24s

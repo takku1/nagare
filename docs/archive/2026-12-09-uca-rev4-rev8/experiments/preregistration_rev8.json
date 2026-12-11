@@ -1,0 +1,30 @@
+{
+  "registered_at": "2026-12-09T01:38:28.554596+00:00",
+  "benchmark": "B4-poly: observe only the target polynomial (monomials + coefficients) of a depth-2 goal; construct (t0, out) with no declared intermediate obligation; terminal acceptance = exact polynomial identity (unchanged)",
+  "protocol": {
+    "train_combos": "6 rev7 training op pairs (structure of the generating expression; never shown to the model)",
+    "validation": "same 3 leave-2-pairs-out folds as rev7; all selection on validation",
+    "sealed": "rev7 sealed op pairs, fresh seeds 20,21,22, 120 tasks each; new benchmark and new input representation, but the op pairs were evaluated in rev6/rev7 (disclosed)",
+    "labels": "no contract filter; label convention ('canon' vocabulary-first two-step derivation vs 'set' of all accepted actions per slot) chosen on validation",
+    "metric": "single-shot (steps=2)",
+    "selection_rule": "per architecture, highest validation mean; ties to fewer parameters"
+  },
+  "thresholds": {
+    "R8-B4": {
+      "arm": "central relational over polynomial tokens",
+      "heldout_min": 0.5,
+      "ratio_vs_uniform_min": 10,
+      "floor": 0.01,
+      "seeds": "3/3"
+    },
+    "R8-REP": {
+      "claim": "relational beats MLP over the dense coefficient vector",
+      "margin": 0.2,
+      "seeds": "3/3"
+    },
+    "R8-ECON": {
+      "claim": "learned single-shot + verified fallback to enumeration has lower measured mean wall time per task than enumeration alone, both at 100% final success",
+      "seeds": "3/3"
+    }
+  }
+}

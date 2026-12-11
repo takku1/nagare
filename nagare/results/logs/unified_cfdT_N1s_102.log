@@ -1,0 +1,1 @@
+N1s cfdT s102 sel D0 1.00/0.99 D16 1.00/0.98 D64 0.99 | resel D16 0.91/0.01 D0 1.00/0.00 | pres 0.99 | comp 0.97/0.68 | mid-swap heldcross 0.68 | 901s

@@ -1,0 +1,21 @@
+102 role GX15sa 0.003 32 acc=0.997  24s
+102 role GX15ra 0.003 32 acc=0.999  20s
+102 role GX15sa3 0.003 32 acc=0.998  18s
+102 kk GX15sa 0.003 32 acc=0.983  18s
+102 kk GX15ra 0.003 32 acc=0.974  26s
+102 kk GX15sa3 0.003 32 acc=0.984  27s
+102 compose2 GX15sa 0.003 32 acc=0.997  20s
+102 compose2 GX15ra 0.003 32 acc=0.997  20s
+102 compose2 GX15sa3 0.003 32 acc=0.998  19s
+102 compose2_opkey GX15sa 0.003 32 acc=0.998  18s
+102 compose2_opkey GX15ra 0.003 32 acc=0.998  19s
+102 compose2_opkey GX15sa3 0.003 32 acc=0.998  20s
+102 bg4 GX15sa 0.003 32 acc=0.997 pc=0.991 bg4=0.997 bg4_pc=0.991 28s
+102 bg4 GX15ra 0.003 32 acc=0.998 pc=0.992 bg4=0.998 bg4_pc=0.992 29s
+102 bg4 GX15sa3 0.003 32 acc=0.995 pc=0.994 bg4=0.995 bg4_pc=0.994 26s
+102 transform20 GX15sa 0.003 32 acc=1.000  58s
+102 transform20 GX15ra 0.003 32 acc=1.000  62s
+102 transform20 GX15sa3 0.003 32 acc=1.000  58s
+102 transform_perm20 GX15sa 0.003 32 acc=1.000  64s
+102 transform_perm20 GX15ra 0.003 32 acc=1.000  64s
+102 transform_perm20 GX15sa3 0.003 32 acc=1.000  58s

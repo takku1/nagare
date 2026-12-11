@@ -1,0 +1,27 @@
+{
+  "question": "Does the rev13.1 geometric fabric with phasor binding (bind-write + unbind-readout, osc/geo2.py) solve recall, binding and transformation, beat conventional baselines on binding, and do so through the geometric mechanism? Decides whether rev13.1 becomes canonical.",
+  "frozen": "2026-12-09, before the first confirmation run. GX was designed after the geometry experiment, using seed 0 dev runs; confirmation uses fresh seeds never used in development. Seeds raised from 3 to 5 before any confirmation run, per research/03-methods-validation.md (gates on 5 seeds remain a stated limitation; that review recommends 10).",
+  "seeds": [10, 11, 12, 13, 14],
+  "steps": 1000,
+  "batch": 64,
+  "lr": 0.003,
+  "clip": 1.0,
+  "eval_n": 1000,
+  "param_target": "model C at 48 units (7,256 parameters); every model within 15%",
+  "tasks": ["recall60", "recall120", "binding2", "binding4", "transform20"],
+  "models": {
+    "A": "GRU", "IRNN": "identity ReLU RNN", "ORNN": "orthogonal tanh RNN", "LRU": "linear recurrent unit",
+    "Cf": "rev12 nonlinear oscillator", "Hq": "relational-only readout",
+    "GX": "rev13.1 geometric fabric with phasor binding",
+    "GXnb": "GX without bind-write", "GXnu": "GX without unbind-readout", "GX0": "GX with omega = 0 frozen"
+  },
+  "interventions": "mid-sequence: relative-phase randomization, amplitude scramble x U[0.5,1.5], global rotation",
+  "criteria": {
+    "C1_perfect": "GX mean accuracy >= 0.99 on every task",
+    "C2_beats_conventional_on_binding": "GX binding4 mean >= best of (A, IRNN, ORNN, LRU) binding4 mean + 0.10",
+    "C3_mechanism_is_causal": "binding4: GX - GXnb >= 0.30; transform20: GX - GXnu >= 0.30",
+    "C4_geometric": "GX binding4: unmodified - phase-randomized >= 0.30 and unmodified - amplitude-scrambled <= 0.05"
+  },
+  "canon_rule": "rev13.1 becomes canonical iff C1-C4 all pass",
+  "descriptive": ["GX0 vs GX (does rotation matter for GX?)", "per-seed stability", "diagnostics"]
+}

@@ -1,0 +1,1743 @@
+{
+  "runs": [
+    {
+      "seed": 30,
+      "train_C": {
+        "examples": 3889,
+        "positives": 1682,
+        "charged_checks": 2673317,
+        "seconds": 76.6
+      },
+      "train_D": {
+        "examples": 22950,
+        "positives": 6731,
+        "charged_checks": 36249999,
+        "seconds": 793.5
+      },
+      "arms": {
+        "A": {
+          "all": {
+            "n": 400,
+            "coverage": 0.6325,
+            "mean_checks": 8876.075,
+            "mean_ms": 23.62321549997432,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.73,
+            "mean_checks": 6549.59,
+            "mean_ms": 14.728030999958719,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.6,
+            "mean_checks": 9651.57,
+            "mean_ms": 26.588276999979524,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.52,
+            "mean_checks": 11070.624,
+            "mean_ms": 30.96535919996677,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 2556.3,
+              "mean_ms": 4.7028660000432865,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.24,
+              "mean_checks": 15978.96,
+              "mean_ms": 48.84455200011871,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.73,
+              "mean_checks": 6549.59,
+              "mean_ms": 14.728030999958719,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.59,
+              "mean_checks": 9843.31,
+              "mean_ms": 22.49566299989965,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.59,
+              "mean_checks": 9843.77,
+              "mean_ms": 30.49545899995792,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.3794466403162056
+        },
+        "B": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8175,
+            "mean_checks": 4258.135,
+            "mean_ms": 14.120418749976125,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 1123.98,
+            "mean_ms": 3.435519999911776,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.7566666666666667,
+            "mean_checks": 5302.8533333333335,
+            "mean_ms": 17.68205166666424,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.74,
+            "mean_checks": 6124.176,
+            "mean_ms": 20.4001719999942,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.84,
+              "mean_checks": 1196.24,
+              "mean_ms": 4.091450000014447,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.36,
+              "mean_checks": 13867.26,
+              "mean_ms": 47.752697999894735,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 1123.98,
+              "mean_ms": 3.435519999911776,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.83,
+              "mean_checks": 4348.54,
+              "mean_ms": 13.085649000004196,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.84,
+              "mean_checks": 4028.27,
+              "mean_ms": 14.038432000033936,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.162079510703364
+        },
+        "C": {
+          "all": {
+            "n": 400,
+            "coverage": 0.96,
+            "mean_checks": 1945.1,
+            "mean_ms": 87.06431650000468,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 1015.89,
+            "mean_ms": 38.69062900002973,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.9466666666666667,
+            "mean_checks": 2254.8366666666666,
+            "mean_ms": 103.18887899999633,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.944,
+            "mean_checks": 2632.164,
+            "mean_ms": 121.32585120002477,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.96,
+              "mean_checks": 368.2,
+              "mean_ms": 12.504017999854113,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.82,
+              "mean_checks": 6255.74,
+              "mean_ms": 270.95123800016154,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 1015.89,
+              "mean_ms": 38.69062900002973,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.95,
+              "mean_checks": 2288.31,
+              "mean_ms": 121.4965669999583,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 1164.23,
+              "mean_ms": 46.34244200002286,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0286458333333333
+        },
+        "D": {
+          "all": {
+            "n": 400,
+            "coverage": 0.895,
+            "mean_checks": 2876.8775,
+            "mean_ms": 82.99598800000695,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.97,
+            "mean_checks": 1242.49,
+            "mean_ms": 37.36868300002243,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.87,
+            "mean_checks": 3421.673333333333,
+            "mean_ms": 98.20508966666846,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.844,
+            "mean_checks": 4102.08,
+            "mean_ms": 117.52481199999602,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 19.64,
+              "mean_ms": 1.60647800003062,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.58,
+              "mean_checks": 10905.5,
+              "mean_ms": 310.96605399998225,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.97,
+              "mean_checks": 1242.49,
+              "mean_ms": 37.36868300002243,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.93,
+              "mean_checks": 2347.39,
+              "mean_ms": 65.65044599999965,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.89,
+              "mean_checks": 2455.06,
+              "mean_ms": 72.67855699999927,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.1312849162011174
+        },
+        "E": {
+          "all": {
+            "n": 400,
+            "coverage": 0.9625,
+            "mean_checks": 1313.02,
+            "mean_ms": 74.4050820000075,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 339.11,
+            "mean_ms": 18.851267000027292,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.95,
+            "mean_checks": 1637.6566666666668,
+            "mean_ms": 92.92302033333424,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.948,
+            "mean_checks": 1904.128,
+            "mean_ms": 107.92247759999009,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.96,
+              "mean_checks": 305.3,
+              "mean_ms": 17.925734000054945,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.84,
+              "mean_checks": 4959.32,
+              "mean_ms": 295.259608000124,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 339.11,
+              "mean_ms": 18.851267000027292,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.95,
+              "mean_checks": 1560.15,
+              "mean_ms": 95.50727899999401,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 720.51,
+              "mean_ms": 26.669110999919212,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -0.9974025974025974
+        },
+        "F": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8975,
+            "mean_checks": 2110.165,
+            "mean_ms": 80.36875600010717,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 484.06,
+            "mean_ms": 18.910828000061883,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.87,
+            "mean_checks": 2652.2,
+            "mean_ms": 100.85473200012227,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.844,
+            "mean_checks": 3181.752,
+            "mean_ms": 120.24816280011146,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 4.44,
+              "mean_ms": 3.8875780001762905,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.58,
+              "mean_checks": 8493.62,
+              "mean_ms": 404.2935519999446,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 484.06,
+              "mean_ms": 18.910828000061883,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.93,
+              "mean_checks": 1474.03,
+              "mean_ms": 40.21452000015415,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.89,
+              "mean_checks": 2233.54,
+              "mean_ms": 58.25911100015219,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0501392757660166
+        },
+        "H": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8975,
+            "mean_checks": 2110.125,
+            "mean_ms": 81.03313749996232,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 473.2,
+            "mean_ms": 9.874629999976605,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.87,
+            "mean_checks": 2655.766666666667,
+            "mean_ms": 104.75263999995757,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.844,
+            "mean_checks": 3186.424,
+            "mean_ms": 125.1607095999716,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 2.48,
+              "mean_ms": 2.712291999887384,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.58,
+              "mean_checks": 8531.46,
+              "mean_ms": 360.91309399980673,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 473.2,
+              "mean_ms": 9.874629999976605,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.93,
+              "mean_checks": 1467.35,
+              "mean_ms": 52.307215000018914,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.89,
+              "mean_checks": 2232.98,
+              "mean_ms": 80.13801200000671,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0501392757660166
+        },
+        "Hc": {
+          "all": {
+            "n": 400,
+            "coverage": 0.9625,
+            "mean_checks": 1363.19,
+            "mean_ms": 68.5376697500169,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 330.51,
+            "mean_ms": 19.49917200006894,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.95,
+            "mean_checks": 1707.4166666666667,
+            "mean_ms": 84.88383566666623,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.948,
+            "mean_checks": 1989.496,
+            "mean_ms": 97.89151280001533,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.96,
+              "mean_checks": 297.02,
+              "mean_ms": 19.845449999920675,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.84,
+              "mean_checks": 5139.54,
+              "mean_ms": 311.44276800001535,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 330.51,
+              "mean_ms": 19.49917200006894,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.95,
+              "mean_checks": 1674.86,
+              "mean_ms": 73.4003460000531,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 729.11,
+              "mean_ms": 15.607051999977557,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0285714285714285
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "train_C": {
+        "examples": 3407,
+        "positives": 1628,
+        "charged_checks": 2123129,
+        "seconds": 59.5
+      },
+      "train_D": {
+        "examples": 21039,
+        "positives": 7229,
+        "charged_checks": 29285691,
+        "seconds": 526.2
+      },
+      "arms": {
+        "A": {
+          "all": {
+            "n": 400,
+            "coverage": 0.6025,
+            "mean_checks": 9628.0925,
+            "mean_ms": 18.40704850003931,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.77,
+            "mean_checks": 6924.76,
+            "mean_ms": 12.974970000013855,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.5466666666666666,
+            "mean_checks": 10529.203333333333,
+            "mean_ms": 20.217741333381127,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.456,
+            "mean_checks": 12258.588,
+            "mean_ms": 23.610590000076627,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 1882.28,
+              "mean_ms": 3.2534979999036295,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.22,
+              "mean_checks": 15886.28,
+              "mean_ms": 31.171576000124332,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.77,
+              "mean_checks": 6924.76,
+              "mean_ms": 12.974970000013855,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.53,
+              "mean_checks": 11346.1,
+              "mean_ms": 21.401749000087875,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.5,
+              "mean_checks": 11357.23,
+              "mean_ms": 22.038938000041526,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.4107883817427387
+        },
+        "B": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8225,
+            "mean_checks": 4663.77,
+            "mean_ms": 11.459253499992883,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 1168.69,
+            "mean_ms": 2.3668260000522423,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.7633333333333333,
+            "mean_checks": 5828.796666666667,
+            "mean_ms": 14.490062666639764,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.732,
+            "mean_checks": 6864.756,
+            "mean_ms": 17.10595439997269,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.92,
+              "mean_checks": 649.0,
+              "mean_ms": 1.4106039999751374,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.4,
+              "mean_checks": 13333.26,
+              "mean_ms": 36.48773999968398,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 1168.69,
+              "mean_ms": 2.3668260000522423,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.84,
+              "mean_checks": 4822.79,
+              "mean_ms": 11.3416780001171,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.79,
+              "mean_checks": 5672.47,
+              "mean_ms": 13.179337999972631,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.1458966565349544
+        },
+        "C": {
+          "all": {
+            "n": 400,
+            "coverage": 0.96,
+            "mean_checks": 1954.5875,
+            "mean_ms": 77.0243272499738,
+            "verify_failures": 2
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 883.42,
+            "mean_ms": 27.891009999930247,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.9466666666666667,
+            "mean_checks": 2311.6433333333334,
+            "mean_ms": 93.40209966665498,
+            "verify_failures": 2
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.936,
+            "mean_checks": 2762.632,
+            "mean_ms": 111.90989760002412,
+            "verify_failures": 2
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 56.7,
+              "mean_ms": 0.8631099998092395,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.84,
+              "mean_checks": 6138.8,
+              "mean_ms": 284.2858299999716,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 883.42,
+              "mean_ms": 27.891009999930247,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.96,
+              "mean_checks": 2122.58,
+              "mean_ms": 91.71602100010205,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.96,
+              "mean_checks": 1714.6,
+              "mean_ms": 45.91580799997246,
+              "verify_failures": 2
+            }
+          },
+          "extra_ops_mean": -0.9947916666666666
+        },
+        "D": {
+          "all": {
+            "n": 400,
+            "coverage": 0.865,
+            "mean_checks": 3580.2125,
+            "mean_ms": 75.78580225001588,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 1187.88,
+            "mean_ms": 20.008801000076346,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.8266666666666667,
+            "mean_checks": 4377.656666666667,
+            "mean_ms": 94.37813599999572,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.792,
+            "mean_checks": 5250.5,
+            "mean_ms": 112.98156639997615,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 13.44,
+              "mean_ms": 1.3609840000935947,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.5,
+              "mean_checks": 12063.7,
+              "mean_ms": 301.22313199994096,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 1187.88,
+              "mean_ms": 20.008801000076346,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.91,
+              "mean_checks": 3132.64,
+              "mean_ms": 67.86590099998648,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.82,
+              "mean_checks": 3961.76,
+              "mean_ms": 63.976448999983404,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.1358381502890174
+        },
+        "E": {
+          "all": {
+            "n": 400,
+            "coverage": 0.97,
+            "mean_checks": 1223.8,
+            "mean_ms": 53.623129000020526,
+            "verify_failures": 2
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 325.64,
+            "mean_ms": 11.45508499997959,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.96,
+            "mean_checks": 1523.1866666666667,
+            "mean_ms": 67.67914366670084,
+            "verify_failures": 2
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.952,
+            "mean_checks": 1823.952,
+            "mean_ms": 81.0910436000122,
+            "verify_failures": 2
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 19.36,
+              "mean_ms": 0.6196440001440351,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.84,
+              "mean_checks": 4220.7,
+              "mean_ms": 222.80152600000292,
+              "verify_failures": 1
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 325.64,
+              "mean_ms": 11.45508499997959,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.97,
+              "mean_checks": 1253.61,
+              "mean_ms": 64.57856900000479,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.99,
+              "mean_checks": 1195.92,
+              "mean_ms": 26.748277000024245,
+              "verify_failures": 1
+            }
+          },
+          "extra_ops_mean": -0.865979381443299
+        },
+        "F": {
+          "all": {
+            "n": 400,
+            "coverage": 0.865,
+            "mean_checks": 2765.7325,
+            "mean_ms": 75.35540025005048,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 488.22,
+            "mean_ms": 12.197847000097681,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.8266666666666667,
+            "mean_checks": 3524.903333333333,
+            "mean_ms": 96.40791800003474,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.792,
+            "mean_checks": 4228.94,
+            "mean_ms": 115.29675040001894,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 4.72,
+              "mean_ms": 1.96375600011379,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.5,
+              "mean_checks": 10070.38,
+              "mean_ms": 311.5151359999436,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 488.22,
+              "mean_ms": 12.197847000097681,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.91,
+              "mean_checks": 1891.42,
+              "mean_ms": 54.35950600003707,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.82,
+              "mean_checks": 3645.74,
+              "mean_ms": 78.12480200003847,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0895953757225434
+        },
+        "H": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8625,
+            "mean_checks": 2767.0075,
+            "mean_ms": 63.056355750036346,
+            "verify_failures": 1
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 473.38,
+            "mean_ms": 9.45123199997397,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.8233333333333334,
+            "mean_checks": 3531.55,
+            "mean_ms": 80.92473033339047,
+            "verify_failures": 1
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.788,
+            "mean_checks": 4237.38,
+            "mean_ms": 96.82409960005316,
+            "verify_failures": 1
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 2.4,
+              "mean_ms": 1.4278840000770288,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.5,
+              "mean_checks": 10091.38,
+              "mean_ms": 263.61511800008884,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 473.38,
+              "mean_ms": 9.45123199997397,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.91,
+              "mean_checks": 1914.52,
+              "mean_ms": 46.64304200006882,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.81,
+              "mean_checks": 3633.24,
+              "mean_ms": 63.60964800001966,
+              "verify_failures": 1
+            }
+          },
+          "extra_ops_mean": -1.0492753623188407
+        },
+        "Hc": {
+          "all": {
+            "n": 400,
+            "coverage": 0.975,
+            "mean_checks": 1197.605,
+            "mean_ms": 49.42021200004092,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 335.34,
+            "mean_ms": 10.87766399998145,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.9666666666666667,
+            "mean_checks": 1485.0266666666666,
+            "mean_ms": 62.26772800006074,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.96,
+            "mean_checks": 1778.456,
+            "mean_ms": 74.63882000010926,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 17.88,
+              "mean_ms": 0.4122679998181411,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.86,
+              "mean_checks": 4470.16,
+              "mean_ms": 209.9799360002362,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 335.34,
+              "mean_ms": 10.87766399998145,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.97,
+              "mean_checks": 1285.97,
+              "mean_ms": 58.8753650000217,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 925.09,
+              "mean_ms": 22.731717000133358,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -0.982051282051282
+        }
+      }
+    },
+    {
+      "seed": 32,
+      "train_C": {
+        "examples": 3543,
+        "positives": 1647,
+        "charged_checks": 2432449,
+        "seconds": 57.1
+      },
+      "train_D": {
+        "examples": 21213,
+        "positives": 7161,
+        "charged_checks": 30315132,
+        "seconds": 553.3
+      },
+      "arms": {
+        "A": {
+          "all": {
+            "n": 400,
+            "coverage": 0.64,
+            "mean_checks": 9188.4675,
+            "mean_ms": 18.402733000020817,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.7,
+            "mean_checks": 7979.32,
+            "mean_ms": 15.304087000004074,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.62,
+            "mean_checks": 9591.516666666666,
+            "mean_ms": 19.4356150000264,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.544,
+            "mean_checks": 11042.236,
+            "mean_ms": 22.52030480004032,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 2337.92,
+              "mean_ms": 4.012165999956778,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.18,
+              "mean_checks": 16972.24,
+              "mean_ms": 34.479407999970135,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.7,
+              "mean_checks": 7979.32,
+              "mean_ms": 15.304087000004074,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.64,
+              "mean_checks": 10518.75,
+              "mean_ms": 21.372076000006928,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.63,
+              "mean_checks": 8600.72,
+              "mean_ms": 17.68898200010881,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.3515625
+        },
+        "B": {
+          "all": {
+            "n": 400,
+            "coverage": 0.82,
+            "mean_checks": 4297.0125,
+            "mean_ms": 10.873338000033073,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 1183.68,
+            "mean_ms": 2.404967000002216,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.76,
+            "mean_checks": 5334.79,
+            "mean_ms": 13.696128333376691,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.752,
+            "mean_checks": 6103.712,
+            "mean_ms": 15.752840400025889,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.8,
+              "mean_checks": 1490.18,
+              "mean_ms": 3.4125680001307046,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.46,
+              "mean_checks": 12500.0,
+              "mean_ms": 34.81496200001857,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 1183.68,
+              "mean_ms": 2.404967000002216,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.89,
+              "mean_checks": 3427.37,
+              "mean_ms": 8.408752000068489,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.76,
+              "mean_checks": 5581.91,
+              "mean_ms": 13.56586799998695,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.1676829268292683
+        },
+        "C": {
+          "all": {
+            "n": 400,
+            "coverage": 0.9525,
+            "mean_checks": 1920.0275,
+            "mean_ms": 79.41896200004066,
+            "verify_failures": 1
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 994.61,
+            "mean_ms": 31.321857000075397,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.9366666666666666,
+            "mean_checks": 2228.5,
+            "mean_ms": 95.45133033336242,
+            "verify_failures": 1
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.932,
+            "mean_checks": 2605.356,
+            "mean_ms": 112.31900480002514,
+            "verify_failures": 1
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.96,
+              "mean_checks": 344.22,
+              "mean_ms": 11.11295800004882,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.76,
+              "mean_checks": 7294.7,
+              "mean_ms": 358.39185399992857,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 994.61,
+              "mean_ms": 31.321857000075397,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.97,
+              "mean_checks": 1637.17,
+              "mean_ms": 64.70809700002064,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 1228.87,
+              "mean_ms": 36.89348800007792,
+              "verify_failures": 1
+            }
+          },
+          "extra_ops_mean": -1.031496062992126
+        },
+        "D": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8775,
+            "mean_checks": 3154.3775,
+            "mean_ms": 71.90136874997279,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 1109.78,
+            "mean_ms": 22.01647599991702,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.8433333333333334,
+            "mean_checks": 3835.91,
+            "mean_ms": 88.52966633332471,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.812,
+            "mean_checks": 4598.212,
+            "mean_ms": 105.90603640000336,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 24.4,
+              "mean_ms": 1.6478159999314812,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.54,
+              "mean_checks": 11121.06,
+              "mean_ms": 292.2252159999334,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 1109.78,
+              "mean_ms": 22.01647599991702,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.94,
+              "mean_checks": 1984.0,
+              "mean_ms": 47.35816500004148,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.82,
+              "mean_checks": 3951.0,
+              "mean_ms": 71.2943180000002,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.1481481481481481
+        },
+        "E": {
+          "all": {
+            "n": 400,
+            "coverage": 0.9575,
+            "mean_checks": 1360.685,
+            "mean_ms": 64.9019794999731,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 447.77,
+            "mean_ms": 15.740428999979486,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.9433333333333334,
+            "mean_checks": 1664.99,
+            "mean_ms": 81.28916299997097,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.94,
+            "mean_checks": 1935.1,
+            "mean_ms": 95.05939439994108,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.96,
+              "mean_checks": 314.44,
+              "mean_ms": 12.438006000120367,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.78,
+              "mean_checks": 6102.32,
+              "mean_ms": 338.35396999973455,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 447.77,
+              "mean_ms": 15.740428999979486,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.97,
+              "mean_checks": 1031.41,
+              "mean_ms": 46.43793400009599,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.99,
+              "mean_checks": 755.18,
+              "mean_ms": 22.033566999889445,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0
+        },
+        "F": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8775,
+            "mean_checks": 2505.1025,
+            "mean_ms": 71.15239049998308,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 477.16,
+            "mean_ms": 13.398286999999982,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.8433333333333334,
+            "mean_checks": 3181.0833333333335,
+            "mean_ms": 90.40375833331079,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.812,
+            "mean_checks": 3816.236,
+            "mean_ms": 108.0413663999716,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 5.32,
+              "mean_ms": 2.2157180000067456,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.54,
+              "mean_checks": 9323.5,
+              "mean_ms": 296.22698799994396,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 477.16,
+              "mean_ms": 13.398286999999982,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.94,
+              "mean_checks": 1261.66,
+              "mean_ms": 39.53085999994073,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.82,
+              "mean_checks": 3617.18,
+              "mean_ms": 82.45906200001627,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0854700854700854
+        },
+        "H": {
+          "all": {
+            "n": 400,
+            "coverage": 0.8775,
+            "mean_checks": 2505.8125,
+            "mean_ms": 60.79109225004686,
+            "verify_failures": 0
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 0.98,
+            "mean_checks": 469.22,
+            "mean_ms": 10.958436000055372,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.8433333333333334,
+            "mean_checks": 3184.6766666666667,
+            "mean_ms": 77.40197766671069,
+            "verify_failures": 0
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.812,
+            "mean_checks": 3821.116,
+            "mean_ms": 92.54245840000658,
+            "verify_failures": 0
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 1.0,
+              "mean_checks": 2.48,
+              "mean_ms": 1.6995740002312232,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.54,
+              "mean_checks": 9325.7,
+              "mean_ms": 261.8041160001303,
+              "verify_failures": 0
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 0.98,
+              "mean_checks": 469.22,
+              "mean_ms": 10.958436000055372,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.94,
+              "mean_checks": 1260.58,
+              "mean_ms": 33.56346799999301,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.82,
+              "mean_checks": 3629.36,
+              "mean_ms": 66.89061999995829,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0940170940170941
+        },
+        "Hc": {
+          "all": {
+            "n": 400,
+            "coverage": 0.9525,
+            "mean_checks": 1351.4425,
+            "mean_ms": 58.15459724997709,
+            "verify_failures": 1
+          },
+          "chain": {
+            "n": 100,
+            "coverage": 1.0,
+            "mean_checks": 451.14,
+            "mean_ms": 13.528879000004963,
+            "verify_failures": 0
+          },
+          "nonchain": {
+            "n": 300,
+            "coverage": 0.9366666666666666,
+            "mean_checks": 1651.5433333333333,
+            "mean_ms": 73.02983666663447,
+            "verify_failures": 1
+          },
+          "heldout": {
+            "n": 250,
+            "coverage": 0.932,
+            "mean_checks": 1921.012,
+            "mean_ms": 85.54499159998522,
+            "verify_failures": 1
+          },
+          "by_topo": {
+            "balanced2": {
+              "n": 50,
+              "coverage": 0.96,
+              "mean_checks": 304.2,
+              "mean_ms": 10.45406199988065,
+              "verify_failures": 0
+            },
+            "balanced3": {
+              "n": 50,
+              "coverage": 0.74,
+              "mean_checks": 6107.66,
+              "mean_ms": 301.48150000004534,
+              "verify_failures": 1
+            },
+            "chain": {
+              "n": 100,
+              "coverage": 1.0,
+              "mean_checks": 451.14,
+              "mean_ms": 13.528879000004963,
+              "verify_failures": 0
+            },
+            "irregular": {
+              "n": 100,
+              "coverage": 0.97,
+              "mean_checks": 1070.23,
+              "mean_ms": 42.20763299997998,
+              "verify_failures": 0
+            },
+            "shared": {
+              "n": 100,
+              "coverage": 0.99,
+              "mean_checks": 678.47,
+              "mean_ms": 20.91409599996041,
+              "verify_failures": 0
+            }
+          },
+          "extra_ops_mean": -1.0341207349081365
+        }
+      }
+    }
+  ],
+  "gates": {
+    "R8b-Q": {
+      "per_seed": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    "R8b-MATH": {
+      "per_seed": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    "R8b-LEARN": {
+      "per_seed": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    "R8b-ECON": {
+      "per_seed": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    "R8b-INT": {
+      "per_seed": [
+        true,
+        false,
+        false
+      ],
+      "pass": false
+    }
+  },
+  "detail": [
+    {
+      "strongest_math": "C",
+      "learned": "E"
+    },
+    {
+      "strongest_math": "C",
+      "learned": "E"
+    },
+    {
+      "strongest_math": "C",
+      "learned": "E"
+    }
+  ]
+}

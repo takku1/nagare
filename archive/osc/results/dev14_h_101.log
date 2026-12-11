@@ -1,0 +1,5 @@
+101 bg4 GX14qm1 0.003 acc=0.996 pc=0.995 24s
+101 compose2_opkey GX14qm1 0.003 acc=1.000 17s
+101 transform20 GX14qm1 0.003 acc=1.000 54s
+101 transform_perm20 GX14qm1 0.003 acc=1.000 58s
+101 recall120 GX14qm1 0.003 acc=1.000 296s

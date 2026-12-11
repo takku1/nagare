@@ -1,0 +1,8 @@
+101 compose2 GX15nc 0.003 35 acc=1.000  18s
+101 compose2 GX15fz 0.003 35 acc=1.000  18s
+101 compose2 GX15w0 0.003 35 acc=0.999  20s
+101 compose2 GX15nq 0.003 39 acc=0.522  19s
+101 role GX15nc 0.003 35 acc=0.851  25s
+101 role GX15fz 0.003 35 acc=0.684  26s
+101 role GX15w0 0.003 35 acc=0.580  28s
+101 role GX15nq 0.003 39 acc=0.579  25s

@@ -1,0 +1,2 @@
+102 multi:core6 GX15 0.003 35 acc=0.881 recall120=1.000 bg4=0.880 bg4_pc=0.786 transform20=1.000 transform_perm20=0.783 compose2=0.653 compose2_opkey=0.973 301s
+102 multi:core6 GX15s 0.003 34 acc=0.954 recall120=1.000 bg4=0.947 bg4_pc=0.884 transform20=1.000 transform_perm20=0.780 compose2=0.998 compose2_opkey=0.996 260s

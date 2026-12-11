@@ -1,0 +1,1239 @@
+=== source: https://psychclassics.yorku.ca/ (Thorndike_Transfer_transfer1.htm.html) ===
+Classics in the History of Psychology -- Thorndike & Woodworth (1901a)
+
+Classics in the History of Psychology
+
+An internet resource developed by
+
+Christopher D. Green
+
+York University, Toronto, Ontario
+(Return to Classics
+index)
+
+THE INFLUENCE OF IMPROVEMENT IN ONE MENTAL FUNCTION 
+
+UPON THE EFFICIENCY OF OTHER FUNCTIONS (I)
+
+E. L. Thorndike & R. S. Woodworth (1901)
+
+First published in Psychological Review, 8, 247-261.
+
+This is the first of a number of articles reporting an inductive study
+of the facts suggested by the title. It will comprise a general statement
+of the results and of the methods of obtaining them, and a detailed account
+of one type of experiment.
+
+The word function is used without any rigor to refer to the mental basis
+of such things as spelling, multiplication, delicacy in discrimination
+of size, force of movement, marking a's on a printed page, observing
+the word boy in a printed page, quickness, morality, verbal memory,
+chess playing, reasoning, etc. Function is used for all sorts of qualities
+in all sorts of performances from the narrowest to the widest, e.g.,
+from attention to the word 'fire' pronounced in a certain tone, to attention
+to all sorts of things. By the word improvement we shall mean those changes
+in the workings of functions which psychologists would commonly call by
+that name. Its use will be clear in each case and the psychological problem
+will never be different even if the changes studied be not such as everyone
+would call improvements. For all purposes 'change' may be used instead
+of 'improvement' in the title. By efficiency we shall mean the status of
+a function which we use when comparing individuals or the same individual
+at different times, the status on which we would grade people in that function.
+By other function we mean any function differing in any respect whatever
+from the first. We shall at times use the word function-group to mean [p.
+248] those cases where most psychologists would say that the same operation
+occurred with different data. The function attention, for instance,
+is really a vast group of functions.
+
+Our chief method was to test the efficiency of some function or functions,
+then to give training in some other function or functions until a certain
+amount of improvement was reached, and then to test the first function
+or set of functions. Provided no other factors were allowed to affect the
+tests, the difference between the test before and the test after training
+measures the influence of the improvement in the trained functions on the
+functions tested.
+
+It is possible to test the general question in a much neater and more
+convenient way by using, instead of measures of a function before and after
+training with another, measures of the correlation between the two functions.
+If improvement in one function increases the efficiency of another and
+there has been improvement in one, the other should be correlated with
+it; the individuals who have high rank in the one should have a higher
+rank in the other than the general average. Such a result might also be
+brought about by a correlation of the inborn capacities for those functions.
+Finding correlation between two functions thus need not mean that improvement
+in one has brought increased efficiency in the other. But the absence of
+correlation does mean the opposite. In an unpublished paper Mr. Clark Wissler,
+of Columbia University, demonstrates the absence of any considerable correlation
+between the functions measured by the tests given to students there. Miss
+Naomi Norsworthy, of Teachers College, has shown (the data were presented
+at the Baltimore meeting; the research is not yet in print) that there
+is no correlation between accuracy in noticing misspelled words and accuracy
+in multiplication, nor between the speeds; that there is little or no correlation
+between accuracy and speed in marking on a printed page misspelled words,
+words containing r and e, the word boy, and in marking
+semi-circles on a page of different geometrical figures.
+
+Perhaps the most striking method of showing the influence or lack of
+influence of one function on another is that of testing the same function-group,
+using cases where there are very [p. 249] slightly different data. If,
+for instance, we test a person's ability to estimate a series of magnitudes
+differing each from the next very slightly, and find that he estimates
+one very much more accurately than its neighbors on either side, we can
+be sure that what he has acquired from his previous experience or from
+the experience of the test is not improvement in the function-group of
+estimating magnitudes but a lot of particular improvements in estimating
+particular magnitudes, improvements which may be to a large extent independent
+of each other.
+
+The experiments, finally, were all on the influence of the training
+on efficiency, on ability as measured by a single test, not on the ability
+to improve. It might be that improvement in one function might fail
+to give in another improved ability, but succeed in giving ability to improve
+faster than would have occurred had the training been lacking.
+
+The evidence given by our experiments makes the following conclusions
+seem probable.
+
+It is misleading to speak of sense discrimination, attention, memory,
+observation, accuracy, quickness, etc., as multitudinous separate individual
+functions are referred to by any one of these words. These functions may
+have little in common. There is no reason to suppose that any general change
+occurs corresponding to the words 'improvement of the attention,' or 'of
+the power of observation,' or 'of accuracy.'
+
+It is even misleading to speak of these functions as exercised within
+narrow fields as units. For example, 'attention to words' or 'accurate
+discrimination of lengths' or 'observation of animals' or 'quickness of
+visual perception' are mythological, not real entities. The words do not
+mean any existing fact with anything like the necessary precision for either
+theoretical or practical purposes, for, to take a sample case, attention
+to the meaning of words does not imply equal attention to their spelling,
+nor attention to their spelling equal attention to their length, nor attention
+to certain letters in them equal attention to other letters.
+
+The mind is, on the contrary, on its dynamic side a machine for making
+particular reactions to particular situations. It works in great detail,
+adapting itself to the special data of which [p. 250] it has had experience.
+The word attention, for example, can properly mean only the sum
+total of a lot of particular tendencies to attend to particular sorts of
+data, and ability to attend can properly mean only the sum total of all
+the particular abilities and inabilities, each of which may have an efficiency
+largely irrespective of the efficiencies of the rest.
+
+Improvement in any single mental function need not improve the ability
+in functions commonly called by the same name. It may injure it.
+
+Improvement in any single mental function rarely brings about equal
+involvement in any other function, no matter how similar, for the working
+of every mental function-group is conditioned by the nature of the data
+in each particular case.
+
+The very slight amount of variation in the nature of the data necessary
+to affect the efficiency of a function-group makes it fair to infer that
+no change in the data, however slight, is without effect on the function.
+The loss in the efficiency of a function trained with certain data, as
+we pass to data more and more unlike the first, makes it fair to infer
+that there is always a point where the loss is complete, a point beyond
+which the influence of the training has not extended. The rapidity of this
+loss, that is, its amount in the case of data very similar to the data
+on which the function was trained, makes it fair to infer that this point
+is nearer than has been supposed.
+
+The general consideration of the cases of retention or of loss of practice
+effect seems to make it likely that spread of practice occurs only where
+identical elements are concerned in the influencing and influenced function.
+
+The particular samples of the influence of training in one function
+on the efficiency of other functions chosen for investigation were as follows:
+
+1. The influence of certain special training in the estimation of magnitudes
+on the ability to estimate magnitudes of the same general sort, i.
+e., lengths or areas or weights, differing in amount, in accessory
+qualities (such as shape, color, form) or in both. The general method was
+here to test the subject's accuracy of estimating certain magnitudes, e.
+g., lengths of lines. He would, that is, guess the length of each.
+Then he would [p. 251] practice estimating lengths within certain limits
+until he attained a high degree of proficiency. Then he would once more
+estimate the lengths of the preliminary test series. Similarly with weights,
+areas, etc. This is apparently the sort of thing that happens in the case
+of a tea-tester, tobacco-buyer, wheat-taster or carpenter, who attains
+high proficiency in judging magnitudes or, as we ambiguously say, in delicacy
+of discriminating certain sense data. It is thus like common cases of sense
+training in actual life.
+
+2. The influence of training in observing words containing certain combinations
+of letters (e.g., s and e) or some other characteristic
+on the general ability to observe words. The general method here was to
+test the subject's speed and accuracy in picking out and marking certain
+letters, words containing certain letters, words of a certain length, geometric
+figures, misspelled words, etc. He then practiced picking out and marking
+words of some one special sort until he attained a high degree of proficiency.
+He was then re-tested. The training here corresponds to a fair degree with
+the training one has in learning to spell, to notice forms and endings
+in studying foreign languages, or in fact in learning to attend to any
+small details.
+
+3. The influence of special training in memorizing on the general ability
+to memorize. Careful tests of one individual and a group test of students
+confirmed Professor James' result (see Principles of Psychology, Vol. I.,
+pp. 666-668). These tests will not be described in detail.
+
+These samples were chosen because of their character as representative
+mental functions, because of their adaptability to quantitative interpretations
+and partly because of their convenience. Such work can be done at odd times
+without any bulky or delicate apparatus. This rendered it possible to secure
+subjects. In all the experiments to be described we tested the influence
+of improvement in a function on other functions closely allied to it.
+We did not in sense-training measure the influence of training one sense
+on others, nor in the case of training of the attention the influence of
+training in noticing words on, say, the ability to do mental arithmetic
+or to listen to a metaphysical discourse. For common observation seemed
+to give a negative [p. 252] answer to this question, and some considerable
+preliminary experimentation by one of us supposed such a negative. Mr.
+Wissler's and Miss Norsworthy's studies are apparently conclusive, and
+we therefore restricted ourselves to the more profitable inquiry.
+A SAMPLE EXPERIMENT.
+There was a series of about 125 pieces of paper cut in various shapes.
+(Area test series.) Of these 13 were rectangles of almost the same shape
+and of sizes from 20 to 90 sq. cm. (series 1), 27 others were triangles,
+circles, irregular figures, etc., within the same limits of size (series
+2). A subject was given the whole series of areas and asked to write down
+the area in sq. cm. of each one. In front of him was a card on which three
+squares, 1, 25 and 100 sq. cm. in area, respectively, were drawn. He was
+allowed to look at them as much as he pleased but not to superpose the
+pieces of paper on them. No other means of telling the areas were present.
+After being thus tested the subject was given a series of paper rectangles,[1]
+from 10 to 100 sq. cm. in area and of the same shape as those of series
+1. These were shuffled and the subject guessed the area of one, then looked
+to see what it really was and recorded his error. This was continued and
+the pieces of paper were kept shuffled so that he could judge their area
+only from their intrinsic qualities. After a certain amount of improvement
+had been made he was re-tested with the 'area test series' in the same
+manner as before.
+
+[p. 253] The function trained was that of estimating areas from 10 to
+100 sq. cm. with the aid of the correction of wrong tendencies supplied
+by ascertaining the real area after each judgment. We will call this 'function
+a.' A certain improvement was noted. What changes in the efficiency
+of closely allied functions are brought about by this improvement? Does
+the improvement in this function cause equal improvement (1) in the function
+of estimating areas of similar size but different shape without the correction
+factor? or (2) in the function of estimating identical areas without the
+correction factor? (3) In any case how much improvement was there? (4)
+Is there as much improvement in the function of estimating dissimilar shapes
+as similar? The last is the most important question.
+
+We get the answer to 1 and part of 3 by comparing in various ways the
+average errors of the test areas of dissimilar shape in the before and
+after tests. These are given in Table I. The average errors for the last
+trial of the areas in the training series similar in size to the test series
+are given in the same table.
+
+The function of estimating series 2 (same sizes, different shapes) failed
+evidently to reach an efficiency equal to that of the function trained.
+Did it improve proportionately as much?
+
+This is a hard question to answer exactly, since the efficiency or 'function
+a' increases with great rapidity during the first score or so of
+trials, so that the average error of even the first twenty estimates made
+is below that of the first ten, and that again is below that of the first
+five. Its efficiency at the start depends thus on what you take to be the
+start. The fact is that the first estimate of the training series is not
+an exercise of 'function a' at all and that the correction
+influence increases [p. 254] up to a certain point which we cannot exactly
+locate. The fairest method would seem to be to measure the improvement
+in 'function a' from this point and compare with that improvement
+the improvement in the other function or functions in question. This point
+is probably earlier in the series than would be supposed. If found, it
+would probably make the improvement in 'function a' greater than
+that given in our percentages.
+
+The proportion of average error in the after test to that in the before
+test is greater in the case of the test series than in the case of the
+first and last estimations of the areas of the same size in the training
+series, save in the case of Be. The proportions are given in the
+following table:
+
+Question 2 is answered by a comparison of the average errors, before and
+after the training, of Series 1. (identical areas) given without the correction
+factor. The efficiency reached in estimating without the correction factor
+(see column 2 of Table III.) is evidently below that reached in 'function
+a.' The results there in the case of the same areas are given in
+column 3.
+
+[p. 255] The function of estimating an area while in the frame of mind
+due to being engaged in estimating a limited series of areas and seeing
+the extent of one's error each time, is evidently independent to a large
+extent of the function of judging them after the fashion of the tests.
+
+If we ask whether the function of judging without correction improved
+proportionately as much as 'function a,' we have our previous difficulty
+about finding a starting point for a. Comparing as before the first
+100 estimates with the last 100 we get the proportions in the case of the
+areas identical with those in the test. These are given in column 7. The
+proportions in the case of the test areas (series 1; same shape) are given
+in column 6. A comparison of columns 6 and 7 thus gives more or less of
+an answer to the question, and column 6 gives the answer to the further
+one: "How much improvement was there?"
+
+We can answer question 4 definitely. Column 5 repeats the statement
+of the improvement in the case of the test areas of different shape, and
+by comparing column 6 with it we see that in every case save that of Be.
+there was more improvement when the areas were similar in shape to those
+of the training series. This was of course the most important fact to be
+gotten at.
+
+To sum up the results of this experiment, it has been shown that the
+improvement in the estimation of rectangles of a certain shape is not equalled
+in the case of similar estimations of areas of different shapes. The function
+of estimating areas is really a function-group, varying according to the
+data (shape, size, etc.). It has also been shown that even after mental
+standards of certain limited areas have been acquired, the function of
+estimating with these standards constantly kept alive by noticing the real
+area after each judgment is a function largely independent of the function
+of estimating them with the standards fully acquired by one to two thousand
+trials, but not constantly renewed by so noticing the real areas.
+Just what happened in the training was the partial formation of a number
+of associations. These associations were between sense impressions of particular
+sorts in a particular environment coming to a person in a particular mental
+attitude or frame of mind, and a number of ideas or impulses.
+
+[p. 256] What was there in this to influence other functions, other
+processes than these particular ones? There was first of all the acquisition
+of certain improvements in mental standards of areas. These are of some
+influence in judgments of different shapes. We think, "This triangle or
+circle or trapezoid is about as big as such and such a rectangle, and such
+a rectangle would be 49 sq. cm." The influence is here by means of an idea
+that may form an identical element in both functions. Again, we may form
+a particular habit of making a discount for a tendency to a constant error
+discovered in the training series. We may say, "I tend to judge with a
+minus error," and the habit of thinking of this may be beneficial in all
+cases. The habit of bearing this judgment in mind or of unconsciously making
+an addition to our first impulse is thus an identical element of both functions.
+This was the case with Be. That there was no influence due to a
+mysterious transfer of practice, to an unanalyzable property of mental
+functions, is evidenced by the total lack of improvement in the functions
+tested in the case of some individuals.
+
+On pushing our conception of the separateness of different functions
+to its extreme, we were led to ask if the function of estimating one magnitude
+might not be independent even of the functions of estimating magnitudes
+differing only slightly from the first. It might be that even the judgment
+of areas of 40-50 sq. cm. was not a single function, but a group of similar
+functions, and that ability might be gained in estimating one of these
+areas without spreading to the others. The only limits that must necessarily
+be set to this subdivision would be those of the mere sensing of small
+differences.
+
+If, on the contrary, judgments of nearly equal magnitudes are acts of
+a single function, ability gained in one should appear in the others also.
+The results of training should diffuse readily throughout the space covered
+by the function in question, and the accuracy found in judgments of different
+magnitudes within this space should be nearly constant. The differences
+found should simply be such as would be expected from chance.
+
+The question can be put to test by comparing the actual difference between
+the average errors made, in judging each of [p. 257] neighboring magnitudes,
+with the probable difference as computed from the probability curve. If
+the actual difference greatly exceeds the probable difference, it is probably
+significant of some real difference in the subject's ability to judge the
+two magnitudes. He has somehow mastered one better than the other. No matter
+how this has come about. If it is a fact, then clearly ability in the one
+has not been transferred to the other.
+
+Our experiments afford us a large mass of material for testing this
+question. In the 'training series,' we have a considerable number (10 to
+40) of judgments of each of a lot of magnitudes differing from each other
+by slight amounts. We have computed the accuracy of the judgment of each
+magnitude (as measured by the error of mean square), and then compared
+the accuracy for each with that for the adjacent magnitudes. We find many
+instances in which the difference between the errors for adjacent magnitudes
+is largely in excess of the probable difference. And the number of such
+instances greatly exceeds what can be expected from chance. [2]
+
+These great differences between the errors of adjacent magnitudes are
+strikingly seen in the curves on page 259. The ordinates of these curves
+represent the mean square error of judgments of areas of 10 to 100 square
+centimeters, and for 3 individuals. The dots above and below each point
+of the curve give the 'limits of error' of that value, as determined by
+the formula,, in which m
+is the error of mean square, and n the number of cases. These limits
+are such that the odds are about 2 to 1, more exactly 683 to 317, that
+the true value lies inside them. The dots thus furnish a measure of the
+reliability of the curve at every point.
+
+[p. 258] These curves are all irregular, with sudden risings and fallings
+that greatly obscure their general course. Psychologists are familiar of
+old with irregularities of this kind, and are wont to regard them as effects
+of chance, and so to smooth out the curve. But as we find more irregularity
+than can reasonably be attributed to chance, we conclude that our curves
+at least should not be smoothed out, and that the sudden jumps, or some
+of them, signify real differences in the person's ability.[3]
+
+If, for example, we examine Fig. 1, we notice a number of sudden jumps,
+or points at which the errors in judging adjacent magnitudes differed considerably
+from each other. The most significant of these jumps are at 10-11, 36-37,
+41-42, 65-66, 66-67, 83-84, and 98-99 sq. cm. The question is whether such
+a jump as that at 41-42 indicates greater ability to judge 42 sq. cm.,
+or whether the observed difference is simply due to chance and the relatively
+few cases (here 10 for each area). A vague appeal to chance should not
+be allowed, in view of the possibility of calculating the odds in favor
+of each side of the question. This can be done by a fairly simple method.
+We can consider two adjacent areas as practically equal, so far as concerns
+Weber's law or any similar law. The average errors found for the two would
+thus be practically two determinations of the same quantity, and should
+differ only as two determinations of the same quantity may probably differ.
+
+We wish then to compare the actual difference between the errors for
+41 and 42 sq. cm. with the probable difference. The error -- we use throughout
+the 'error of mean square,' and the measure of reliability based on it
+-- this error is here 6.2 and 3.1 sq. cm. respectively. The actual difference
+is 3.1 sq. cm. To find the probable difference, we first find the 'limits
+of error' or reliability of each determination, as described above, and
+then find the square root of the sums of the squares of these
+
+[p. 259]
+
+[p. 260] 'limits of error.' The 'limits' are here 10 and 0.7, and the probable
+difference 1.2 sq. cm. The actual difference is 2.6 times the probable.
+In this whole series we find 6 other instances in which the actual difference
+is over 2 times the probable. From the probability integral we find that,
+in the long run, 46 actual differences to the thousand would exceed twice
+the probable. The question is, therefore, what is the probability of finding
+as many as 7 such differences in a series of 90? This is a form of the
+familiar problem in probabilities: to find the chances that an event whose
+probability is p shall occur at least r times out of a possible
+n. The solution depends on an application of the binomial theorem,
+and may be evaluated by means of logarithms. In the present case, the value
+found is .1209 or about 1/8.
+
+Instead of vaguely saying that the large jumps seen in the curves may
+be due to chance, we are now able to state that the odds are 7 to 1 against
+this view, and 7 to 1 in favor of the view that the large jumps, or some
+of them, are significant of inequality in the person's power to estimate
+nearly equal areas. These odds are of course not very heavy form the standpoint
+of scientific criticism. But they are fortified by finding, as we do, the
+same general balance of probability in all of the series examined. In one
+other series, the number of large differences is small, and the probability
+is as large as .2938 that they are due to mere chance. In three other series,
+this probability is very small, measuring .0025, .0025, .0028, or about
+1/400. Finally, in the series corresponding to Fig. 3, there are a large
+number of actual differences which far exceed the probable. (The errors
+are small, and consequently the probable differences are small.) There
+are 31 that exceed twice the probable difference, and of these 9 exceed
+3.5 times the probable difference. The probability of finding even these
+9 is so small that six-place logarithms cannot determine it exactly, but
+it is less than .000001.
+
+In four cases, then, out of six examined, it is altogether inadmissible
+to attribute the differences to chance, while in the other two the odds
+are against doing so. The probability that the differences in all
+the series are due to chance is of course [p. 261] multiply small. The
+differences are therefore not chance, but significant; the ability to judge
+one magnitude is sometimes demonstrably better than the ability to judge
+the next magnitude; one function is better developed than its neighbor.
+The functions of judging nearly equal magnitudes are, sometimes at least,
+largely separate and independent. A high degree of ability in one sometimes
+coexists with a low degree of ability in the others.
+
+Footnotes
+ [1] The judgments of area were made with the following
+apparatus: a series of parallelograms ranging from 10 to 140 and from 190
+to 280 sq. cm., varying each from the next by 1 sq. cm. Their proportions
+were almost the same (no one of them could possibly be distinguished by
+its shape). For example, the dimensions of those from 137 to 145 sq. cm.
+were
+
+[2] The smaller error at certain magnitudes is not
+the result of a preference of the subject to guess that number. Of course,
+if the subject were prone to guess '64 square centimeters' oftener than
+63 or 65, he would be more apt to guess 64 right, and the error for 64
+would be diminished. We therefore made a few tables of the frequency with
+which each number was guessed. But we found that the magnitudes that were
+best judged were not more often guessed than their neighbors.
+
+[3] The fact that judgments of nearly equal magnitudes
+may show very unequal errors throws doubt on all curves drawn from the
+judgment of only a few 'normals.' If slightly different normals had been
+chosen, the errors might have been considerably different, and the course
+of the curve changed. If, for example, three normals be chosen from the
+91 in our curves, and those three used as the basis of a curve, the curve
+will vary widely with the choice of the three normals.
+
+=== source: https://psychclassics.yorku.ca/ (Thorndike_Transfer_transfer2.htm.html) ===
+Classics in the History of Psychology -- Thorndike & Woodworth (1901b)
+
+Classics in the History
+of Psychology
+
+An internet resource developed by
+
+Christopher D. Green
+
+York University, Toronto, Ontario
+(Return to Classics
+index)
+
+THE INFLUENCE OF IMPROVEMENT IN ONE MENTAL FUNCTION 
+
+UPON THE EFFICIENCY OF OTHER FUNCTIONS
+
+II. THE ESTIMATION OF MAGNITUDES
+
+Edward L. Thorndike & R. S. Woodworth (1901)
+
+First published in Psychological Review, 8, 384-395.
+
+In a previous paper we considered in detail a typical experiment on
+the influence of training in delicate estimation of magnitudes. The present
+paper will summarize all the experiments of that sort which we have made
+with individuals.
+
+Before and after training in judging the areas of rectangles 10-100
+sq. cm. in size, four subjects were tested as to their ability to judge:
+
+1. Triangles within the same limits of size.
+
+2. Areas between 140-200 sq. cm. of similar shape to those of the training
+series.
+
+3. Areas between 200-300 sq. cm. of similar shape to those of the training
+series.
+
+4. Areas between 100-140 sq. cm. of various shapes; circles, trapezoids,
+etc.
+
+5. Areas of 140-200 sq. cm. of various shapes; circles, trapezoids,
+etc.
+
+6. Areas between 200-240 sq. cm. of various shapes; circles, trapezoids,
+etc.
+
+7. Areas of 240 sq. cm. and over of various shapes; circles, trapezoids,
+etc.
+
+Table IV. represents the results with these subjects. The figures after
+each name in part A represent the average errors for the kind of area stated
+at the head of the column, in the before- and after-training tests. In
+part B are given percent- [p. 385]
+
+[p. 386] ages showing the proportion of the late to the early errors. The
+percentages after 'total' represent the proportion of the sum of the average
+errors of all four in the after-training tests to the sum of the average
+errors in the before-training tests. The figures beneath represent the
+number who make a smaller proportionate improvement, in the case of each
+category, than they did in the case of areas exactly similar to those of
+the training series but estimated without the correction factor, i.e.,
+in just the same way that they estimated the triangles, irregular areas,
+etc. It has seemed unwise to attempt in detail the calculation of the reliability
+of each of these and of following results. The labor would be enormous
+and in many cases the laws of chance not easily applicable. In these preliminary
+studies we have tried to discover only general tendencies, not their exact
+amount.
+
+From the figures given for these subjects it seems clear (1) that the
+improvement in the estimation of rectangles 10 to 100 sq. cm. is not equalled
+in the other functions; (2) that change in size without change in shape
+decreases the amount of improvement in proportion, in general, to the amount
+of the change, and (3) that the same tends to hold true when both size
+and shape change. The score for areas 240 and over presents an exception
+to this which cannot, we think, be due to chance. (4) The different influence
+of the training on the different subjects is apparent from the last column.
+It teaches, as was pointed out in a previous article, that there is no
+inner necessity for improvement of one function to improve others closely
+similar to it, due to a subtle transfer of practice effect. Improvement
+in them seems due to definite factors, the operation of which the training
+may or may not secure.
+
+Two subjects took the training in the same manner as did these four
+but were tested with only parts of the series. Their records were as in
+Table V.
+
+Experiments similar in the general plan to these were carried on in
+the case of several other sorts of estimations of magnitude. A detailed
+account of their administration is out of the question. As has been pointed
+out, an exact measure of the improvement in the case of the different training
+series has not [p. 387] been possible. In the following results whenever
+a measure of such improvement is given, it means the change from the average
+of the first trial of the whole series to that of the last trial.
+
+The influence of training in estimations of magnitude within certain
+limits of the ability to estimate similar magnitudes in case of objects
+qualitatively different.
+
+1. The influence of training in estimating the areas of rectangles from
+2 to 12 square inches on the ability to estimate triangles from 1 to 5.5
+square inches.
+
+The general method was the same as has been described. The series used
+for the training was a set of 60 rectangles of various shapes, ranging
+from 1.5 to 12 sq. inches. It was expected that the number would be so
+great as to prevent any from being known by their shape, and the records
+are free from any proof that such was the case. It may have been, however,
+that the subjects were to some extent unconsciously guided by other factors
+than the mere magnitudes.
+
+Subject W. in the rectangles series, being allowed to note the real
+lengths after each judgment, made sum of deviations 30.1 square inches
+(approx.).[1]
+
+After 20 trials, 5 with about two-thirds and 15 with the whole series,
+he made 11.5, being 28.3 per cent. of his first trial (average errors approximately
+.5 and .2). With the tri- [p. 388] angle series W. was tested before and
+after this training, the results being sums of deviations 2.5 square inches
+and 5.75 square inches, the latter being 230 per cent. of the former (average
+errors .11 and .26 square inch). The average error of areas in the training
+series of corresponding sizes at the end of training was approximately
+.07 square inch.
+
+Subject T. in a similar way made 30.0 (approximate) at the start and
+after approximately 20 trials made 39 per cent. of the former (average
+errors approximately .5 and .2). In tests with the triangle series before
+and after this training T.'s sums of deviations were 15.0 and 6.5, 43.3
+per cent. of the former. Average errors were .68 and .30. The average error
+for areas in the training series of corresponding size was at the end of
+training .07 square inch approximately.
+
+2. The influence of training in estimating the areas of rectangles and
+triangles from 0.5 to 12.0 square inches on the ability to estimate various
+shapes between the same limits.
+
+The general method was the same that has been described. The series
+used for the training was the set of rectangles used in 1, plus 42 triangles
+of different shapes, ranging from 1.5 to 5.5 square inches by .5 square
+inch steps.
+
+The note on page 387 is equally applicable here. Before and after this
+training the subjects were tested with 17 areas of various irregular shape
+running from 3.1 square inches to 11.8,[2] and averaging
+6.4.
+
+Subject W., starting from the point of ability given by experiment 2,
+and being allowed to note the real lengths after each judgment, made in
+the first trial sum of deviations 21 square inches, at the end of 32 trials
+8 square inches, 38 per cent. of the former (the training was at intervals
+of about a week during over a month, hence the slow progress). The average
+errors were approximately .21 and .08 square inch. Before and after this
+training he was tested with the irregular shape series, the results being
+sums of deviations 17.17 and 16.83 square inches, or 98.0 per cent. of
+the former. Average errors, [p. 389] 1.01 and .99. The average error for
+corresponding sizes in training series was at the end of training approximately
+.2.
+
+Subject T. in a similar manner made in the first trial sum of deviations
+26.5 square inches, at the end of 41 trials 9.0 square inches, 34 per cent.
+of the former (the training was over a similar time to W.'s). The average
+errors were approximately .26 and .09. Before and after this training his
+results with the irregular shape series were sums of deviations 34.1 and
+11.7, the latter being 31.3 per cent. of the former. Average errors 2 and
+.69. The average error for corresponding sizes in the training series was
+at the end approximately .2.
+
+Subject N. was tested with the same series as W. and T., but estimated
+the areas in square centimeters. She was trained with a series of rectangles
+of 20 to 60 sq. cm. varying each from the next by one sq. cm.,[3]
+there being two of each size.[4] With the 20-60 sq. cm.
+series, being told only that the limits were 20 and 60 cm. and that 1 inch
+equalled 2.54 sq. cm., N. made an average error of 4 sq. cm. Being then
+allowed to note the real area after each judgment, she made in her first
+trial with the series an average error of 2.2 sq. cm. At the end of 28
+trials her average error was 0.55 sq. cm., 14 per cent. of the first error,
+25 per cent. of the second.
+
+Before any knowledge save that 1 inch equalled 2.54 cm., N. made with
+estimates of ten of the test series an average error of 63.0 sq. cm., the
+average real size being 122.3. Of these, four were under 60 sq. cm., averaging
+38.4. The average error for these four was 22.7. After two minutes' observation
+of a sq. cm., a 10 sq. cm., a 50 sq. cm. and a 100 sq. cm. area, N. made
+for these four (when mixed in the total series) an average error of 8.8.
+For the series of varied shapes (12 being used) she made under similar
+circumstances average error 12.4, sum of deviations 148.6. After the 28
+trials with the training series her average error was 3.6, sum of deviations
+44.8, 30 per cent. of the former. For the four areas previously mentioned
+her average error was 6.0. In brief, her improvement due to [p. 390] the
+slight chance to acquire a standard was nearly twice that due to the actual
+training, in so far as the four determinations were a fair test. For areas
+in the training series of sizes corresponding to the varied shapes of the
+test series her average error at the end of training was approximately
+.6.
+
+3. The influence of training in estimating weights of 40 to 120 grams
+on the ability to estimate the weights of miscellaneous objects of similar
+weights.
+
+The test weights were eight in number, averaging 95.8 grams. The objects
+were a cup, umbrella handle, pack of cards, etc.
+
+The training was of the general method described, a series of weights
+40, 45, 50, 55, * * * 120 grams, differing no wise save in weight, being
+used.
+
+Subject W., being allowed from the start to note after each judgment
+the correct weight, made at his first trial with the series sum of deviations
+245, after 50 trials with the series sum of deviations 125. Average errors,
+14 and 7.
+
+In tests with the eight weights before and after this training he made
+sum of deviations 377 and 142, the average errors being 47 and 18. Six
+judgments improved, 2 were worse. With corresponding weights of the training
+series the average error at the end of training was 9.
+
+Subject T. in a similar experiment made at his first and last trials
+(T. took 100 trials) with the 40-120 series sums of deviations 135 and
+80, 59 per cent. of the former.
+
+In tests with the eight weights before and after this training T. made
+sums of deviations 182.5 and 159.5, 87 per cent. of the former, the average
+errors being 22.6 and 19.9. Three judgments improved, 5 were worse. With
+corresponding weights of the training series the average error at the end
+of training was 3.
+
+The influence of training in estimations of magnitude within certain
+limits on the ability to estimate magnitudes outside those limits.
+
+1. The influence of training in estimating lengths from .5 to 1.5 inches
+on the ability to estimate lengths of 6.0 to 12.0 inches.
+
+[p. 391] The training was of the general type described on page 250,
+the series used being a set of cards on each of which was drawn a line.
+The series contained 5 lines of 1/2 inch and 4 lines of each of the following
+sizes, 5/8, 3/4, 7/8, etc., up to 1 1/2. The subject was permitted from
+the start to note after each judgment the real value. In W.'s case the
+sum of deviations for the first trial was 9 (eighths of an inch). In the
+last of 40 trials it was 2. The inaccuracy in the last trial was thus 22
+per cent. of that in the first.
+
+Before the 1st and after the 40th trial, W. estimated the lengths of
+28 lines from 6 to 12 inches long. His sums of deviations before and after
+the training were 7.5 inches and 11 inches respectively, the number of
+errors being 13 and 19.
+
+Subject T. in a similar experiment made with the training series in
+the first trial sum of deviations 8 (the average of the first three trials
+was 10 1/3). In the last of 24 trials the sum of deviations was 2 (the
+average of the last three trials being 1 2/3). The inaccuracy of the last
+trial was thus 25 per cent. of that of the first. With the test series
+T. made sums of deviations 7.5 and 7.5, the number of errors being 15 and
+14.
+
+For four other subjects the records were as follows:
+
+2. The influence of training in estimating lengths of 6.0 to 12.0 inches
+on ability to estimate lengths of 15 to 24 inches.
+
+The method of the experiment was the same as in 1. The series used for
+the training was 20 lines from 6 to 12 inches long. The series used for
+the tests was 13 lines from 15 to 24 inches long.
+
+Subject C. in the 6-12 inch series made sum of deviations 40 when estimating
+the lengths without aid, save the knowledge that they were between 6 and
+12. In the next trial, being allowed to note the real length after each
+judgment, she made [p. 392] sum of deviations 23. After 40 trials with
+the set (roughly 80 units of trial) her sum of deviations was 5.6, 24.3
+per cent of her second trial, 14 per cent. of her first trial. With the
+15-24 inch series she was tested before the 1st and after the 40th, the
+results being sums of deviations 31 (all minus) and 9 (8-, 1+), the latter
+being 29.0 per cent. of the former.
+
+Subject N., being allowed to note the real lengths after each judgment,
+made sum of deviations 23. After 32 trials (roughly 64 units of trial)
+her sum of deviations was 1.0 (approximately), 4.0 per cent. (approximately)
+of her first trial. With the 15-24 inch series she was tested after the
+8th and 32d, the results being sums of deviations 16 and 13, the latter
+being 81.0 per cent. of the former. During the period from trial 8 to trial
+32 her improvement on the 6-12 inch lines was such as to reduce the sum
+of deviations from approximately 10 to approximately 1, that is, to 10.0
+per cent.
+
+The influence of training in estimations of magnitudes within limits
+on the ability to estimate magnitudes outside those limits, the
+objects being in addition qualitatively different.
+
+1. The influence of training in estimations of areas of rectangles and
+triangles of 0.5 to 12.0 square inches on the ability to judge areas from
+12 to 65 square inches of different sorts of shapes.
+
+The training series has been described on page 388. The test series
+contained 10 areas 12 to 18 inches, averaging 14.1, 6 areas 18 to 24 square
+inches, averaging 20.9, 6 areas 24 to 30 square inches, averaging 28.5,
+5 areas 30 to 36 square inches, averaging 34.1, 11 areas 36-65 square inches,
+averaging 44.5.
+[5]
+[p. 393] Subject W. was tested before and after the training described
+on page 388. The results were as shown on previous page.
+
+The total error after training was thus 80 per cent. of that before
+training.
+
+Subject T. was tested before and after the training described. The results
+were:
+
+The total error after training was thus 83 per cent. of that before training.
+
+Subject N. was tested with the large areas at the same times and in
+the same manner as described on page 389, before and after the training
+there described. Her estimates were made in square centimeters. Dividing
+the areas used in the test into those between 60 and 100, 100 and 140,
+140 and 200, 200 and 240, and 240 and over we get the following results:
+
+The inaccuracy in the late tests was thus 61 per cent. of that in the former.
+
+Before any knowledge save that 1 inch equals 2.54 cm., N. made with
+10 of the test series an average error of 63 sq. cm. Of these, 6 were above
+60 sq. cm., averaging 178 sq. cm. Her average error for these was 90.1.
+After two minutes' observations of a sq. cm., a 10 sq. cm., a 50 sq. cm.
+and a 100 sq. cm. area, N. made for these six (when mixed in the total
+series) an average error of 55.5, 62 per cent. of the former.
+
+[p. 394] 2. The influence of training in estimating weights of 40 to
+120 grams on the ability to estimate the weights of miscellaneous objects
+of weights outside 40-120 grams.
+
+The test weights were 12 in number, averaging 736 grams. The objects
+were books, a shoe, a bottle, etc.
+
+The training was that described on page 390.
+
+W. was tested before and after the training with the 40-120 series.
+The sums of deviations were 1438 and 958, the average errors being 120
+and 80. Of the 12, six estimations were improved, two equal, four worse.
+One case of improvement was from 390 to 90.
+
+T., in a similar experiment with training as described on page 390,
+made before and after training sums of deviations 1128 and 1142, the average
+errors being 94 and 95. 6 judgments improved, three were equal and three
+worse.
+
+3. The influence of training in estimating lengths of lines from 0.5
+to 1.5 inches on the ability to estimate the lengths of objects qualitatively
+different of 2.5 to 8.75 inches.
+
+Subject W. before and after the training described on page 391 was tested
+with 12 objects, e.g., an envelope, a brush, a wrench, the average
+length being 5.8 inches. His sums of deviations were 5.0 and 5.0, being
+the same. The average error was 0.42 -- in both cases.
+
+Subject T. in a similar experiment made with a series of ten such objects
+of nearly the same average length, sums of deviations 2.75 and 3.25, the
+average errors being 0.275 and 0.325.
+
+When one undergoes training in estimating certain magnitudes he may
+improve in estimating others from various causes. Such training as was
+described in our previous paper gives one more accurate mental standards
+and more delicacy in judging different magnitudes by them. In the case
+of estimations of magnitudes in terms of unfamiliar standards such as grams
+or centimeters, the acquisition of the mere idea of what a gram or centimeter
+is, makes a tremendous difference in all judgments. This will be seen in
+the case of N.'s estimation of areas. She was told that an inch was 2.54
+centimeters, and with that as practically the sum of her knowledge of the
+size of a centimeter [p. 395] made judgments of a certain inaccuracy. The
+mere examination for two minutes of areas 1, 10, 50 and 100 sq. cm. in
+size reduced this inaccuracy to 38 per cent. of what it had been. The acquisition
+of definite ideas is thus an important part of the influence of improvement
+in one function on the efficiency of other functions. Even this, however,
+may not be operative. With some subjects in some cases the new ideas or
+the refinements of old ideas produced by the training seem impotent to
+influence judgments with slightly different data.
+
+It is hard to prove whether or not to what extent the delicacy in judging
+by means of such ideas in the case of one set of data, is operative with
+the different data used in the test series. Surely it sometimes is not.
+
+The training might also give ideas of how to most successfully estimate,
+habits of making the judgments in better ways, of making allowance for
+constant errors, of avoiding certain prejudices. These habits might often
+concern features in which the function trained and the functions tested
+were identical. For instance, the subjects who judged areas of various
+shapes made their judgments before training by looking at the 10, 25 and
+100 sq. cm. areas given them as guides; after training they never looked
+at these but used the mental standards acquired. This habit is a favorable
+one, for a person can look at a 25 sq. cm. area in the shape of a square
+and still think various-shaped areas from 30 to 50 sq. cm. are under 30.
+The mental standard works better.
+
+The training might give some mysterious discipline to mental powers
+which we could not analyze but could only speak of vaguely as training
+of discrimination or attention. If present, such an effect should be widely
+and rather evenly present, since the training in every case followed the
+same plan. It was not.
+
+For functions so similar and for cases so favourable for getting better
+standards and better habits of judging the amount of improvement gotten
+by training in an allied function is small. Studies of the influence of
+the training of similar functions in school and in the ordinary course
+of life, so far as we have made such, show a similar failure to bring large
+increases of efficiency in allied functions.
+
+Footnotes
+[1] The areas from 8 to 9.5 were added after the 5th trial.
+The sums of deviations for the first five trials were 16.5, 9.5, 6.5, 8.5,
+7. They then rose to 17.5, 25.0, 21, 19.5, etc. By calculating what the
+sum of deviation would have been had the series been full from the start,
+we get 30.0 square inches.
+
+[2] These areas were determined by careful weighing,
+but their accuracy is conditioned by such slight variations as there were
+in the thickness of the paper used.
+
+[3] This series was intended to be made up of areas
+indistinguishable save by size, but their shapes did perhaps afford some
+opportunity for unconscious influence on the estimations.
+
+[4] Save in the first few trials, where 25 per cent.
+were unduplicated.
+
+[5] [Classics Ed.: for the two 1s in the table] The notable decrease in error here was due to a
+few very great improvements. Out of 12 judgments 4 were worse than before
+training, 1 was the same and 7 were better.
+
+=== source: https://psychclassics.yorku.ca/ (Thorndike_Transfer_transfer3.htm.html) ===
+Classics in the History of Psychology -- Thorndike & Woodworth (1901c)
+
+Classics in the History
+of Psychology
+
+An internet resource developed by
+
+Christopher D. Green
+
+York University, Toronto, Ontario
+(Return to Classics
+index)
+
+THE INFLUENCE OF IMPROVEMENT IN ONE MENTAL FUNCTION 
+
+UPON THE EFFICIENCY OF OTHER FUNCTIONS[1]
+
+III. FUNCTIONS INVOLVING ATTENTION, OBSERVATION AND DISCRIMINATION
+
+E. L. Thorndike & R. S. Woodworth (1901)
+
+First published in Psychological Review, 8, 553-564.
+
+The functions trained in these experiments were those of observing accurately
+some detailed features of the words on printed pages. The subject would,
+for instance, practice marking every word containing the two letters e
+and s until he attained a considerable improvement in speed and
+possibly in accuracy as well. Before and after this training he would be
+tested in marking words containing other combinations of letters, misspelled
+words, a certain letter printed promiscuously amongst others, words of
+a certain length, different parts of speech, etc.
+
+The quickness of the work was measured by the time taken to do a given
+amount, or in some cases by the amount done in a given time. The accuracy
+was measured in two ways, (1) by the number of omissions, and (2) by the
+proportion of the words [p. 554] marked to those which should have been
+marked. A comparison of tests before and after training can thus be made.
+It is wise to use two measures of accuracy, since a change from say 4 to
+2 omissions does not mean so much improvement as 50 per cent. On the other
+hand, a change from marking 96 to marking 98 per cent. of the words that
+should be, means an improvement of more than 2 per cent., for the more
+accurate one is at the start the harder it is to gain further accuracy.
+
+The early and late tests were rarely with perfectly equal tasks. If
+you use the same pages after as before training, you get a probability
+of practice effect from the first test itself. If you use different pages,
+they are of course of slightly varying difficulty. Individual records,
+then, must not be taken too seriously. General tendencies are all that
+we pretend to demonstrate.
+
+The experiments seem to be fairly good ones, for they concern processes
+comparable to the training in school life which pretends to improve our
+general habits and powers of attention, discrimination and accurate work,
+and are still easily administered and calculated.
+
+We may first examine a sample test in some detail and then recount briefly
+the results of the others.
+
+Five subjects practiced marking the words containing e and s
+in a book containing matter of about uniform style and difficulty and character
+of topics. Before they began and after they had attained considerable improvement
+they were tested with marking words containing i and t, s
+and p, c and a, e and r, on similar
+pages (different pages being used before and after training), with marking
+words containing a and n, l and o, and e
+and r, on pages different from those used in the training series
+in length of lines, size of type and style of matter (the same pages being
+used before and after training), with marking the misspelled words on a
+page containing a hundred such, with marking the letter A on a sheet
+containing 500 capital letters in a random arrangement.
+
+Their records are given in Tables I., II. and III. Tables I. and II.
+give the improvement in the training series. There was equality in the
+length of the first and last pages marked, but [p. 555] unluckily the first
+page had an unusually large number of words containing e and s,
+making it a harder page. The second page on the other hand had fewer than
+those which happened to be final pages for the different subjects. Under
+A we have given the records for time, percentage marked and omissions in
+the case of the second page, and under B in the case of the first page.
+Under C we have given the records for the last page in the case of each
+subject, and under D the records for the average of the last four pages.
+
+The comparison from A to C seems the best to go by. This comparison
+makes the training seem a little more than it perhaps was, in that the
+errors of the last trials are more below the average of the last four trials
+than they should be, but this is offset by the facts that the tests under
+C had 12 per cent. more s and e words than did those under
+A and that the latter were second tests.
+
+[p. 556] A-C comparison. In these and all following tables figures referring
+to time are given in seconds unless otherwise stated.
+
+[p. 557] Table III. gives the improvement in time in the various tests.
+Part A gives the absolute quantities and Part B the ratios
+of the tests after training to those before.
+
+[p. 558] Table IV. gives in a similar manner the improvement as measured
+by the number of errors.
+
+Table V. gives in a similar manner the improvement as measured by the
+percentage of words marked.
+
+By testing eight other individuals with three of the tests in the same
+manner as the five of the tables, save that the former had no training
+whatever between the tests, we gained an approximate measure of the improvement
+to be expected on the after-training tests because of their being a second
+trial. The ratios of their speeds were 95, 91, and 86, but the sum of the
+omissions of the eight rose from 14 to 20, 8 to 10, and from 36 to 48.
+So no improvement can be demonstrated in their records.
+
+It is clear from the tables that the improvement in the function of
+observing and marking words containing s and c is not equivalent
+to improvement in the group function of observing the make-up of words.
+Neither the speed nor the accuracy acquired in the training is a general
+power equally applicable to other data. And although the functions operative
+in the tests were so similar to that trained the loss of efficiency with
+them is considerable.
+
+Speed is more likely to be improved than accuracy. This may mean that
+certain habits of eye movements and stops are formed that are identical
+elements in both functions trained and tested. The most notable improvements
+in accuracy occur with s-p and e-r on the same
+style of page as the training series (ratio of percentages of words marked
+119 and 113). But here again there are identical elements, observing the
+letter s in the first, [p. 559] observing the letter e in
+the second, and the width of column, similar sort of distractions, etc.,
+in both. Of the three tests with a different sort of page from that used
+in the training, e-r shows again the most improvement (here
+the least deterioration) in accuracy.
+
+We cannot ascertain just which of the functions tested improved most
+and so cannot discuss the way in which greater alteration of the data alters
+the efficiency of the group function. The reason for this is that we cannot
+equate time saved with accuracy lost or vice versa. As was stated
+on page 554, the variability of any single test makes any minute examination
+of the tables unprofitable.
+
+We shall present the experiments of which this is a type in a still
+more condensed summary.
+
+(a) Subject T.
+
+Training: 90 minutes' practice marking verbs; time for first 10 pages
+417, errors 10; time in last 10 pages 341, errors 1; percentages 82.8 and
+10.
+
+Tests: (1) Other parts of speech; before training 412, 15; after training
+398, 4; percentages 96.6, 26.3. (2) Marking words containing s-p,
+i-t, etc., before training 638, 8; after training 610, 9;
+percentage 96, 112.
+
+(b) Subject T.
+
+Training: 123 minutes' practice marking prepositions. Time at start
+907; errors, -- mistakes 16, omissions 10; time at end 756; errors, --
+mistakes 2, omissions 4; percentages 83.3, 12.5 and 40.
+
+Tests: Other parts of speech; before training 308, 4; after training
+314, 3; percentages 102, 75.
+
+(c) Subject T.
+
+Training: 90 minutes' with verbs and 30 minutes with prepositions.
+
+Tests: Marking words over 7 letters and words over 5 letters; before
+training 233, 2; after training 188, 2; percentages 81 and 100.
+
+(d) Subject T.
+
+Training: 72 minutes' practice marking adjectives; time at start 620,
+errors 19 or 30; time at end 488, errors 5; percentages 79 and 26 or 17.
+
+[p. 560] Tests: Conjunctions and pronouns; before training 142, 6;
+after 127, 2; percentages 90 and 33.
+
+(e) Subject T.
+
+Training with prepositions and adjectives as described.
+
+Tests: (1) Marking words containing s-p, i-t,
+etc.; before training 700, 9; after training 619, 6; percentages 88 and
+67; (2) marking words of 5 and of 7 letters; before training 188, 2; after
+training 203, 0; percentages 108, 0.
+
+(f) Subject T.
+
+Training with words containing e for 80 minutes. Time at start
+543, errors 5; at end 468 and 5; percentages 86 and 100. Also some 20 minutes
+training in marking words containing a and n.
+
+Tests: Words containing s-p, i-t, etc. Before
+training 441, 4; after 367, 9; percentages 83 and 225.
+
+(g) Subject T.
+
+Training with words containing e as above and with words containing
+a and n for 188 minutes. Time at start 583, errors 43; at
+end 436 and 13; percentages 75 and 30.
+
+Tests: (1) Conjunctions and pronouns; before training 136, 3; after
+149, 4; percentages 110 and 133. (2) Words of 7 and 5 letters; before training
+203, 0; after 185, 6; percentages 91 and -- . (3) Words containing s-p,
+i-t, etc.; before training 441, 4; after 376, 7; percentages 85
+and 175.
+
+(h) Subject T.
+
+Training: All the training so far described plus a vast amount of work
+in correcting all the work recorded so far.
+
+Tests: Marking Latin verbs, prepositions, adverbs, and conjunctions,
+and French and German verbs; before training 840, 18; after training 764,
+11; percentages 91 and 61.
+
+(i) Subject W.
+
+Training: About 250 minutes' practice in marking English verbs. Time
+at start 617, errors 22; time at end 431, errors 11; percentages 70, 50.
+
+Tests: (1) Marking various other parts of speech; before training 42
+minutes 36 seconds, errors 15; after training 40 min- [p. 561] utes 55
+seconds, errors 50; percentages 97, 333; (2) marking parts of speech in
+French texts: before training, verbs 272, 3, adjectives 407, 3, adverbs
+440, 10; after training 336, 5; 402, 4; and 394, 8, respectively. Totals
+before, 1, 219, 16; 1, 132, 17; percentages 93, 107.
+
+(j) Subject W.
+
+Training: That described, plus training in marking words containing
+e and t. In the latter the records at start and finish were
+981, 20; 569, 23; percentages 58 and 115.
+
+Tests: (1) Words containing certain other combinations of letters.
+The results were:
+
+(2) Words of over 6 and of over 7 letters.
+
+(3) Marking logarithms containing certain pairs of numbers. The results
+were:
+
+(4) Before training, marking words containing oa, on, ti,
+es, the two letters being in each case together in the order given;
+after training words containing ea, io, ei, and ed,
+also in each case together and in order. The results were:
+
+[p. 562] 231 cases of such combinations should have been marked in the
+early tests, 167 in the late. Thus, the percentage marked of those that
+should have been marked was 85 in the early tests, 86 in the late.
+
+(k) Subject W.
+
+Training for 27 minutes (all at one sitting) in marking words containing
+c and t. Time at start 261, errors 1; at end 134, 11; percentages
+51, 1100.
+
+The functions tested before and after this training were the marking
+of words containing certain other combinations of letters. The total time
+before training was 655 seconds, and errors 12; after training 482 and
+28; percentages 74 and 233.
+
+(l) Subject E. T.
+
+Training: About 90 minutes' practice in marking French verbs. Time
+at start 390, errors 16; at end 353 and 5; percentages 90.5 and 31.
+
+Tests: (1) Words containing s-p, etc.; before training 740,
+18; after training 666, 14; percentages 90, 80. (2) English verbs, adjectives
+and conjunctions; before training 557, 23.5; after training 525, 19; percentages
+94, 80.
+
+(m) Subject E. T.
+
+Training: About 110 minutes' practice in marking words containing a
+and t. Time at start 720, errors 15; at end 586 and 8: percentages
+81 and 60.
+
+Tests: Words containing s-p, etc. Before training 664, 14; after
+training 577, 21; percentages 87, 150.
+
+(n) Subject E. T.
+
+Training: That of both (l) and (m).
+
+Tests: (1) Words containing i-t, etc. Before training
+778, 7; after training 516, 33; percentages 68, 471. (2) Words of over
+6 and of over 8 letters; before training 282, 4; after training 249, 7;
+percentages 87, 175.
+
+(o) Subject M. T.
+
+Training: About 75 minutes' practice marking words containing a
+and t. Time at start 610, errors 127; at end 575, 95; percentages
+94, 75. In the early pages there were 218 words [p. 563] containing a
+and t, in the last pages there were 199. The proportions of words
+marked were thus 42 and 57, the final record being 136 per cent. of the
+record at the start.
+
+Tests: Marking words containing i-t, r-e, l-o,
+a-n, g-m, a, d, c, h, six or
+more letters, eight or more. Before training 1290, 435; after training
+1365 or 1305, 456; percentages 106 or 101, 105.
+
+That the tests used in all these experiments were not unfair by reason
+of being tests of functions that could not be easily improved in any way
+is shown by the fact that in training series verbs, adjectives, prepositions,
+words containing e, e and s, a and n,
+a and t, e and t, all showed ready improvement
+when special practice was made a factor. W. added to this evidence by taking
+short training series with words containing a and d, n
+and t.
+
+In about 22 minutes' practice with the former the time remained constant
+but the errors decreased from 17, 9, 10 and 15 in the first four pages
+to 4, 2, 6 and 1 in the last. Percentage 25.
+
+In about 17 minutes' practice with n and t the times decreased
+from 66, 53, 46 and 64, to 39, 39, 48 and 34; the errors from 4, 4, 2 and
+3, to 1, 2, 1 and 3 (i.e., from 13 to 7). Percentages 70
+and 54.
+
+In the three articles of which this is the last we have endeavoured
+to present as succinctly as possible the results of our experiments. It
+has not seemed worth while to subject them to a minute analysis, for the
+reliability of any individual determination is not sufficient to warrant
+special conclusions from it. The general attitude which comes from the
+examination of all the facts we have demonstrated, not a set of precisely
+formulated judgments, is what we have aimed to produce.
+
+The next steps in the study of the interdependence of mental functions
+would seem to be the exact analysis of the influence of one on the other
+where such is present and the discovery of its amount and nature in cases
+of practical importance, for instance, in the case of the training given
+in school subjects, in occupations, in games, etc. Under the first head
+we should [p. 564] hope to see experiments carefully devised, as these
+rough ones of ours were not, to detect the exact elements of any function
+that were changed by training, to measure such changes and to find which
+of such changes brought about increased efficiency in other functions and
+how. Under the second head we should put determinations of the exact improvement
+in the efficiency of various functions by commonly practiced educational
+disciplines and measures of the influence of the training of certain mental
+functions by school subjects on the efficiency of other functions.
+
+Footnote
+[1] Corrigenda. -- In Table IV. of the previous
+article of this series (page 385 of the July number of the REVIEW) there
+are three errors in computation for which I am responsible. In the 5th
+column 82.3 should be 92.3; in the 6th, 123.3 should be 123.2; and in the
+8th, 40.3 should be 41.3. In the next to the last line of the table 60
+becomes 67, and 63, 62.

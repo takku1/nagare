@@ -1,0 +1,25 @@
+{
+  "version": "2.1.0",
+  "A": 21,
+  "F": 100,
+  "V": 5,
+  "param_count": 2226,
+  "catalog_hash": "c4662f34f2cb183513fb73e7029ae823a6ba68827170c10ce2542cead96f13eb",
+  "feature_schema_hash": "38d837ac04f507a5f03be9ca7dde0dbe4e7ea78941e54a5e91ae00cbb11df0f0",
+  "B": 8,
+  "S": 1,
+  "D": 32,
+  "dev_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "eval_lengths": [
+    64,
+    128,
+    256,
+    512
+  ]
+}

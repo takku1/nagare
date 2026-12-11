@@ -1,0 +1,3 @@
+A2Nrl nofade 101 phase1 sel 0.81 0.59 0.43 0.24 0.19 | resel 0.22/0.78 0.25/0.53 0.20/0.41 | presence new 0.34 old-stale 0.78
+A2Nrl nofade 101 phase2 sel 0.75 0.54 0.38 0.25 0.16 | resel 0.37/0.63 0.31/0.46 0.27/0.34 | presence new 0.45 old-stale 0.67
+done 943s

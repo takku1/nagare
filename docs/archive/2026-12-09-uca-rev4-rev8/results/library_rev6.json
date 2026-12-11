@@ -1,0 +1,109 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "motifs": [
+        [
+          "sub",
+          "mul"
+        ],
+        [
+          "sub",
+          "sub"
+        ],
+        [
+          "add",
+          "sub"
+        ]
+      ],
+      "no_library": {
+        "success": 0.20666666666666667,
+        "charged": 2582583,
+        "success_per_10k_units": 0.12003486431994635,
+        "library": {}
+      },
+      "library": {
+        "success": 0.41333333333333333,
+        "charged": 2231753,
+        "success_per_10k_units": 0.27780852092503067,
+        "library": {
+          "p_add_sub": "promoted",
+          "p_sub_sub": "probation"
+        }
+      },
+      "ratio": 2.314398591600414
+    },
+    {
+      "seed": 1,
+      "motifs": [
+        [
+          "mul",
+          "mul"
+        ],
+        [
+          "mul",
+          "sub"
+        ],
+        [
+          "add",
+          "mul"
+        ]
+      ],
+      "no_library": {
+        "success": 0.06,
+        "charged": 2949376,
+        "success_per_10k_units": 0.03051492925961288,
+        "library": {}
+      },
+      "library": {
+        "success": 0.25333333333333335,
+        "charged": 2644239,
+        "success_per_10k_units": 0.1437086435832767,
+        "library": {
+          "p_add_mul": "promoted"
+        }
+      },
+      "ratio": 4.709453604189671
+    },
+    {
+      "seed": 2,
+      "motifs": [
+        [
+          "sub",
+          "sub"
+        ],
+        [
+          "mul",
+          "sub"
+        ],
+        [
+          "add",
+          "mul"
+        ]
+      ],
+      "no_library": {
+        "success": 0.08,
+        "charged": 2928655,
+        "success_per_10k_units": 0.04097444048547883,
+        "library": {}
+      },
+      "library": {
+        "success": 0.28,
+        "charged": 2658090,
+        "success_per_10k_units": 0.15800819385348125,
+        "library": {
+          "p_add_mul": "promoted"
+        }
+      },
+      "ratio": 3.8562623914163923
+    }
+  ],
+  "P-ECON": {
+    "per_seed": [
+      true,
+      true,
+      true
+    ],
+    "pass": true
+  }
+}

@@ -1,0 +1,12 @@
+102 bg4 GRU 0.003 acc=0.260 pc=0.036 6s
+102 bg4 ChronoGRU 0.003 acc=0.232 pc=0.057 7s
+102 bg4 BigramGRU 0.003 acc=0.241 pc=0.029 6s
+102 bg4 MulGRU 0.003 acc=0.305 pc=0.075 7s
+102 bg4 GX14bil 0.003 acc=0.997 pc=0.988 26s
+102 bg4 LRU 0.003 acc=0.236 pc=0.050 6s
+102 compose2 GRU 0.003 acc=0.471 6s
+102 compose2 ChronoGRU 0.003 acc=0.408 6s
+102 compose2 BigramGRU 0.003 acc=0.455 6s
+102 compose2 MulGRU 0.003 acc=0.714 6s
+102 compose2 GX14bil 0.003 acc=0.533 22s
+102 compose2 LRU 0.003 acc=0.247 5s

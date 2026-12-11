@@ -1,0 +1,4 @@
+N3   qa   bindperm2g s100 m2gI 0.86 (int 0.02 skip 0.01) | m2gH 0.62 (int 0.06 skip 0.07) | rmgI 0.32 (int 0.07 skip 0.05) | rmgH 0.23 (int 0.15 skip 0.08)  233s
+N3   q    bindperm2g s100 m2gI 0.94 (int 0.00 skip 0.00) | m2gH 0.52 (int 0.08 skip 0.05) | rmgI 0.47 (int 0.08 skip 0.05) | rmgH 0.27 (int 0.12 skip 0.11)  204s
+N1s  qa   bindperm2g s100 m2gI 0.96 (int 0.01 skip 0.01) | m2gH 0.73 (int 0.07 skip 0.05) | rmgI 0.32 (int 0.16 skip 0.09) | rmgH 0.32 (int 0.21 skip 0.15)  186s
+N3   qa   composemix s100 m2gI 0.96 (int 0.00 skip 0.01) | m2gH 0.91 (int 0.02 skip 0.03) | rmgI 0.46 (int 0.32 skip 0.14) | rmgH 0.47 (int 0.28 skip 0.19)  171s

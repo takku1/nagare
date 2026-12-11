@@ -1,0 +1,1 @@
+N1s jointT s102 sel D0 0.98/0.90 D16 0.98/0.89 D64 0.97 | resel D16 0.87/0.06 D0 0.98/0.02 | pres 0.98 | comp 0.62/0.39 | mid-swap heldcross 0.43 | 824s

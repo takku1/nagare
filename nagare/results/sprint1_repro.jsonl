@@ -1,0 +1,1 @@
+{"arm": "A2", "task": "bg8", "seed": 100, "steps": 1500, "lr": 0.003, "units": 64, "acc": 1.0, "params": 6217, "eff_params": 2633, "state": 576, "sec": 75.0, "loss": 0.001581398188136518, "pc": 1.0}

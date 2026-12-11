@@ -1,0 +1,33 @@
+{
+ "arm": "ssm",
+ "params": 17256,
+ "loss_end": NaN,
+ "loss_curve": [
+  2.745121955871582,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN
+ ],
+ "task": "recall_del",
+ "seed": 1,
+ "eval": {
+  "0": 0.0625
+ },
+ "elapsed": 12
+}

@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "code_hash": "84a0f517fc2b5740977ef2e581b7fa60dbfb3cd8d8caf07ae3905c215528da47",
+    "limit": 0,
+    "trace_alloc": false,
+    "cap": 20000,
+    "descriptive": true
+  },
+  "exit_criterion_layer_B": {
+    "exit_code": 0,
+    "result": "31 passed in 20.69s",
+    "pass": true
+  },
+  "paired": {
+    "B": {
+      "tasks": 1200,
+      "same_result": 1194,
+      "bound_solves_extra": 6,
+      "bound_loses": 0,
+      "checks_ratio": 0.9852828342411548,
+      "cpu_s_total": {
+        "unbounded": 13.375,
+        "bounded": 13.625
+      },
+      "wall_s_total": {
+        "unbounded": 13.488820600001873,
+        "bounded": 13.714601699995
+      }
+    },
+    "C": {
+      "tasks": 1200,
+      "same_result": 1199,
+      "bound_solves_extra": 1,
+      "bound_loses": 0,
+      "checks_ratio": 0.9686144424598112,
+      "cpu_s_total": {
+        "unbounded": 93.359375,
+        "bounded": 90.5625
+      },
+      "wall_s_total": {
+        "unbounded": 93.51336370000718,
+        "bounded": 90.79569869999705
+      }
+    }
+  },
+  "by_arm": {
+    "B": {
+      "all": {
+        "n": 1200,
+        "coverage": 0.82,
+        "verify_failures": 0,
+        "mean_checks": 4406.305833333333,
+        "mean_cpu_ms": 11.145833333333334,
+        "mean_wall_ms": 11.240683833334893,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9684959349593496,
+        "peak_alloc_mb_max": null
+      },
+      "balanced2": {
+        "n": 150,
+        "coverage": 0.8533333333333334,
+        "verify_failures": 0,
+        "mean_checks": 1111.8066666666666,
+        "mean_cpu_ms": 2.8125,
+        "mean_wall_ms": 2.634458666713423,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.96875,
+        "peak_alloc_mb_max": null
+      },
+      "balanced3": {
+        "n": 150,
+        "coverage": 0.4066666666666667,
+        "verify_failures": 0,
+        "mean_checks": 13233.506666666666,
+        "mean_cpu_ms": 36.5625,
+        "mean_wall_ms": 36.766431333320114,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9672131147540983,
+        "peak_alloc_mb_max": null
+      },
+      "chain": {
+        "n": 300,
+        "coverage": 1.0,
+        "verify_failures": 0,
+        "mean_checks": 1158.7833333333333,
+        "mean_cpu_ms": 2.34375,
+        "mean_wall_ms": 2.522626333338849,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 1.0,
+        "peak_alloc_mb_max": null
+      },
+      "irregular": {
+        "n": 300,
+        "coverage": 0.8533333333333334,
+        "verify_failures": 0,
+        "mean_checks": 4199.566666666667,
+        "mean_cpu_ms": 10.3125,
+        "mean_wall_ms": 10.3864106666515,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9609375,
+        "peak_alloc_mb_max": null
+      },
+      "shared": {
+        "n": 300,
+        "coverage": 0.7966666666666666,
+        "verify_failures": 0,
+        "mean_checks": 5094.216666666666,
+        "mean_cpu_ms": 12.239583333333334,
+        "mean_wall_ms": 12.353253333332455,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9372384937238494,
+        "peak_alloc_mb_max": null
+      }
+    },
+    "B+bound": {
+      "all": {
+        "n": 1200,
+        "coverage": 0.825,
+        "verify_failures": 0,
+        "mean_checks": 4341.4575,
+        "mean_cpu_ms": 11.354166666666666,
+        "mean_wall_ms": 11.428834749995833,
+        "mean_bound_evals": 216.58333333333334,
+        "mean_pruned": 19.3025,
+        "optimal_of_solved": 0.9686868686868687,
+        "peak_alloc_mb_max": null
+      },
+      "balanced2": {
+        "n": 150,
+        "coverage": 0.8533333333333334,
+        "verify_failures": 0,
+        "mean_checks": 1111.8066666666666,
+        "mean_cpu_ms": 2.7083333333333335,
+        "mean_wall_ms": 2.7080986666684717,
+        "mean_bound_evals": 50.873333333333335,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.96875,
+        "peak_alloc_mb_max": null
+      },
+      "balanced3": {
+        "n": 150,
+        "coverage": 0.4066666666666667,
+        "verify_failures": 0,
+        "mean_checks": 13233.506666666666,
+        "mean_cpu_ms": 37.083333333333336,
+        "mean_wall_ms": 37.31553466664385,
+        "mean_bound_evals": 645.82,
+        "mean_pruned": 44.22,
+        "optimal_of_solved": 0.9672131147540983,
+        "peak_alloc_mb_max": null
+      },
+      "chain": {
+        "n": 300,
+        "coverage": 1.0,
+        "verify_failures": 0,
+        "mean_checks": 1121.1166666666666,
+        "mean_cpu_ms": 2.5520833333333335,
+        "mean_wall_ms": 2.512627000004007,
+        "mean_bound_evals": 52.733333333333334,
+        "mean_pruned": 1.68,
+        "optimal_of_solved": 1.0,
+        "peak_alloc_mb_max": null
+      },
+      "irregular": {
+        "n": 300,
+        "coverage": 0.86,
+        "verify_failures": 0,
+        "mean_checks": 4128.233333333334,
+        "mean_cpu_ms": 10.364583333333334,
+        "mean_wall_ms": 10.412216666660848,
+        "mean_bound_evals": 208.36333333333334,
+        "mean_pruned": 21.016666666666666,
+        "optimal_of_solved": 0.9612403100775194,
+        "peak_alloc_mb_max": null
+      },
+      "shared": {
+        "n": 300,
+        "coverage": 0.81,
+        "verify_failures": 0,
+        "mean_checks": 4943.823333333334,
+        "mean_cpu_ms": 12.604166666666666,
+        "mean_wall_ms": 12.778678666662321,
+        "mean_bound_evals": 256.89,
+        "mean_pruned": 32.403333333333336,
+        "optimal_of_solved": 0.9382716049382716,
+        "peak_alloc_mb_max": null
+      }
+    },
+    "C": {
+      "all": {
+        "n": 1200,
+        "coverage": 0.96,
+        "verify_failures": 0,
+        "mean_checks": 1939.905,
+        "mean_cpu_ms": 77.79947916666667,
+        "mean_wall_ms": 77.92780308333931,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9800347222222222,
+        "peak_alloc_mb_max": null
+      },
+      "balanced2": {
+        "n": 150,
+        "coverage": 0.9733333333333334,
+        "verify_failures": 0,
+        "mean_checks": 256.37333333333333,
+        "mean_cpu_ms": 8.229166666666666,
+        "mean_wall_ms": 8.339970666675072,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9794520547945206,
+        "peak_alloc_mb_max": null
+      },
+      "balanced3": {
+        "n": 150,
+        "coverage": 0.8066666666666666,
+        "verify_failures": 0,
+        "mean_checks": 6563.08,
+        "mean_cpu_ms": 306.1458333333333,
+        "mean_wall_ms": 306.2860066666781,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9421487603305785,
+        "peak_alloc_mb_max": null
+      },
+      "chain": {
+        "n": 300,
+        "coverage": 1.0,
+        "verify_failures": 0,
+        "mean_checks": 964.64,
+        "mean_cpu_ms": 33.4375,
+        "mean_wall_ms": 33.44067466667941,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9966666666666667,
+        "peak_alloc_mb_max": null
+      },
+      "irregular": {
+        "n": 300,
+        "coverage": 0.96,
+        "verify_failures": 0,
+        "mean_checks": 2016.02,
+        "mean_cpu_ms": 83.125,
+        "mean_wall_ms": 83.24671266667185,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9722222222222222,
+        "peak_alloc_mb_max": null
+      },
+      "shared": {
+        "n": 300,
+        "coverage": 0.99,
+        "verify_failures": 0,
+        "mean_checks": 1369.2333333333333,
+        "mean_cpu_ms": 37.447916666666664,
+        "mean_wall_ms": 37.710836333329404,
+        "mean_bound_evals": 0,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9865319865319865,
+        "peak_alloc_mb_max": null
+      }
+    },
+    "C+bound": {
+      "all": {
+        "n": 1200,
+        "coverage": 0.9608333333333333,
+        "verify_failures": 0,
+        "mean_checks": 1879.02,
+        "mean_cpu_ms": 75.46875,
+        "mean_wall_ms": 75.66308224999754,
+        "mean_bound_evals": 87.76166666666667,
+        "mean_pruned": 3.2675,
+        "optimal_of_solved": 0.9800520381613183,
+        "peak_alloc_mb_max": null
+      },
+      "balanced2": {
+        "n": 150,
+        "coverage": 0.9733333333333334,
+        "verify_failures": 0,
+        "mean_checks": 256.37333333333333,
+        "mean_cpu_ms": 8.229166666666666,
+        "mean_wall_ms": 8.133315999990979,
+        "mean_bound_evals": 11.926666666666666,
+        "mean_pruned": 0,
+        "optimal_of_solved": 0.9794520547945206,
+        "peak_alloc_mb_max": null
+      },
+      "balanced3": {
+        "n": 150,
+        "coverage": 0.8066666666666666,
+        "verify_failures": 0,
+        "mean_checks": 6485.82,
+        "mean_cpu_ms": 305.52083333333337,
+        "mean_wall_ms": 306.5025039999849,
+        "mean_bound_evals": 295.6533333333333,
+        "mean_pruned": 2.966666666666667,
+        "optimal_of_solved": 0.9421487603305785,
+        "peak_alloc_mb_max": null
+      },
+      "chain": {
+        "n": 300,
+        "coverage": 1.0,
+        "verify_failures": 0,
+        "mean_checks": 936.82,
+        "mean_cpu_ms": 32.1875,
+        "mean_wall_ms": 32.27076833331618,
+        "mean_bound_evals": 42.86,
+        "mean_pruned": 1.1833333333333333,
+        "optimal_of_solved": 0.9966666666666667,
+        "peak_alloc_mb_max": null
+      },
+      "irregular": {
+        "n": 300,
+        "coverage": 0.96,
+        "verify_failures": 0,
+        "mean_checks": 1949.2466666666667,
+        "mean_cpu_ms": 79.89583333333333,
+        "mean_wall_ms": 80.18599200000912,
+        "mean_bound_evals": 90.27,
+        "mean_pruned": 2.7533333333333334,
+        "optimal_of_solved": 0.9722222222222222,
+        "peak_alloc_mb_max": null
+      },
+      "shared": {
+        "n": 300,
+        "coverage": 0.9933333333333333,
+        "verify_failures": 0,
+        "mean_checks": 1258.9166666666667,
+        "mean_cpu_ms": 32.916666666666664,
+        "mean_wall_ms": 32.877658666676936,
+        "mean_bound_evals": 64.12666666666667,
+        "mean_pruned": 7.65,
+        "optimal_of_solved": 0.9865771812080537,
+        "peak_alloc_mb_max": null
+      }
+    }
+  }
+}

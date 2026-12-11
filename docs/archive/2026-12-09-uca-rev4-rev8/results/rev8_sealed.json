@@ -1,0 +1,119 @@
+{
+  "selected": {
+    "relational": {
+      "arch": "rel",
+      "label": "set",
+      "epochs": 80,
+      "lr": 0.003,
+      "size": 32,
+      "val_mean": 0.208,
+      "val": [
+        0.0,
+        0.075,
+        0.55
+      ],
+      "in": [
+        0.45,
+        0.575,
+        0.417
+      ]
+    },
+    "mlp": {
+      "arch": "mlp",
+      "label": "set",
+      "epochs": 80,
+      "lr": 0.003,
+      "size": 256,
+      "val_mean": 0.022,
+      "val": [
+        0.0,
+        0.067,
+        0.0
+      ],
+      "in": [
+        0.383,
+        0.35,
+        0.683
+      ]
+    }
+  },
+  "runs": [
+    {
+      "seed": 20,
+      "uniform_s2": 0.008333333333333333,
+      "relational_s2": 0.425,
+      "mlp_s2": 0.0,
+      "relational_in_dist_s2": 0.55,
+      "econ": {
+        "enum_s_per_task": 0.0003282991666765156,
+        "learned_s_per_task": 0.0008735583333418617,
+        "fallbacks": 69,
+        "speedup": 0.37581825293862514
+      },
+      "params": {
+        "relational": 3857,
+        "mlp": 79392
+      }
+    },
+    {
+      "seed": 21,
+      "uniform_s2": 0.008333333333333333,
+      "relational_s2": 0.35,
+      "mlp_s2": 0.09166666666666666,
+      "relational_in_dist_s2": 0.4666666666666667,
+      "econ": {
+        "enum_s_per_task": 0.00046584833333630137,
+        "learned_s_per_task": 0.0009972699999858984,
+        "fallbacks": 78,
+        "speedup": 0.46712358071824933
+      },
+      "params": {
+        "relational": 3857,
+        "mlp": 79392
+      }
+    },
+    {
+      "seed": 22,
+      "uniform_s2": 0.016666666666666666,
+      "relational_s2": 0.3333333333333333,
+      "mlp_s2": 0.15,
+      "relational_in_dist_s2": 0.3,
+      "econ": {
+        "enum_s_per_task": 0.00028738833332984844,
+        "learned_s_per_task": 0.0008309558333318515,
+        "fallbacks": 80,
+        "speedup": 0.3458527178003174
+      },
+      "params": {
+        "relational": 3857,
+        "mlp": 79392
+      }
+    }
+  ],
+  "verdicts": {
+    "R8-B4": {
+      "per_seed": [
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    "R8-REP": {
+      "per_seed": [
+        true,
+        true,
+        false
+      ],
+      "pass": false
+    },
+    "R8-ECON": {
+      "per_seed": [
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    }
+  }
+}

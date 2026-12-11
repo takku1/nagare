@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LDGN 4.0 — Learnable Typed Operations on a Unified Transition</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--ink:#0b1530;--muted:#667085;--line:#dbe4f0;--blue:#4f46e5;--green:#067647;--amber:#b54708;--red:#b42318;--bg:#f8fafc}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.58;max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+h1,h2,h3{line-height:1.16;color:var(--ink)} h1{font-size:42px;margin:14px 0 10px} h2{font-size:27px;border-bottom:2px solid var(--line);padding-bottom:7px;margin-top:42px} h3{font-size:19px;margin-top:26px}
+.kicker{letter-spacing:.13em;text-transform:uppercase;color:var(--blue);font-weight:700;font-size:13px}
+.sub{font-size:20px;color:#344054}.muted{color:var(--muted)}.small{font-size:13px;color:#475467}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px} th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left} th{background:#eef2ff}
+code{font-family:Consolas,'JetBrains Mono',monospace;background:#eef2ff;padding:1px 5px;border-radius:4px}
+pre{background:#0f172a;color:#dbeafe;padding:16px;border-radius:12px;overflow:auto}
+.callout{border-left:5px solid var(--blue);background:#eef2ff;padding:14px 16px;margin:16px 0}
+.warn{border-left-color:var(--amber);background:#fff7e8}.danger{border-left-color:var(--red);background:#fef3f2}.ok{border-left-color:var(--green);background:#ecfdf3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:13px}.card{border:1px solid var(--line);border-radius:12px;padding:15px;background:var(--bg)}
+.ok-text{color:var(--green)}.warn-text{color:var(--amber)}.bad-text{color:var(--red)}
+ul,ol{padding-left:24px} li{margin:5px 0}
+.formula{font-size:20px;text-align:center;margin:20px 0;overflow-x:auto}
+@media(max-width:700px){h1{font-size:31px}.formula{font-size:16px}}
+</style>
+</head>
+<body>
+<p class="kicker">LDGN 4.0 candidate architecture</p>
+<h1>Typed Operations on a Unified Transition</h1>
+<p class="sub">Design-only consolidation of the 3.5 architecture: fewer architectural layers, variable-length typed instructions, dependent/pointer routing, hard mathematical invariants, and a falsifiable learning program.</p>
+<p class="muted"><strong>Status:</strong> candidate specification. Existing 2.1 execution and the 3.0 prototype remain reference baselines; no 4.0 learning result has yet been measured.</p>
+<p><a href="ldgn-v3.5.html">3.5 design</a> · <a href="ldgn-v3.0.html">3.0 prototype</a> · <a href="RESULTS_BENCH_v1.md">Benchmark evidence</a> · <a href="docs/STATUS.md">Project status</a></p>
+
+<h2>Verdict summary</h2>
+<div class="grid">
+<div class="card"><b class="ok-text">99.02%</b><br>TCC-4 learned execution, 20 fresh seeds (2.1)</div>
+<div class="card"><b class="ok-text">98.8–100%</b><br>3.0 search-distill screening across TCC and recall</div>
+<div class="card"><b class="bad-text">50.0%</b><br>2.1 answer-only REINFORCE — structural credit failure</div>
+<div class="card"><b class="warn-text">Design</b><br>4.0 unification: one observation, one typed transition, one constrained objective</div>
+</div>
+
+<h2>1. Design principle</h2>
+<p><strong>Mathematics defines what computations are possible. Types define which computations are valid. The controller selects which computation is useful. Learning determines how those decisions improve. Consolidation preserves compositions worth reusing.</strong></p>
+<p>The architecture does not erase operational content into one scalar gate. It exposes a compact typed instruction language, executes it exactly, and learns a conditional policy over that language.</p>
+
+<h2>2. Unified state</h2>
+<p>State is a typed product <code>s ∈ S₁ × … × Sₙ</code>, with no generic floating vector that silently mixes domains.</p>
+<table>
+<tr><th>Partition</th><th>Semantic invariant</th><th>Legal shared update</th></tr>
+<tr><td>Unconstrained real</td><td>finite coordinates</td><td><code>(1−g)s+gv</code></td></tr>
+<tr><td>Bounded real</td><td><code>0≤x≤1</code></td><td>bounded convex interpolation</td></tr>
+<tr><td>Unit phase</td><td><code>‖z‖=1</code></td><td>geodesic interpolation or exact rotation</td></tr>
+<tr><td>Boolean</td><td><code>{0,1}</code></td><td>hard selection</td></tr>
+<tr><td>Integer</td><td>declared integer range</td><td>hard selection/increment</td></tr>
+<tr><td>Symbolic object</td><td>valid type/identifier</td><td>reference selection</td></tr>
+<tr><td>Structured memory</td><td>slot types and occupancy consistency</td><td>atomic typed operator</td></tr>
+<tr><td>Journal</td><td>transaction metadata</td><td>executor-owned; never learned update</td></tr>
+</table>
+
+<h2>3. Canonical transition</h2>
+<p>The policy samples a typed instruction conditioned on its history:</p>
+<div class="formula"><code>a<sub>t</sub> ~ π<sub>θ</sub><sup>typed</sup>(x<sub>t</sub>, s<sub>t</sub>)</code></div>
+<p>Let <code>φ(x<sub>t</sub>,s<sub>t</sub>)</code> be the shared query-conditioned observation from §6. Execution is:</p>
+<div class="formula"><code>s<sub>t+1</sub> = Commit<sub>𝒮</sub>(s<sub>t</sub>, O<sub>aₜ</sub>(s<sub>t</sub>))</code></div>
+<p>Operator signatures vary in length: <code>STOP</code> needs none, <code>ROTATE</code> needs clock and phase step, <code>BIND</code> needs key and value, and <code>RETAIN</code> needs a destination plus one scalar. No universal write gate: mutation is implicit for discrete operators and read-only operators involve no destination.</p>
+
+<h2>4. Dependent, autoregressive instruction generation</h2>
+<p>An instruction is generated left-to-right with dependency:</p>
+<div class="formula"><code>P(a|φ)=∏<sub>k=1</sub><sup>K(o)</sup> softmax( W<sub>k</sub>[φ(x<sub>t</sub>,s<sub>t</sub>); h<sub>&lt;k</sub>] + b<sub>k</sub> + log M<sub>k</sub>(h<sub>&lt;k</sub>) )</code></div>
+<p>Operator choice constrains operands, which constrain destination and parameters. This eliminates independent-head mode mismatch and gives every later distribution an exact type mask for the current partial instruction. The component tables are interpretations of one structured object, not separate architectural layers:</p>
+<table>
+<tr><th>Component</th><th>Dependent decision</th></tr>
+<tr><td>Operator</td><td>grammar token/class</td></tr>
+<tr><td>Operand</td><td>pointer over slots compatible with the operator</td></tr>
+<tr><td>Destination</td><td>pointer conditioned on operator + operands</td></tr>
+<tr><td>Parameters</td><td>continuous or discrete parameter token</td></tr>
+<tr><td>Execution</td><td>always hard at deployment; relaxed during training if needed</td></tr>
+</table>
+
+<h2>5. Relational memory routing</h2>
+<p>Slot state/metadata is encoded with shared parameters. A query generated from controller state and the selected operator scores each candidate slot:</p>
+<div class="formula"><code>ℓ<sub>i</sub> = q<sub>θ</sub>(φ(x<sub>t</sub>,s<sub>t</sub>), o)<sup>⊤</sup> e<sub>i</sub> / √d + log M<sub>i</sub>(φ(x<sub>t</sub>,s<sub>t</sub>),o)</code></div>
+<p>In the pointer query, <code>h</code> denotes the shared controller representation, i.e. <code>φ(x_t,s_t)</code>; there is no separate unbounded history variable. This is permutation-equivariant and parameter-static as memory grows. Computation remains linear in candidate slots; sparse retrieval is future work once expansion is measured.</p>
+
+<h2>6. Query-conditioned controller observation</h2>
+<p>The controller sees global state and token-local information, not the full journal or an undifferentiated bank:</p>
+<table>
+<tr><th>Class</th><th>Features</th></tr>
+<tr><td>Global</td><td>token type, phase, timer, register validity, step budget</td></tr>
+<tr><td>Query-local</td><td>similarity <code>Re(⟨qᵢ,M⟩)</code>, cleanup confidence, relative phase, candidate metadata</td></tr>
+<tr><td>Action-local</td><td>current partial instruction diagnostics and candidate masks</td></tr>
+</table>
+<p>Query-local feature cost is O(#queries × state width). It is accepted only while queries ≤16; larger retrieval requires a sparse search step and fresh efficiency measurement.</p>
+
+<h2>7. Typed updates and invariants</h2>
+<table>
+<tr><th>Domain</th><th>Update</th></tr>
+<tr><td>Real</td><td><code>U(s,v,g)=(1−g)s+gv</code></td></tr>
+<tr><td>Phase</td><td><code>U(s,v,g)=s e^{igδ}, δ=atan2(Im(vs̄),Re(vs̄))</code>; antipodal tie: <code>δ=+π</code> when <code>Re(vs̄)≤−1</code> and <code>Im(vs̄)=0</code>, so opposing phases rotate counterclockwise deterministically</td></tr>
+<tr><td>Boolean/integer/object</td><td><code>v</code> if gate ≥0.5, else <code>s</code></td></tr>
+<tr><td>Structured operation</td><td>atomic commit; no independent per-slot averaging</td></tr>
+</table>
+<p>Hard constraints are enforced algebraically or rejected at execution—not optimized away with penalty coefficients. A relaxed checkpoint that produces a mixed phase with norm 0.7071 is invalid by construction, rather than merely less accurate.</p>
+<div class="callout"><strong>Typed updates by destination.</strong><br>For phase: <code>U(s,v,g)=s·e<sup>igδ</sup></code> by geodesic angular interpolation (with an explicit antipodal convention). For discrete state: <code>U=v</code> when <code>g≥0.5</code>, otherwise <code>U=s</code>. For structured writes: commit all coupled effects atomically. For journal: executor-owned and excluded from the objective.</div>
+<h2>8. Learning without conflating semantics</h2>
+<p>Execution semantics stay fixed; only the gradient estimator changes. Use the smallest viable tool per decision:</p>
+<table>
+<tr><th>Decision type</th><th>Default learner</th><th>Diagnostic</th></tr>
+<tr><td>Continuous parameter</td><td>exact backprop through its operator</td><td>gradient finite and nonzero</td></tr>
+<tr><td>Hard comparison</td><td>forward hard; soft surrogate + STE backward</td><td>test whether surrogate improves credit</td></tr>
+<tr><td>Discrete operator/operand/destination</td><td>categorical relaxation or hard-forward STE</td><td>soft-to-hard accuracy/invariant drift</td></tr>
+<tr><td>Long-horizon orchestration</td><td>group-relative/hindsight advantages; transactional branching</td><td>enumerable counterfactual advantage</td></tr>
+<tr><td>Search</td><td><b>diagnostic only</b>: answers whether gradient learning still depends on search</td><td>beam found trajectories vs gradient-only</td></tr>
+</table>
+<p>Counterfactual credit uses controlled branching from a common state:</p>
+<div class="formula"><code>A(a|s) = Q(s,a) − Σ<sub>b</sub> π<sub>θ</sub>(b|s)Q(s,b)</code></div>
+<p>The candidate continuation's Q includes step and invocation compute cost, so it shares the lexicographic objective's accuracy/cost ordering. This preserves transactional execution and provides a measurable comparison against STE: bias is characterized on tiny exhaustive problems before TCC-4 scale.</p>
+<p>The constrained objective is lexicographic:</p>
+<div class="formula"><code>𝒋 = lexmin(ℒ<sub>invariants</sub>, ℒ<sub>answer</sub>, ℒ<sub>compute</sub>)</code></div>
+<ol>
+<li>Invalid typed states are hard-rejected (construction or rejection, never a tuned penalty).</li>
+<li>Then minimize answer loss.</li>
+<li>Then reduce measured compute at an acceptable accuracy tolerance: compute pruning is enabled only when the checkpoint remains within <code>ε=0.005</code> absolute balanced accuracy of its validation peak on the frozen screening split (no pruning before that peak is observed).</li>
+</ol>
+<p>Implementation may use constrained/projected gradients, primal-dual updates, or stage-gated penalty annealing, but the decision criteria are fixed in this order. Reject candidates that trade invariant violations for accuracy.</p>
+
+<h2>9. Macros as discovered computational options</h2>
+<p>A discovered option is <code>ω = (I<sub>ω</sub>, π<sub>ω</sub>, β<sub>ω</sub>, C<sub>ω</sub>)</code>, with initiation predicate, internal program/policy, termination predicate, and semantic contract. Options enter a bounded execution budget. Consolidation requires bit-identical primitive replay on the qualification episodes and lower measured cost; tested equivalence is never promoted to a formal semantic proof unless independently verified. Unconsolidated transitions remain available, preventing macro coverage from becoming an architectural cap.</p>
+
+<h2>10. Novelty audit</h2>
+<table>
+<tr><th>Prior work</th><th>What it establishes</th><th>What LDGN 4.0 must add</th></tr>
+<tr><td>NTM/DNC</td><td>differentiable content addressing and memory allocation</td><td>typed algebraic transition, not soft weighted memory</td></tr>
+<tr><td>Neural Programmer-Interpreter / Neural GPU</td><td>learned program induction over typed registers</td><td>exact algebraic contracts and transactional rollback</td></tr>
+<tr><td>HRR/VSA</td><td>unit-vector binding, superposition, unbinding, cleanup</td><td>transactional typed execution and masked instruction selection</td></tr>
+<tr><td>AlphaStar</td><td>structured factorized actions, validity masks and pointer selection</td><td>mathematical test-time state machine with exact symbolic semantics</td></tr>
+<tr><td>DreamCoder/library learning</td><td>reusable program abstractions and wake-sleep consolidation</td><td>library of operator programs tied to typed execution contracts</td></tr>
+<tr><td>STE/Gumbel</td><td>useful surrogates for discrete variables</td><td>inference-time commitment, not proof of gradient quality</td></tr>
+</table>
+<p>The claim is the synthesis and evaluation of a relation-preserving typed machine; no individual primitive is presented as new.</p>
+
+<h2>11. Staged discriminating plan</h2>
+<ol>
+<li>Preserve 3.0 as the main reference for execution and search-distill.</li>
+<li>Compare independent versus dependent action heads on the same reset workloads.</li>
+<li>Compare fixed slot logits versus pointer routing on random and permuted slot layouts.</li>
+<li>Qualify phase/geodesic and discrete typed updates before controller learning.</li>
+<li>Compare soft selection and hard-forward STE on exhaustive tiny problems.</li>
+<li>Test counterfactual credit against the learning baselines.</li>
+<li>Attempt answer-only TCC-4; no success threshold is waived in advance.</li>
+<li>Expand valid models to slot permutation, expansion and unseen operator combinations.</li>
+<li>Introduce verified discovered options only after primitives solve held-out cases.</li>
+</ol>
+
+<h2>12. Qualification gates</h2>
+<table>
+<tr><th>#</th><th>Gate</th><th>Evidence</th></tr>
+<tr><td>1</td><td>Mathematical integrity</td><td>typed invariants remain valid under hard execution</td></tr>
+<tr><td>2</td><td>Gradient qualification</td><td>finite, nonzero, task-useful gradients reach relevant parameters</td></tr>
+<tr><td>3</td><td>Soft-to-hard transfer</td><td>hard accuracy and invariants match training claims</td></tr>
+<tr><td>4</td><td>Answer-only learning</td><td>learns without instruction traces</td></tr>
+<tr><td>5</td><td>Reduced authored knowledge</td><td>no task-specific macros required</td></tr>
+<tr><td>6</td><td>Composition generalization</td><td>held-out operator combinations solve</td></tr>
+<tr><td>7</td><td>Efficiency</td><td>lower measured training cost at matched accuracy</td></tr>
+<tr><td>8</td><td>Competitive performance</td><td>matches or exceeds qualified 3.0 reference</td></tr>
+</table>
+
+<h2>13. Compatibility and exclusions</h2>
+<ul>
+<li>No universal write gate and no removal of state routing.</li>
+<li>No broad-scale benchmark until gates 1–4 pass on small probes.</li>
+<li>No efficiency claim without measured latency, FLOPs, memory and training time.</li>
+<li>No primitive-discovery claim until an option reuses proven semantics on held-out work.</li>
+<li>No averaging of privileged and autonomous results.</li>
+</ul>
+<p class="small">Research sources: Neural Turing Machines; Differentiable Neural Computer; Holographic Reduced Representations; Vector Symbolic Architectures; AlphaStar structured actions; DreamCoder library learning; Sutton–Precup–Singh options; Gumbel-Softmax and related discrete gradient estimators; group/policy-gradient variants. Full repository code and states are linked from the repository.</p>
+</body>
+</html>

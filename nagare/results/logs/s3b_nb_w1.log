@@ -1,0 +1,15 @@
+[1] nowbind   A2N       distractPmix 1500 0.003 s101  acc 0.566  271s
+[1] nowbind   A2N       reselectmix  1500 0.003 s100  acc 0.502  258s
+[1] nowbind   A2N       reselectmix  1500 0.003 s102  acc 0.488  269s
+[1] nowbind   A2N       bindperm     1500 0.003 s101  acc 0.361  81s
+[1] nowbind   A2Nl      distractPmix 1500 0.003 s100  acc 0.520  254s
+[1] nowbind   A2Nl      distractPmix 1500 0.003 s102  acc 0.748  239s
+[1] nowbind   A2Nl      reselectmix  1500 0.003 s101  acc 0.508  202s
+[1] nowbind   A2Nl      bindperm     1500 0.003 s100  acc 0.339  56s
+[1] nowbind   A2Nl      bindperm     1500 0.003 s102  acc 0.389  54s
+[1] gdn2      GDN2      distract16   1500 0.001 s101  acc 0.096  70s
+[1] gdn2      GDN2      distract16   6000 0.001 s100  acc 0.117  280s
+[1] gdn2      GDN2      distract16   6000 0.001 s102  acc 0.127  319s
+[1] gdn2      GDN2      distract16   1500 0.003 s101  acc 0.107  59s
+[1] gdn2      GDN2      distract16   6000 0.003 s100  acc 0.115  324s
+[1] gdn2      GDN2      distract16   6000 0.003 s102  acc 0.132  342s

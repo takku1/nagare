@@ -1,0 +1,7 @@
+[1] nowgate   A2G       distractPmix 1500 0.003 s101  acc 0.590  263s
+[1] nowgate   A2G       reselectmix  1500 0.003 s102  acc 0.503  263s
+[1] nowgate   A2Gshift  distractPmix 1500 0.003 s100  acc 0.487  405s
+[1] nowgate   A2Gshift  reselectmix  1500 0.003 s101  acc 0.483  296s
+[1] nowgate   A2Gshift  bindperm     1500 0.003 s102  acc 0.328  91s
+[1] nowgate   A2Gl      reselectmix  1500 0.003 s100  acc 0.469  276s
+[1] nowgate   A2Gl      bindperm     1500 0.003 s101  acc 0.314  77s

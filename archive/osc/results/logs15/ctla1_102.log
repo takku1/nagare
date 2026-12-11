@@ -1,0 +1,15 @@
+102 bg4 BIL15 0.001 30 acc=0.952 pc=0.900 bg4=0.952 bg4_pc=0.900 24s
+102 bg4 BIL15 0.003 30 acc=0.996 pc=0.983 bg4=0.996 bg4_pc=0.983 23s
+102 bg4 BIL15 0.01 30 acc=0.988 pc=0.981 bg4=0.988 bg4_pc=0.981 24s
+102 compose2 GX15 0.001 35 acc=0.985  22s
+102 compose2 GX15 0.003 35 acc=1.000  22s
+102 compose2 GX15 0.01 35 acc=1.000  22s
+102 compose2 BIL15 0.001 30 acc=0.532  17s
+102 compose2 BIL15 0.003 30 acc=0.821  16s
+102 compose2 BIL15 0.01 30 acc=0.993  16s
+102 role GX15 0.001 35 acc=0.498  28s
+102 role GX15 0.003 35 acc=0.637  28s
+102 role GX15 0.01 35 acc=0.436  28s
+102 role BIL15 0.001 30 acc=0.378  22s
+102 role BIL15 0.003 30 acc=0.669  21s
+102 role BIL15 0.01 30 acc=0.718  21s

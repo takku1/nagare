@@ -1,0 +1,8 @@
+{"arch": "mlp", "label": "canon", "epochs": 80, "lr": 0.003, "size": 64, "val_mean": 0.0, "val": [0.0, 0.0, 0.0], "in": [1.0, 1.0, 0.983]}
+{"arch": "mlp", "label": "canon", "epochs": 80, "lr": 0.003, "size": 256, "val_mean": 0.0, "val": [0.0, 0.0, 0.0], "in": [1.0, 1.0, 1.0]}
+{"arch": "mlp", "label": "canon", "epochs": 200, "lr": 0.003, "size": 64, "val_mean": 0.0, "val": [0.0, 0.0, 0.0], "in": [1.0, 1.0, 1.0]}
+{"arch": "mlp", "label": "canon", "epochs": 200, "lr": 0.003, "size": 256, "val_mean": 0.0, "val": [0.0, 0.0, 0.0], "in": [1.0, 1.0, 1.0]}
+{"arch": "mlp", "label": "set", "epochs": 80, "lr": 0.003, "size": 64, "val_mean": 0.008, "val": [0.0, 0.025, 0.0], "in": [0.35, 0.358, 0.542]}
+{"arch": "mlp", "label": "set", "epochs": 80, "lr": 0.003, "size": 256, "val_mean": 0.022, "val": [0.0, 0.067, 0.0], "in": [0.383, 0.35, 0.683]}
+{"arch": "mlp", "label": "set", "epochs": 200, "lr": 0.003, "size": 64, "val_mean": 0.008, "val": [0.0, 0.025, 0.0], "in": [0.408, 0.317, 0.542]}
+{"arch": "mlp", "label": "set", "epochs": 200, "lr": 0.003, "size": 256, "val_mean": 0.017, "val": [0.0, 0.05, 0.0], "in": [0.383, 0.325, 0.625]}

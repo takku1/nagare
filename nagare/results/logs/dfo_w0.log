@@ -1,0 +1,6 @@
+[0] dfo       D0g       distractPmix 1500 0.003 s100  acc 0.612  341s
+[0] dfo       D1A       distractPmix 1500 0.003 s101  acc 0.537  1245s
+[0] dfo       D2A       distractPmix 1500 0.003 s102  acc 0.505  1099s
+[0] dfo       P0        reselectmix  1500 0.003 s100  acc 0.509  320s
+[0] dfo       P2        reselectmix  1500 0.003 s101  acc 0.465  643s
+[0] bindfix   A2Nr      bindpermg    1500 0.003 s102  acc 0.362  110s

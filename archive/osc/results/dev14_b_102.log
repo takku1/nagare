@@ -1,0 +1,4 @@
+102 compose2 GX14q 0.003 acc=0.600 25s
+102 compose2_opkey GX14q 0.003 acc=0.986 27s
+102 bg4 GX14q 0.003 acc=0.997 pc=0.995 44s
+102 transform20 GX14q 0.003 acc=1.000 73s

@@ -1,0 +1,192 @@
+{
+ "generator_above_optimum": {
+  "balanced2": {
+   "n": 150,
+   "frac": 0.2733333333333333
+  },
+  "balanced3": {
+   "n": 150,
+   "frac": 0.62
+  },
+  "chain": {
+   "n": 300,
+   "frac": 0.24
+  },
+  "irregular": {
+   "n": 300,
+   "frac": 0.44333333333333336
+  },
+  "shared": {
+   "n": 300,
+   "frac": 0.5333333333333333
+  }
+ },
+ "arms_heldout": {
+  "A": {
+   "30": {
+    "coverage_exact": 0.52,
+    "coverage_gen_budget": 0.52,
+    "coverage_optimal": 0.52,
+    "optimal_frac_of_solved": 1.0,
+    "mean_excess_ops": 0.0
+   },
+   "31": {
+    "coverage_exact": 0.456,
+    "coverage_gen_budget": 0.456,
+    "coverage_optimal": 0.456,
+    "optimal_frac_of_solved": 1.0,
+    "mean_excess_ops": 0.0
+   },
+   "32": {
+    "coverage_exact": 0.544,
+    "coverage_gen_budget": 0.544,
+    "coverage_optimal": 0.544,
+    "optimal_frac_of_solved": 1.0,
+    "mean_excess_ops": 0.0
+   }
+  },
+  "B": {
+   "30": {
+    "coverage_exact": 0.74,
+    "coverage_gen_budget": 0.736,
+    "coverage_optimal": 0.708,
+    "optimal_frac_of_solved": 0.9567567567567568,
+    "mean_excess_ops": 0.043243243243243246
+   },
+   "31": {
+    "coverage_exact": 0.732,
+    "coverage_gen_budget": 0.724,
+    "coverage_optimal": 0.692,
+    "optimal_frac_of_solved": 0.9453551912568307,
+    "mean_excess_ops": 0.0546448087431694
+   },
+   "32": {
+    "coverage_exact": 0.752,
+    "coverage_gen_budget": 0.736,
+    "coverage_optimal": 0.716,
+    "optimal_frac_of_solved": 0.9521276595744681,
+    "mean_excess_ops": 0.047872340425531915
+   }
+  },
+  "C": {
+   "30": {
+    "coverage_exact": 0.944,
+    "coverage_gen_budget": 0.92,
+    "coverage_optimal": 0.912,
+    "optimal_frac_of_solved": 0.9661016949152542,
+    "mean_excess_ops": 0.05508474576271186
+   },
+   "31": {
+    "coverage_exact": 0.944,
+    "coverage_gen_budget": 0.924,
+    "coverage_optimal": 0.912,
+    "optimal_frac_of_solved": 0.9661016949152542,
+    "mean_excess_ops": 0.0635593220338983
+   },
+   "32": {
+    "coverage_exact": 0.936,
+    "coverage_gen_budget": 0.924,
+    "coverage_optimal": 0.924,
+    "optimal_frac_of_solved": 0.9871794871794872,
+    "mean_excess_ops": 0.02564102564102564
+   }
+  },
+  "D": {
+   "30": {
+    "coverage_exact": 0.844,
+    "coverage_gen_budget": 0.836,
+    "coverage_optimal": 0.836,
+    "optimal_frac_of_solved": 0.990521327014218,
+    "mean_excess_ops": 0.009478672985781991
+   },
+   "31": {
+    "coverage_exact": 0.792,
+    "coverage_gen_budget": 0.792,
+    "coverage_optimal": 0.784,
+    "optimal_frac_of_solved": 0.98989898989899,
+    "mean_excess_ops": 0.010101010101010102
+   },
+   "32": {
+    "coverage_exact": 0.812,
+    "coverage_gen_budget": 0.812,
+    "coverage_optimal": 0.812,
+    "optimal_frac_of_solved": 1.0,
+    "mean_excess_ops": 0.0
+   }
+  },
+  "E": {
+   "30": {
+    "coverage_exact": 0.948,
+    "coverage_gen_budget": 0.924,
+    "coverage_optimal": 0.912,
+    "optimal_frac_of_solved": 0.9620253164556962,
+    "mean_excess_ops": 0.05907172995780591
+   },
+   "31": {
+    "coverage_exact": 0.96,
+    "coverage_gen_budget": 0.888,
+    "coverage_optimal": 0.876,
+    "optimal_frac_of_solved": 0.9125,
+    "mean_excess_ops": 0.16666666666666666
+   },
+   "32": {
+    "coverage_exact": 0.94,
+    "coverage_gen_budget": 0.924,
+    "coverage_optimal": 0.924,
+    "optimal_frac_of_solved": 0.9829787234042553,
+    "mean_excess_ops": 0.03404255319148936
+   }
+  },
+  "H": {
+   "30": {
+    "coverage_exact": 0.844,
+    "coverage_gen_budget": 0.816,
+    "coverage_optimal": 0.804,
+    "optimal_frac_of_solved": 0.95260663507109,
+    "mean_excess_ops": 0.052132701421800945
+   },
+   "31": {
+    "coverage_exact": 0.792,
+    "coverage_gen_budget": 0.776,
+    "coverage_optimal": 0.744,
+    "optimal_frac_of_solved": 0.9393939393939394,
+    "mean_excess_ops": 0.0707070707070707
+   },
+   "32": {
+    "coverage_exact": 0.812,
+    "coverage_gen_budget": 0.796,
+    "coverage_optimal": 0.768,
+    "optimal_frac_of_solved": 0.9458128078817734,
+    "mean_excess_ops": 0.059113300492610835
+   }
+  },
+  "Hc": {
+   "30": {
+    "coverage_exact": 0.948,
+    "coverage_gen_budget": 0.928,
+    "coverage_optimal": 0.916,
+    "optimal_frac_of_solved": 0.9662447257383966,
+    "mean_excess_ops": 0.05063291139240506
+   },
+   "31": {
+    "coverage_exact": 0.96,
+    "coverage_gen_budget": 0.936,
+    "coverage_optimal": 0.924,
+    "optimal_frac_of_solved": 0.9625,
+    "mean_excess_ops": 0.0625
+   },
+   "32": {
+    "coverage_exact": 0.936,
+    "coverage_gen_budget": 0.924,
+    "coverage_optimal": 0.924,
+    "optimal_frac_of_solved": 0.9871794871794872,
+    "mean_excess_ops": 0.02564102564102564
+   }
+  }
+ },
+ "meta": {
+  "code_hash": "970c9e816cd1b7c4c37aa1ba40c790e4cb73e7e1ca2c2c334da741b06e100681",
+  "table_ops": 5,
+  "descriptive": true
+ }
+}

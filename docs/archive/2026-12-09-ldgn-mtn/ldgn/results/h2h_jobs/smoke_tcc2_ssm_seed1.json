@@ -1,0 +1,33 @@
+{
+ "arm": "ssm",
+ "params": 17213,
+ "loss_end": NaN,
+ "loss_curve": [
+  2.9530677795410156,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN,
+  NaN
+ ],
+ "task": "tcc2",
+ "seed": 1,
+ "eval": {
+  "512": 0.0469
+ },
+ "elapsed": 9
+}

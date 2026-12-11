@@ -1,0 +1,7 @@
+D0 atomic s102 step 0 loss 2.844 gn 0.30 1s
+D0 atomic s102 step 250 loss 2.759 gn 0.19 170s
+D0 atomic s102 step 500 loss 2.646 gn 0.32 333s
+D0 atomic s102 step 750 loss 2.469 gn 0.52 495s
+D0 atomic s102 step 1000 loss 2.341 gn 0.73 663s
+D0 atomic s102 step 1250 loss 2.334 gn 0.72 852s
+[{"arm": "D0", "binding": "atomic", "seed": 102, "updates": 1500, "graph": "5fa67ee072c94070", "probe": "train", "loss_first": 2.8439583778381348, "loss_last": 2.213974952697754, "gn_median": 0.5250349938869476, "clip_frac": 0.028, "sec": 972.602974653244}, {"arm": "D0", "binding": "atomic", "seed": 102, "updates": 1500, "graph": "5fa67ee072c94070", "probe": "gate", "P": 2, "D": 0, "first": 0.506}, {"arm": "D0", "binding": "atomic", "seed": 102, "updates": 1500, "graph": "5fa67ee072c94070", "probe": "gate", "P": 4, "D": 0, "first": 0.239}]

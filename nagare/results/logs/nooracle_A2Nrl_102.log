@@ -1,0 +1,3 @@
+A2Nrl 102 phase1 sel 0.93 0.77 0.60 | resel 0.27/0.68 0.27/0.53 0.26/0.44 | presence new 0.49 old-stale 0.78
+A2Nrl 102 phase2 sel 0.93 0.81 0.63 | resel 0.84/0.15 0.67/0.17 0.54/0.15 | presence new 0.88 old-stale 0.41
+done 968s

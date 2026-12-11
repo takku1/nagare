@@ -1,0 +1,12 @@
+100 kk GX15 0.003 35 acc=0.982  30s
+100 kk GX15s 0.003 34 acc=0.840  31s
+100 kk GX15r 0.003 35 acc=0.978  32s
+100 compose2 GX15 0.003 35 acc=0.995  22s
+100 compose2 GX15s 0.003 34 acc=1.000  22s
+100 compose2 GX15r 0.003 35 acc=0.998  22s
+100 chain4 GX15 0.003 35 acc=0.239  28s
+100 chain4 GX15s 0.003 34 acc=0.234  28s
+100 chain4 GX15r 0.003 35 acc=0.239  30s
+100 chain8 GX15 0.003 35 acc=0.117  40s
+100 chain8 GX15s 0.003 34 acc=0.125  38s
+100 chain8 GX15r 0.003 35 acc=0.198  38s

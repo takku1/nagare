@@ -1,0 +1,4 @@
+N2     s100  sel 0.87/0.49  resel 0.83/0.16  pres 0.88  comp 0.56/0.25  gates 0100  633s
+
+arm     seeds  G1_selection  G2_presence  G3_reselection  G4_composition
+N2         1       0/1           1/1           0/1             0/1      

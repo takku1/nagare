@@ -1,0 +1,464 @@
+=== source: https://psychclassics.yorku.ca/ (Cattell_Time_part3.htm.html) ===
+Classics in the History of Psychology -- Cattell (1886b)
+
+Classics in the History
+of Psychology
+An internet resource developed by
+
+Christopher
+D. Green
+
+York University, Toronto, Ontario
+
+(Return to Classics index)
+
+THE TIME TAKEN UP BY CEREBRAL OPERATIONS.[1]
+
+James McKeen Cattell (1886b)
+Assistant in the Psychological Laboratory, University of Leipsic.
+
+First published in Mind, 11, 377-392.
+Part 3 of 4
+
+III. The Perception-Time.
+We have found the simple reaction-time on daylight for B and C to be about
+150s, and I have given my reasons for assuming
+that a perception-time is not included in this interval. The perception-time
+can be defined as the interval between sensation and perception (or between
+indefinite and definite perception, apperception), that is, the time passing
+after the impression has reached consciousness before it is distinguished.
+The impression is perhaps in the back-ground of consciousness when it reaches
+the optic thalami; before it is in the centre of consciousness it must
+probably travel to the cortex of the cerebrum and excite there changes
+corresponding to its nature. The method used by Wundt[2]
+to determine this time is to let the subject react as quickly as possible
+in one series of experiments, and in a second series not to react until
+he has distinguished the impression, the difference of the times in the
+two series giving the perception-time for the impression. I have not been
+able myself to get results by this method; I apparently either distinguished
+the impression and made the motion simultaneously, or if I tried to avoid
+this by waiting until I had formed a distinct impression before I began
+to make the motion, I added to the simple reaction, not only a perception,
+but also a volition. The method for determining the perception-time suggested
+by Donders[3] and since used by a number of others, is
+to let the motion depend on the nature of the stimulus. It has been thought
+by Donders, v. Kries and Auerbach and others, that if the subject reacts
+on one of two impressions and makes no motion when the other occurs, only
+a perception has been added to the simple reaction. This is however not
+the case, it being necessary after the impression has been distinguished
+to decide between making a motion and not making it. This question, which
+has been much discussed, becomes quite simple if we consider the cerebral
+operations that probably take place. I assume that the changes do not penetrate
+into the cortex at all when a simple reaction is made. [p. 378] When, however,
+lights of two different colours (say red and blue) are used, and the subject
+may only lift his hand if the light is blue, the motor impulse cannot be
+sent to the hand until the subject knows that the light is blue. The nervous
+impulse must therefore probably travel from the thalami to the cortex and
+excite changes there, causing in consciousness the sensation or perception
+of a blue light; this gives a perception-time. In the cortex after the
+light has been distinguished a nervous impulse must be prepared and sent
+to the motor centre discharging a motor impulse there held in readiness;
+this gives a will-time. I do not think it is possible to add a perception
+to the reaction without also adding a will-act. We can however change the
+nature of the perception without altering the will-time, and thus investigate
+with considerable thoroughness the length of the perception-time.
+The object most quickly perceived through the sense of sight is a simple
+light. In order to investigate the time required I took two cards, one
+entirely black, the other having on the black a white surface. One of the
+cards, the observer not knowing which, was placed by the experimenter in
+the springs of the gravity-chronometer, and the clockwork of the chronoscope
+was set in motion. The observer fixated the grey spot on the screen immediately
+before the centre of the white surface (supposing this card to be there),
+and with his left hand broke an electric current and let the screen fall.
+The card appeared at the point fixated, and at this same instant the current
+controlling the chronoscope was closed. The observer either saw nothing,
+or at the point fixated a white surface. If the light appeared he lifted
+his hand as quickly as possible, if there was no light he did not let go
+the key, and the hands of the chronoscope ran on until the clockwork was
+stopped by the experimenter. Twenty-six experiments were made in a series,
+the white light occurring thirteen times. Determinations were only made
+when the light occurred, so the averages in this section are from thirteen
+reactions (in the corrected series from ten). It will be seen that, as
+the observer tries to make the reaction as quickly as possible, he may
+lift his hand when the light is not present. If this happens often the
+times measured are not correct, but too short, since we may assume that
+the observer lifts his hand as often when the white light is present before
+he has seen it, as he makes the motion when no light comes. We must however
+expect such a false reaction occasionally to occur, otherwise we might
+assume that the reaction is not made in the minimum time when the light
+is present. In these experiments such false reactions scarcely happened
+except when the observer was disturbed, or when the impressions to be distinguished
+were similar (E from F, for example). In the first case the average is
+not seriously affected, as the reactions are as apt to be unduly retarded
+as unduly hurried. In the second case false reactions lead us to suppose
+that some of the reactions on the stimulus are too short. The method I
+have introduced of giving [p. 379] a corrected average eliminates all premature
+reactions. I give in the Tables the number of false reactions made;[4]
+it would have been well if v. Kries and Auerbach, Merkel and others had
+done the same.
+We can now examine the Table giving the time needed to perceive and
+react on a white surface.
+
+The simple reaction-time for B and C is about 150s,
+therefore (on our hypothesis as to the nature of the cerebral operations,
+and assuming, though not without hesitation, that the corresponding physiological
+processes take up the same time as in the simple reaction) the time needed
+for the nervous impulse to travel from the thalami to the centre for sight
+in the cortex and excite the cells there so as to call forth the sensation
+of a light, and for a will-impulse to be prepared there and sent thence
+to the motor centre, was for B 61, for C 95s.
+We may suppose that the time of the centripetal and centrifugal progress
+through the brain is about the same, and that the time used in the cortex
+is about equally divided between the perception of the light and the preparation
+of the motor impulse; at all events the whole time is so short that, if
+we divide it equally between the processes of perception and volition,
+the error cannot be great. We therefore set the perception-time for light,
+where the nature of the light need [p. 380] not be distinguished, at 30s
+for B, 50 for C, and the will-time in these and similar experiments at
+the same.
+The reaction was made with the speech-organs in quite the same manner.
+When the white surface was seen the observer said 'Weiss' and the hands
+of the chronoscope were stopped by means of the lip-key or sound-key. When
+no white surface was present the observer said nothing, and the hands ran
+on until the experimenter stopped the clockwork.
+
+We have seen that the motor-time is longer when a simple reaction is made
+with the speech-organs than when it is made with the hand. There is no
+reason why the perception and will-time found by subtracting the simple
+reaction-time (Table III.) from the time here measured should not be the
+same as when the reaction was made with the hand. If we average together
+the determinations with the sound-key and lip-key we get 65s
+for B, 100 for C, which agrees very well with the determinations made with
+the hand.
+If instead of two black cards on one of which there is a white surface,
+we take two white cards on one of which there is a black surface, and let
+the observer react only when the black is present, the conditions are substantially
+as before; the perception may require slightly longer, the will-time is
+probably the same. The results of such experiments are given in Table XIV.
+If, instead of black, we place a colour on the white card, the perception
+becomes slightly more difficult; it is not quite so easy to see that something
+is there when it is yellow as when it is black, the will-time however presumedly
+remains the same. In one series of experiments (to the left in Table XV.)
+only one colour was used at a time, in a second series (right in Table
+[p. 381] XV.) ten colours, the observer not knowing which was to come,
+but not needing to distinguish it before making the motion.
+
+It thus takes a little longer to recognise the presence of a colour (even
+though the colour need not be distinguished) than of a white light. It
+is to be noticed that B's times became shorter in 1885 than they were in
+1884.
+We next determine the perception-time when it is necessary to distinguish
+the colour. Two cases were considered; in one the colours were taken in
+pairs, and one colour was distinguished [p. 382] from the other; in the
+second each colour was distinguished from ten colours. With blue and red
+electric lights (the above-mentioned Puluj's tube seen through coloured
+glasses) I got as perception- and will-time 75s
+for B, 109 for C.[5] In most of my experiments however,
+with aid of the gravity-chronometer, I used daylight reflected from coloured
+surfaces, these exciting the processes with which our brain is occupied
+in our daily life. Red and blue and green and yellow were taken in pairs,
+the coloured surface being 3 x 30 mm. The numbers in Table XVI. give the
+average of six series.
+
+Ten colours were further taken in pairs, as indicated in Table XVII., and
+the time required to distinguish the one from the other determined.
+If we average together the results given in Tables XVI. and [p. 383]
+XVII., and subtract the reaction-time and supposed will-time, we find that
+it took B 100, C 110s, to distinguish one colour
+from another.
+
+In the series of experiments next to be given, I determine the time it
+takes to distinguish a colour from nine others, that is the real perception-time
+for a colour. The results of ten series in which the motion was made with
+the hand, and of five in which it was made with the speech-organs, are
+given in Table XVIII.
+This gives as the time needed to distinguish a colour 105s
+for B, 117 for C; respectively 5 and 7s longer
+than it took to distinguish one colour from another, and 26 and 41s
+longer than it took to see that a colour was present when it was not necessary
+to distinguish it.
+The results given in Table XVIII. (where the reaction was made with
+the hand) were obtained at the beginning of the investigation; the determinations
+were repeated after four months of constant practice, and again after a
+pause of three months, the results being given in Table XIX.
+Practice therefore shortened the perception- and will-times about 30s
+for B and 20 for C, and this decrease in the length of the times was not
+lost by an interruption in the practice.
+With the same methods I found the time it takes to see or distinguish
+a letter. I tried in my experiments to determine the time taken up by those
+operations which are constantly going on in the brain; the letters chosen
+therefore were such as we usually have to read (of the size in which this
+is printed). The time for larger letters is somewhat shorter. In the first
+experiments it was not necessary to distinguish the letter, only to know
+that a letter was present; the conditions were consequently the same as
+in the first experiments (Table XV.) on colours.
+[p. 384]
+
+[p. 385] It therefore (making the same assumptions as above) took B
+47, C 58s, to see that a small object was on
+a white surface.
+
+The next case to be given is where it was necessary to distinguish one
+of two letters from the other, A and Z being taken. The averages given
+are taken from six series.
+
+It thus took B 142, C 137s, to distinguish one
+letter from another, respectively 45 and 31s
+longer than to distinguish one colour from another.
+We now come to consider the time needed to distinguish one letter from
+all the others; that is the time it takes to see a letter. This is a process
+with which our brain is constantly busy; the time taken up by it is therefore
+of special interest. If for example the time is different for the several
+letters, it is a matter of the greatest practical importance, for those
+letters which it takes the longest to see might be so modified as to shorten
+the time. If it takes 20s longer to see E than
+it would to see a symbol that might be taken in its place, say ,
+it is startling if we calculate how much time is being wasted and how much
+unnecessary strain is being put on eye and brain. I have published[6]
+extended series [p. 386] of experiments, determining the time the light
+reflected from a printed letter must work on the retina in order that it
+may be possible to see the letter. These experiments show that there is
+a great difference in the legibility of the several letters; out of 270
+trials W was read correctly 241, E only 63 times. In this case the whole
+time was short, 1 to 1·5s, and the difference
+in the time for the several letters correspondingly small. When however
+we determine the entire time needed to recognise the letter, we may expect
+to find the time considerably shorter for a simple and distinct symbol
+than for one complicated or easily confused with others, just as the time
+is shorter for a colour than for a letter.[7] The speech-organs
+as well as the hand were used in these experiments. Here however a slight
+complication is added, as we cannot be sure that a difference in the time
+for the several letters is to be referred only to the perception-time,
+it being possible that the time needed to name the several letters or to
+register the different motions may be different. This difference in time
+can however only be very small, as the observer knew what letter he had
+to name, so there was no choice between different motions, as in the experiments
+to be considered in the next section of this paper. Tables XXII.-XXIV.
+placed, with others, at the end of this paper) give the results obtained
+at different times, the motion being made both with the hand and the speech-organs.
+A shortening in the time through practice will be noticed in these Tables;
+if we take Table XXIII., which contains the most determinations and times
+representing about the average of the three Tables, we find the perception-time
+for a capital letter of the size in which this is printed to be 119s
+for B, 116 for C. The Tables contain the results of a great many experiments,
+but not enough to determine finally the time for the several letters; if
+however the four series made with the hand on E and M are averaged together,
+we find that it took B 19, C 22s longer to see
+E than to see M. The order for the five letters on which four series were
+made is M A Z B E, which (except the position of Z) agrees with the order
+of legibility established in the paper referred to.
+Similar determinations were made with the small letters, the results
+being given in Table XXV. It seems from this Table [p. 387] that the perception-time
+is about the same for the large and small letters, which agrees with experiments
+I have made by an entirely different method (see MIND 41).
+We now come to consider the time it takes to see a word, a process with
+which the brain is constantly occupied. Twenty-six words were taken, and
+when the expected one was seen the observer lifted his hand. The perception-time
+so determined is the time needed to distinguish the word from the other
+twenty-five; the time is slightly longer when it is necessary to distinguish
+words from others very similar in form; for example, hand from band. Indeed
+we must remember that perception is not a sharply defined process. As I
+have shown, we see a letter before we see what letter it is; in like manner
+a further time passes before we see the letter in all its details, that
+it is not perfectly printed, for example. The perception-time for a painting
+by Raphael is indefinitely long. The results of experiments with English
+and German words are given in the Tables XXVI.-VII.
+The Tables give us a perception-time for short English words B 132,
+C 141s; for short German words B 118, C 150s;
+for long English words B 154, C 158s. The time
+was therefore slightly shorter (B 22, C 17) for a short than for a long
+word, and for a word in the native than in a foreign language (B 14, C
+9). It will be noticed that the perception-time is only slightly longer
+for a word than for a single letter; we do not therefore perceive separately
+the letters of which a word is composed, but the word as a whole. The application
+of this to teaching children to read is evident; I have already in connexion
+with other experiments called attention to it.
+The only other perception-time we have to consider is for a picture.
+It takes, we may suppose, about the same time to recognise the picture
+of a tree as it takes to see the tree itself; this is consequently a process
+nearly always going on in the brain. I had carefully drawn twenty-six pictures
+of common objects, tree, hand, ship, etc, about one square cm. in size,
+the method of determining the perception-time being as before.
+We thus find that the perception-time for a picture, and we may assume
+for the objects we are continually seeing in our daily life, was 96s
+for B, 117 for C, about the same as for a colour and shorter than for a
+letter or word.
+
+(To be concluded.)
+
+Footnotes
+[1] Continued from MIND 42, pp. 220-42.
+[2] Physiol. Psych., ii., 247 ff.; Phil.
+Studien.,
+i., 25 ff.
+[3] De Jaager, De physiologische Tijd Bij psychische
+Processen, Utrecht, 1865; Donders, Archiv f. Anat. u. Physiol.,
+1868.
+[4] After "false," the entire number made during the
+series given in the column under which it stands.
+[5] These are the only experiments described in this
+section which had been previously made; Donders (Archiv f. Anat.
+u.
+Physiol., 1868) found the time to be 184s,
+Wundt (Physiol. Psych., 11, 251) 210 to 250s,
+v. Kries and Auerbach, working under the direction of Helmholtz (Archiv
+f. Anat. u. Physiol, 1877), 12 and 34s.
+I cannot accept the results reached by these
+
+latter experimenters. The times seem to be too short to be correct. 
+I do not know where the error lies, the experiments having apparently been
+made with great care, but the simple reactions are very long, the reactions
+with perception and volition very short. The latter may have been made
+unduly short through the frequent occurrence of premature reactions (the
+number of false reactions is not given); at all events I consider their
+method of calculating the averages dangerous, they ignoring what reactions
+
+they saw fit. They do not give the number of measurements made in the
+series, but in the model series given in the appendix, we find that in
+one 22 reactions were used, in one on the perception of light only 9; we
+may therefore assume that in the latter series over half of the reactions
+were ignored. If the mean variation of the reactions used in this series
+be calculated, it will be found to be 6 (smaller, I imagine, than the mean
+error of the recording apparatus); the mean variation of the corresponding
+series of simple reactions (from which determinations had also been omitted)
+is 12s. When averages are made up in this way
+any results desired can be obtained.
+[6] Phil. Studien, ii. 4; Brain,
+No. 31.
+[7] I have not been able to determine accurately and
+finally the perception-time for different alphabets and for the several
+letters. In these experiments the different letters cannot well be used
+in the same series, and further in half the cases no measurement is made.
+As the difference in the times is small and the variation of the series
+not inconsiderable, a large number of experiments must be made before the
+difference in the time for the several letters can be determined with certainty.
+This is however not only a subject of scientific interest, but also of
+great practical importance; it is to be hoped that it will be thoroughly
+investigated by independent experimenters.
+
+TABLES XXII. - XXVIII.
+
+=== source: https://psychclassics.yorku.ca/ (Cattell_Time_part4.htm.html) ===
+Classics in the History of Psychology -- Cattell (1887)
+
+Classics in the History of Psychology 
+
+An internet resource developed by 
+
+Christopher D. Green 
+
+York University, Toronto, Ontario
+
+(Return to Classics index) 
+
+THE TIME TAKEN UP BY CEREBRAL OPERATIONS.[1] 
+
+James McKeen Cattell (1887) 
+
+Assistant in the Psychological Laboratory, University of Leipsic.
+
+First published in Mind, 11, 524-538. 
+
+Part 4 of 4 
+
+IV. The Will-time.[2]
+
+In the experiments described in the foregoing section the motion to be made was always the same, and took up the same or about the same time. In this section the nature of the motion depends on the nature of the impression. The experiments about to be described will throw further light on the Perception-time, but we shall find in addition a variable Will- (or Motor) time. The perception-process, further, is different from what we considered in the foregoing section: then the observer expected a certain impression and saw whether it was present or not; in the experiments now to be described the observer, not awaiting a given impression, had to identify the one occurring. We might perhaps expect the perception to be more difficult and consequently to last longer in the latter case; the experiments however show that there can be no great difference in the time. 
+
+Experiments have been made in this direction by Donders[3] and others, they letting the observer lift his right hand if (for example) the light is red, the left if it is blue. Under Wundt's direction Merkel[4] extended this method, the observer lifting a different finger for each of ten different impressions. My first experiments (carried out in the winter 1883-4) were made with aid of electric lights, as above described, and were similar to those of previous experimenters; they gave as the time for distinguishing the colour and choosing the motion 120s for B, 168 for C. Afterwards I used the gravity chronoscope, which enabled me to use daylight reflected from coloured surfaces. The current controlling the chronoscope was led through two keys (K and K' Fig. 8, MIND 42), the observer holding one closed with his right, the other with his left hand. Two colours, say red and blue, were used in the same [p. 525] series of experiments. If red appeared the observer lifted his right hand, if blue his left. The times are given in Table XXIX., the pairs of colours used being red and blue, and green and yellow. The reaction on red and on green was made with the right hand, on blue and on yellow with the left. Each number gives the average of six series (78 reactions in the uncorrected series). 
+
+If from the average time for the four colours we substract[sic] the simple reaction-time, we find that it took B 145, C 190s to distinguish the colour and find the proper motion. If these times are compared with those given in the preceding section (Table XVI.) we find that it took B 18, C 34s longer to send out the proper and corresponding motion, than the command sending out a motion already determined. As I have already remarked, the perception-process is slightly different in the two cases; it being necessary in the first to see whether the light is red or blue, in the second only to recognise the red light. The results of the experiments show that there can scarcely be a difference in the times taken up by the two processes. 
+
+Quite a similar method was used with letters, the observer lifting his right hand if A was present, his left hand if Z. The numbers given in the Table are taken from six series. 
+
+[p. 526] The perception-time was thus for B 38, for C 40s longer than for colours, and the will-time for B 11, for C 43s longer for the choice between two motions than for the choice between making a motion and not making it. 
+
+In most of my experiments the motion corresponding to the impression was made with the organs of speech. I consider the time of special interest, as we are constantly reading a word, naming a colour, &c. In the experiments first to be considered two impressions were used; the observer did not know which was to come, but named the one occurring as soon as possible after seeing it. The motion was registered by means of the sound-key. These experiments are an extension of those given in Tables XVIII., XXII., XXVII. and XXVIII. There the observer made a determined motion (i.e., named an expected object), here the motion had to be found after the impression had been distinguished. The relation between the processes is exactly the same as when the motion is made with the hand, the only difference being that we are constantly giving the name blue (for example) to a certain colour, whereas the association between a motion of the left hand and the colour blue must be made for the experiments. The impressions were taken in pairs as indicated in Table XXXI. 26 reactions were made as usual in a series, 13 on each of the two impressions. 
+
+These results in Table XXXI., when compared with those given in Tables XVIII., XXII., XXVII. and XXVIII., give the increased will-times shown in Table XXXII. 
+
+We have already seen that with the hand B needed less additional time than C to make the choice between two motions: the difference between the two observers is still more marked when the motions are made with the speech organs. Table XXXII. is further interesting in showing a difference between letters and words on the one hand, and colours and pictures on the other. The association between a printed letter or word and its name requires less time, and is consequently closer than between a colour or picture and its name. We can understand this, as the former association is being more continually practised; still we could not have foreseen it, as the association between a colour or object and its name is formed long before we learn how to read. 
+
+In the experiments now to be described there were not two objects and two corresponding motions, but a large number of objects; the one occurring to be named by the observer. In this case we determine the time it takes to see and name an impression, as a word or a colour. We have in the preceding section determined approximately the time taken to see an object: the difference between the two times gives us the time it takes to name the object. We shall first consider the time needed to see and name a letter. All the letters of the alphabet (capital letters of the largest size in the text of MIND) were used, each occurring once in the course of the series. After thirteen series had been [p. 527] made, the times for the separate letters were averaged together, so that we get the average of thirteen determinations on each letter; these series were corrected in the usual way, the three reactions varying most from the corrected average being dropped. 
+
+[p. 528] As the determinations for the same letter were made at different times we find the mean variation larger than usual. Table XXXIII. gives besides the results obtained with aid of the sound-key, series made with aid of a second observer. The first observer simply named the letter as quickly as possible, and the second observer made the reaction on the sound in the manner above described. Mr. Wolfe acted as second observer; in the Table I have subtracted his reaction-time on sound (150s) and his mean variation (10s). 
+
+We thus see that it takes the observers about four-tenths of a second to see and name (i.e., read) a letter. In this connexion [p. 529] results I have already published[5] should be considered. I there determined by two distinct methods the time it takes to see and name letters. In most of the experiments, however, the observer while seeing and naming one letter could begin to see and name the one or ones following, so that the processes overlapped and the times became much shorter, namely 279s for B, 224 for C. The times were still further shortened (becoming 96s for B, 89 for C) when the letters made words. Why B's times should be longer than C's under these circumstances and shorter for a single letter I do not know. We found in the preceding section that it took B 119, C 116s to perceive a letter. Supposing the perception-time to be the same in both cases, B needed 143s, C 176 to find the name belonging to a letter. It should be added that in later series of experiments B's time became shorter. This method of determining the relative legibility of the several letters has an advantage over that in the previous section in so far as all the letters occur in the same series; but it is greatly complicated by the fact that the time of pronouncing the several letters may be different, as also the motion registered by the sound-key or second observer. 
+
+Series were made on the German capital letters with the results given in 
+
+Numbers of one, two and three places were further used, and the time it takes to see and name them was determined. I did not take numbers of more than three places, fearing that they might not be seen and read as wholes. The results are given in Table XXXV.; from which it will be seen that it took B 33, C 38s longer to see and name a number of two places than of one, and B 57, C 47s longer for a number of three than of two places.[6] 
+
+[p. 530] 
+
+The time it takes to see and name a word was determined in the same way. Experiments were made on long and short English and German words, 26 of each sort being taken. In the case of the short words I made thirteen series, and found the time for the separate words as with the letters (Table XXXVII.). On the long words only five series (130 determinations) were made, and the times for the separate words were not calculated (Table XXXVI.). 
+
+[p. 531] 
+
+An examination of the Tables shows that it took longer (in English B 52, C 46s, in German B 39, C 46s) to see and name a long than a short word. In both cases, of course, the beginning of the motion was registered; so the time occupied in pronouncing the word does not come into consideration. We further learn that it takes longer (for short words B 17, C 35s, for long words B 30, C 38s) to see and name a word in a foreign than in one's native language.[7] Comparing the results here reached with those given in the foregoing section, we find that to name a short word in his native language B needed 104, C 114s. We find further that B named a word in 39, C in 62s less time than a letter. [p. 532] This is not surprising; we are constantly reading and using words, much more than letters; so the association between the concept and the name has become closer and takes place in less time. 
+
+The same method was used to determine the time it takes to see and name a colour. The ten colours taken occurred two to three times in a series, and the times for the separate colours (13 determinations) were afterwards averaged together. Table XXXVIII. gives the times as measured with aid of a second observer, and as directly registered. The order of the colours is that of the average time needed to name them, beginning with the colour most quickly named. 
+
+These results are interesting and were not foreseen. We found in the preceding section that it takes less time to perceive a colour than a letter or word; we now find that it takes comparatively a very long time (B 286, C 400s) to find the name of the colour. This was especially the case at first and for certain colours. The colour was recognised with ease, but the name could only be found (more especially by C) with great difficulty. The colours most frequently seen and named in our daily life, red, yellow, green, blue and black, were named with greater ease and in decidedly less time (B 61, C 150s) than the other five colours, pink, violet, orange, gray and brown. In the case of these latter colours the time was considerably shortened by practice. 
+
+[p. 533] The twenty-six pictures already described were in like manner seen and named (by B in German, by C in English), the times for the several pictures (13 determinations) being given in the following Table. 
+
+We found in the foregoing section that pictures (and, we may assume, the objects themselves) can be seen in about the same time as colours; we now find that they can also be named in about the same time (by B in 251, by C in 278s) as the colours most frequently used. The difference in time for the several pictures is interesting; both B and C named the picture of a hat in the shortest time; B required the longest time to name 'bird' and 'teapot,' C to name 'teapot' and 'moon'. It is an interesting fact that the picture of a chair can be recognised in less time than the word 'chair,' but that it takes over a tenth of a second longer to name it. 
+
+It will be useful to collect together certain of the results of these experiments. In the following Table I do not give to the thousandth of a second the averages of the determinations made, but what from the experiments seems to be the time it takes B and C to perceive and find the name of the objects we have been considering. 
+
+[p. 534] 
+
+We have thus found the time it takes us to see and name the objects which we spend a great part of our life in seeing and naming. We have not been dealing with artificial processes or things outside the circle of our natural interests. If in the course of evolution, as is probable, the molecular arrangement of the nervous system becomes more sensitive and delicately balanced, we may suppose that the times taken up by our mental processes become shorter, and we live so much the longer in the same number of years. It will therefore be of great interest to make experiments such as these on the lower races, as well as on persons of different age, sex, occupation, &c.
+
+V. The Influence of Attention, Fatigue and Practice on the Duration of Cerebral Operations.
+
+We have seen that while the time of a reaction is somewhat lengthened when the brain cannot so well prepare itself, it does not vary greatly with different degrees of Attention. I have made similar determinations for cerebral operations in which complications have been added to the simple reaction-time. I chose as typical cases the time it takes to see a white surface and show this by a motion of the hand, and the time it takes to see and name a letter. On the one hand the observer tried by great concentration of the attention and effort to react as quickly as possible; on the other hand the impression was produced at irregular intervals (three-fourths to fifteen seconds), so that the brain could not be held in a maximum state of readiness. 
+
+We find, from Table XLI., under the two degrees of attention or preparation a difference in the times of seeing and reacting on the white surface of 75s for B, 15 for C; in the time of seeing and naming a letter 29s for B, 25 for C. 
+
+[p. 535] 
+
+As I have given throughout this paper the dates on which the series were made and have not omitted any series, the results of continued Practice can be studied to advantage. B and C had previously had considerable practice in making simple reactions, but none in the other processes here considered. In the twenty series of reactions on light (Table I.) made during a period of six months, no reduction in the time is to be noticed. B's reaction-time was however shorter in 1884-5 than in 1883-4, as can be seen from Table VI., where his times, especially for light, are considerably longer than C's. I repeated at the close of the investigation the determinations made at the beginning in which the observer reacted on one of a number of colours, letters or words (the results are given in Tables XIX., XXIV., XXVII.), and found that the times had become shorter. I give the decrease in time. 
+
+                                                                              B                               C 
+
+                        Colours . . . . . . . . . . . . . . . . . . . . 28                              20 
+
+                        Letters . . . . . . . . . . . . . . . . . . . . . 50                              25 
+
+                        Words . . . . . . . . . . . . . . . . . . . . . 54                              35 
+
+[p. 536] As I have already mentioned, the time of naming the colours and pictures became shorter through practice. In some cases where the attention was distracted the brain accommodated itself to the changed conditions. It can be stated as a law that the times of cerebral operations become shorter as they become more automatic, but that a limit is reached beyond which further practice has little or no effect. 
+
+The investigation was concluded in April; in July, after an interval of three months during which no reactions were made, the times of the more important processes were again measured. The Table gives the results of five series of simple reactions on light and sound, of five series in which the observer showed by a motion of the hand that he had perceived a white surface, a letter and a colour, and of three series in which he perceived and named a letter, a word and a colour. The increase or decrease of the time is given in the column headed Df. 
+
+We now come to the effects of Fatigue. These, like the effects of attention, have been greatly overestimated, experimenters having made but few reactions in a series or at a sitting, fearing lest the observer should become fatigued and the times unduly long. In order to determine the influence of fatigue in successive reactions, I took thirty series of simple reactions on light and averaged all the first reactions (as also the mean variation of these reactions) together, all the second reactions, and so on through the twenty-six reactions of which the series was made up. In the same way I took two hundred series where the subject had to react (with the hand) after distinguishing an impression, and averaged all the first, second, &c. reactions together. The impressions were different in the different series, but of course the same throughout each series. In these series only thirteen determinations were made, but twenty-six mental processes took place, it being as fatiguing to see that the object was not there and keep from reacting, as to distinguish the object and react. 
+
+[p. 537] 
+
+It will be seen that, though the difference is not great, the first reactions of a series are the shortest. It seems that in the first experiments the observer involuntarily strains his attention more, and so gives shorter times. This is the more marked the less automatic the process is; that is, with the white light than in the simple reaction, and in the case of B than in the case of C. The further course of the series shows no lengthening in the times or increase in the mean variation; so the brain is not considerably fatigued by making (or refraining from making) twenty-six reactions in succession. 
+
+In order further to investigate the effects of fatigue, I made extended series of experiments in which 1950 reactions were made in succession, the observer reacting almost continuously from early in the morning until late into the night. Three series (78 reactions) were made with light, then three series (39 determinations, but 78 mental processes) in which white light was distinguished and reacted on, then three series in which letters were seen and named, then two series in which associations were made, lastly three series of reactions on sound. This entire combination of series was repeated six times. The experiments were begun both days at 7:30 a.m. and were concluded in the case of C at 1:30 a.m., in the case of B at 11 p.m., short pauses being made for meals. One series of each variety was made the following morning and again in the evening; in the case of C a further set of series the day after. In the Table I give the average time and mean variation of the first set of series, afterwards the increase or decrease as compared with these. I do not take up space to give the corrected series, as they scarcely differ from the others. 
+
+[p. 538] 
+
+The first result to be noted from the Table is the very slight effects of fatigue; in no case is the time lengthened more than a couple of hundredths of a second, and the mean variation is but little increased. We reach the unexpected result that the processes which are the most automatic (naming the letters, and C's simple reaction-time) are the most affected by fatigue. The determinations made on the following day show that B had recovered from all fatigue; in the case of C, however, the brain substance concerned in the simple reaction seems to have been so far exhausted that his reaction-time remained abnormally long for two days. 
+
+I think these experiments show that it is possible to apply scientific methods to the investigation of mind. We have determined the times required for those processes which make up a great part of our mental life, and found these times to be constant; they are no more arbitrary, no less dependent on fixed laws than, for example, the velocity of light. I shall soon print an account of experiments going a step farther and determining the times of mental processes more removed from psycho-physical operations having to do with sensation and motion. 
+
+Footnotes
+
+[1] Concluded from MIND 42 and 43. 
+
+[2] I use the term 'Will-time' for lack of a better; in Germany 'Wahlzeit' is used. The motion is in most cases simply the result of the perception, and 'Association-time' might be used, were it not already taken up. 'Motor time' would perhaps best explain the process, but might cause confusion. 
+
+[3] Arch. für Anat. u. Physiol., 1868. 
+
+[4] Phil. Studien, ii, 1. 
+
+[5] Phil. Studien, ii. 4; MIND 41. 
+
+[6] See Friedrich, Phil. Studien, i. 1. 
+
+[7] See Cattell, Phil. Studien, ii. 4; MIND 41.

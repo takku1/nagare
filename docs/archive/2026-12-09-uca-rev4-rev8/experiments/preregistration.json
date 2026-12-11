@@ -1,0 +1,67 @@
+{
+  "registered_at": "2026-12-08T23:08:32.745841+00:00",
+  "spec": "unified-computational-architecture-rev6.md Section 39",
+  "thresholds": {
+    "P-INT": {
+      "protection_violations": 0,
+      "budget_overruns": 0,
+      "wrong_certified": 0
+    },
+    "P-GEN": {
+      "recall": 1.0
+    },
+    "P-L3": {
+      "heldout_success_min": 0.5,
+      "ratio_vs_controls_min": 10,
+      "floor": 0.01,
+      "seeds_required": "3/3"
+    },
+    "P-COMM": {
+      "margin_vs_nocomm_and_shuffled": 0.3,
+      "seeds_required": "3/3"
+    },
+    "P-DIST": {
+      "advantage_margin": 0.05,
+      "noninferiority_margin": 0.05,
+      "seeds_required": "3/3"
+    },
+    "P-PROC": {
+      "unseen_inputs": 1000,
+      "required_accuracy": 1.0,
+      "memorized_cache_rejected": true
+    },
+    "P-ECON": {
+      "success_per_unit_ratio_min": 1.25,
+      "seeds_required": "3/3"
+    },
+    "P-OVH": {
+      "gated_regret_le_min_of": [
+        "B_heuristic",
+        "E_learned"
+      ],
+      "per_family": true,
+      "seeds_required": "5/5"
+    }
+  },
+  "heldout": {
+    "expression_combos_heldout": [
+      [
+        "sub",
+        "mul"
+      ],
+      [
+        "mul",
+        "add"
+      ],
+      [
+        "add",
+        "sub"
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+13 recall60 A 0.122 18s
+13 recall60 IRNN 1.0 8s
+13 recall60 ORNN 1.0 9s
+13 recall60 LRU 1.0 16s
+13 recall60 Cf 1.0 63s
+13 recall60 Hq 1.0 56s
+13 recall60 GX 1.0 78s
+13 recall60 GXnb 1.0 71s
+13 recall60 GXnu 1.0 84s
+13 recall60 GX0 1.0 73s
+13 recall120 A 0.122 32s
+13 recall120 IRNN 1.0 14s
+13 recall120 ORNN 0.138 15s
+13 recall120 LRU 1.0 30s
+13 recall120 Cf 1.0 119s
+13 recall120 Hq 1.0 118s
+13 recall120 GX 1.0 167s
+13 recall120 GXnb 1.0 146s
+13 recall120 GXnu 1.0 165s
+13 recall120 GX0 0.122 165s
+13 binding2 A 0.578 3s
+13 binding2 IRNN 0.569 2s
+13 binding2 ORNN 0.587 2s
+13 binding2 LRU 0.559 3s
+13 binding2 Cf 0.584 7s
+13 binding2 Hq 0.558 8s
+13 binding2 GX 1.0 8s
+13 binding2 GXnb 0.592 8s
+13 binding2 GXnu 0.553 8s
+13 binding2 GX0 1.0 9s
+13 binding4 A 0.397 4s
+13 binding4 IRNN 0.406 2s
+13 binding4 ORNN 0.382 2s
+13 binding4 LRU 0.423 4s
+13 binding4 Cf 0.411 11s
+13 binding4 Hq 0.408 11s
+13 binding4 GX 0.999 14s
+13 binding4 GXnb 0.423 12s
+13 binding4 GXnu 0.417 13s
+13 binding4 GX0 1.0 13s
+13 transform20 A 1.0 7s
+13 transform20 IRNN 1.0 3s
+13 transform20 ORNN 1.0 4s
+13 transform20 LRU 0.318 7s
+13 transform20 Cf 0.222 25s
+13 transform20 Hq 1.0 23s
+13 transform20 GX 1.0 31s
+13 transform20 GXnb 1.0 27s
+Traceback (most recent call last):
+  File "Z:\ldgn\osc\experiments\geometry2.py", line 83, in <module>
+    run(a.seed) if a.cmd == "run" else analyse()
+    ^^^^^^^^^^^
+  File "Z:\ldgn\osc\experiments\geometry2.py", line 46, in run
+    r = G.one(task, kind, seed, sz)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\ldgn\osc\experiments\geometry.py", line 71, in one
+    row.update(MF.diagnostics(*m.last_state)); row["max_abs"] = m.max_abs
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\ldgn\osc\osc\models_full.py", line 134, in diagnostics
+    ev = torch.linalg.eigvalsh(X.T @ X / max(1, X.shape[0] - 1)).clamp(min=0)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch._C._LinAlgError: linalg.eigh: The algorithm failed to converge because the input matrix is ill-conditioned or has too many repeated eigenvalues (error code: 88).

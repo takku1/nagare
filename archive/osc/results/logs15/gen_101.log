@@ -1,0 +1,7 @@
+101 tp_heldout GX15s 0.003 34 acc=0.302  74s
+101 chain12to4 GX15 0.003 35 acc=0.156  23s
+101 chain12to4 GX15s 0.003 34 acc=0.131  23s
+101 pipeline40 GX15 0.003 35 acc=0.317  142s
+101 pipeline40 GX15s 0.003 34 acc=0.382  132s
+101 recall120to240 GX15 0.003 35 acc=0.638  306s
+101 recall120to240 GX15s 0.003 34 acc=0.000  279s

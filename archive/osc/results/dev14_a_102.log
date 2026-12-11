@@ -1,0 +1,12 @@
+102 bg4 GX14 0.003 acc=0.998 pc=0.996 20s
+102 bg4 GX14prev 0.003 acc=1.000 pc=0.993 15s
+102 transform20 GX14 0.003 acc=1.000 42s
+102 transform20 GX14prev 0.003 acc=1.000 32s
+102 transform_perm20 GX14 0.003 acc=1.000 53s
+102 transform_perm20 GX14prev 0.003 acc=1.000 36s
+102 compose2 GX14 0.003 acc=0.506 13s
+102 compose2 GX14prev 0.003 acc=0.518 12s
+102 compose2_opkey GX14 0.003 acc=0.604 12s
+102 compose2_opkey GX14prev 0.003 acc=0.318 9s
+102 recall120 GX14 0.003 acc=1.000 225s
+102 recall120 GX14prev 0.003 acc=1.000 257s

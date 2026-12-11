@@ -1,0 +1,9 @@
+skip GRU distract16 100
+skip GRU distract16 101
+skip GRU distract16 102
+skip GDN distract16 100
+skip GDN distract16 101
+skip GDN distract16 102
+skip A0@576 distract16 100
+{"arm": "A0@576", "task": "distract16", "seed": 101, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.2409999966621399, "params": 350793, "eff_params": 23625, "state": 576, "sec": 1567.6, "loss": 1.7587411403656006}
+{"arm": "A0@576", "task": "distract16", "seed": 102, "steps": 1500, "lr": 0.003, "units": 64, "acc": 0.4790000021457672, "params": 350793, "eff_params": 23625, "state": 576, "sec": 1584.0, "loss": 1.2868109941482544}
