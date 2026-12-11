@@ -190,3 +190,26 @@ def test_bilinear_starts_inert_and_read_gate_defaults():
         assert torch.allclose(m6(x), m1(x), atol=1e-6)
         m6.bl_o.normal_()
         assert (m6(x) - m1(x)).abs().max() > 1e-3
+
+
+def test_key_only_arm_and_state_accounting():
+    """N1k is N1s with the input key and nothing else (no dyn); input-keyed arms carry d_{t-1} as state."""
+    m1k, m5k, m1s = (build_core(a, VOCAB, OUT, 128) for a in ("N1k", "N5k", "N1s"))
+    assert m1k.key == "input" and not m1k.dyn and m1k.recommit == "symbol"
+    assert m5k.key == "input" and m5k.dyn
+    assert m1s.key == "state" and not m1s.dyn
+    assert m1s.state_reals() == 128 + 128 * 8
+    assert m1k.state_reals() == 128 + 128 * 8 + 128 == 1280
+    assert m5k.flops_per_step() > m1k.flops_per_step() > 0
+
+
+def test_confirmatory_seed_refuses_without_reserved_split(tmp_path):
+    import subprocess, sys as _s, os as _o
+    env = dict(_o.environ, NAGARE_HELD="dev")
+    r = subprocess.run([_s.executable, "experiments/unified.py", "N1k", "200", "singleT", "2500", "6000"],
+                       cwd=str(Path(__file__).resolve().parents[1]), env=env, capture_output=True, text=True)
+    assert r.returncode != 0 and "NAGARE_HELD=conf" in (r.stderr + r.stdout)
+    env = dict(_o.environ, NAGARE_HELD="conf", NAGARE_PREREG=str(tmp_path / "missing.md"))
+    r = subprocess.run([_s.executable, "experiments/unified.py", "N1k", "200", "singleT", "2500", "6000"],
+                       cwd=str(Path(__file__).resolve().parents[1]), env=env, capture_output=True, text=True)
+    assert r.returncode != 0 and "code hash" in (r.stderr + r.stdout)

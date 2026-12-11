@@ -287,7 +287,16 @@ class Nagare(nn.Module):
         E = N * deg edges. A sparse matvec ((W+S) * A) v costs 3E: E adds for W+S, E multiplies, E adds."""
         N, E = self.N, self.N * self.deg
         mv = 3 * E
-        f = mv                          # prediction (W+S) z
+        if self.key == "input":
+            f = 2 * E + 2 * E + 2 * E   # W z, S d_t (current read) and S d_{t-1} (store prediction): 2E each
+        else:
+            f = mv                      # prediction (W+S) z
+        if self.dyn:
+            f += 4 * N + 4 + N + 2 * E  # eta gate (two dots + sigmoid), lambda shift (two dots) + N sigmoids, scale inc
+        if self.recommit == "symbol" and self.now != "none":
+            f += 2 * N * self.n_val + 3 * self.n_val   # readout U z1, softmax, E_val^T p
+        if self.bilinear:
+            f += 3 * 2 * N * self.bilinear + self.bilinear
         f += 8 * N                      # z1 = tanh(a z + pred + d + b): ~5 elementwise ops + tanh (counted 3)
         f += N                          # eps
         f += E                          # retention lambda * S
@@ -302,7 +311,8 @@ class Nagare(nn.Module):
         return f
 
     def state_reals(self) -> int:
-        return self.N + self.N * self.deg
+        # activity z, fast synapses S, and for the input key the previous drive d_{t-1} (N reals)
+        return self.N + self.N * self.deg + (self.N if self.key == "input" else 0)
 
     def load_medium(self, sd):
         """Load a medium.Medium state dict (arms A2 / A2Nrl / A2Gl); extra buffers are ignored."""
@@ -327,10 +337,11 @@ CORE_ARMS = {
     "N1p": dict(now="learned", gated=True, protect=True),                   # diagnostic: ordinary writes off c
     "N1sp": dict(now="learned", gated=True, recommit="symbol", protect=True),
     "N4": dict(now="learned", gated=True, recommit="symbol", dyn=True),   # N1s + input-gated plasticity
-    "N0d": dict(now="none", dyn=True),
+    "N0d": dict(now="none", dyn=True),                                         # A2 + input-gated plasticity
     "N5": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", topology="random"),
     "N5r": dict(now="learned", gated=True, recommit="symbol", dyn=True, topology="random"),   # topology only
-    "N5k": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input"),         # key only                                       # A2 + input-gated plasticity
+    "N5k": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input"),         # input key + input-gated plasticity (N4 + key)
+    "N1k": dict(now="learned", gated=True, recommit="symbol", key="input"),                   # input key only: N1s with key="input"
     "N6": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", topology="random",
                bilinear=64, read_gate=True),            # N5 + bilinear state x input transition + own read gate
     "N6s": dict(now="learned", gated=True, recommit="symbol", bilinear=64, read_gate=True),  # N1s + D5 only

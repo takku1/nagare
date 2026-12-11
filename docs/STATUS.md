@@ -4,11 +4,11 @@
 - **Active Focus:** make the core win across the board against matched baselines and industry benchmarks.
   1. **Previous reference arm N1s at N = 128** (superseded by N5k, item 3) passes G1–G4 on 3 of 3 dev seeds (held-out composition 0.58–0.81). Gated DeltaNet (1 layer, matched state) is perfect on selection and release with no teacher, but weaker on held-out composition (0.23–0.47).
   2. **Benchmarks (dev, seed 100):** on S3 word problems GRU/LSTM score 1.00 to length 256 and N1s is at chance. On MQAR, Transformer and 2-layer DeltaNet score 1.00 and N1s 0.10–0.15. S5 is at chance for every model at this budget.
-  3. **[DEV] N5 leads or ties everywhere so far:** S3 1.00 to length 256 (ties GRU), MQAR 1.00 (ties Transformer and 2-layer DeltaNet), joint task selection 1.00, reselection 1.00 / 0.00, held-out composition 0.95–1.00 on 3 seeds (DeltaNet 0.23–0.47). Replicated on 3 seeds: S3 1.00 at length 1,024, MQAR 1.00. **N5k (N1s + input-keyed fast synapses, nothing else) is the new reference arm:** joint task held-out 0.96–1.00, S3 1.00 at length 1,024 and MQAR 1.00, all on seeds 100–102. A5 is at chance for every model. Without the teacher, N5 keeps selection and release but held-out composition falls to 0.41–0.68 (DeltaNet 0.23–0.47), so teacher fairness is the open comparison issue (theory §4.0).
+  3. **[DEV] N5 leads or ties everywhere so far:** S3 1.00 to length 256 (ties GRU), MQAR 1.00 (ties Transformer and 2-layer DeltaNet), joint task selection 1.00, reselection 1.00 / 0.00, held-out composition 0.95–1.00 on 3 seeds (DeltaNet 0.23–0.47). Replicated on 3 seeds: S3 1.00 at length 1,024, MQAR 1.00. **N5k (N1s + input key + input-gated plasticity; earlier mislabelled key-only, true key-only arm N1k running) is the new reference arm:** joint task held-out 0.96–1.00, S3 1.00 at length 1,024 and MQAR 1.00, all on seeds 100–102. A5 is at chance for every model. Without the teacher, N5 keeps selection and release but held-out composition falls to 0.41–0.68 (DeltaNet 0.23–0.47), so teacher fairness is the open comparison issue (theory §4.0).
   4. **New math tested** (`rdm/core.py`; N4 small effect, N5r none, N6 solves S3 but trails on composition, A5 unlearnable for all):
      - N4: input-gated write rate and retention.
      - N5r: random constant-degree graph.
-     - N5k: fast synapses keyed by the input drive.
+     - N5k: input key + input-gated plasticity (N4 + key); N1k: input key only.
      - N5: all three of the above.
      - N6 / N6s: bilinear state × input transition plus a separate read gate, from derivation D5 (recommit makes length generalization a finite table).
      - A `noteach` schedule tests teacher removal.

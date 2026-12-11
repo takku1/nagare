@@ -150,6 +150,8 @@ def main():
         cfg["schedule"] = a.schedule
     code_hash = hashlib.sha256(b"".join((ROOT / f).read_bytes() for f in CODE_FILES)).hexdigest()[:12]
     if a.mode == "confirm":
+        sys.exit("suite.py confirm runs the superseded separate-track schedule. Confirmation uses the frozen joint "
+                 "protocol: NAGARE_HELD=conf NAGARE_PREREG=<file> py experiments/unified.py <arm> <seed> singleT 2500 6000")
         if not a.prereg or not Path(a.prereg).exists():
             sys.exit("confirm mode needs --prereg <file> naming the code hash, thresholds and analysis (theory §8.2)")
         if code_hash not in Path(a.prereg).read_text(encoding="utf-8"):

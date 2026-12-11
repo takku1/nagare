@@ -5,7 +5,7 @@
 
 ## 1. Summary
 
-The reference arm is now **N5k at N = 128**: the N1s core (delta plasticity on a sparse graph, a now-key with a learned sample-and-hold gate, symbol recommit) with **one change: the fast synapses are keyed by the input token instead of by the recurrent state**. On development data it is at the top of every test we run, against matched baselines:
+The reference arm is now **N5k at N = 128**: the N1s core (delta plasticity on a sparse graph, a now-key with a learned sample-and-hold gate, symbol recommit) with **two changes: the fast synapses are keyed by the input token instead of by the recurrent state, and the ordinary write rate and retention are gated by the input (`dyn`, arm N4)**. **Correction (2026-12-11, from an external source audit):** the arm registered as N5k also enables input-gated plasticity (`dyn=True`), so it is N4 + input key, not the input key alone. The claim that the input key alone caused the gains is withdrawn until the true key-only arm N1k (`key="input"`, no `dyn`) is measured (running). N4 alone (dyn without the key) stays at chance on S3 and MQAR, so dyn by itself does not produce them; whether the key needs dyn is open. On development data it is at the top of every test we run, against matched baselines:
 
 | Test | N5k (seeds 100–102) | GRU 64 | LSTM 64 | Gated DeltaNet | Transformer (2 layers) |
 |---|---|---|---|---|---|
@@ -32,13 +32,16 @@ Gates: G1 selection P2 ≥ 0.85 and P4 ≥ 0.60; G2 presence ≥ 0.80; G3 resele
 
 ## 2. The transition law (N5k, exact)
 
+**Where the reusable intermediate lives (N5k, transplant by carrier, held-out operator pairs, seeds 100 / 101 / 102):** full state donor-following 0.998 / 0.991 / 0.974; activity $z$ only 0.002 / 0.009 / 0.000 (the recipient keeps its own answer, 0.99–1.00); now-slot only 0.537 / 0.963 / 0.917. Resetting $z$ leaves accuracy at 0.93–0.98, resetting the full state drops it to 0.12–0.13. So the intermediate is carried by the fast synapses, not by the activity, and the slot alone is sufficient on two of three seeds. Transplant moves the whole synaptic state, so which associations carry it is not yet localized.
+
+
 State per sequence: activity $z_t\in\mathbb R^N$, fast synapses $S_t$ on the edges of a fixed ring graph $A$ (in-degree 8), and the previous drive $d_{t-1}$. Drive $d_t=E[x_t]$ (0 on NULL), slow weights $W$, learned now-pattern $c$, slot $h_t=(S_t\odot A)\,c$.
 
 $$g_t=\sigma\!\big(v^\top d_t+u^\top z_t+c_0\big),\qquad z_{t+1}=\tanh\!\big(a\odot z_t+(W\odot A)z_t+(S_t\odot A)\,d_t+d_t+\beta(1-g_t)h_t+b\big)$$
 $$\varepsilon_t=d_t-(S_t\odot A)\,d_{t-1},\qquad S'_{i\cdot}=\lambda_iS_{t,i\cdot}+\eta\,\frac{\varepsilon_{t,i}\,d_{t-1,\mathcal N(i)}}{1+\lVert d_{t-1,\mathcal N(i)}\rVert^2}$$
 $$r_{t+1}=E_{\text{val}}^\top\,\mathrm{softmax}(Uz_{t+1}),\qquad S_{t+1,i\cdot}=S'_{i\cdot}+g_t\rho\,\frac{\big(r_{t+1}-(S'\odot A)\,c\big)_i}{\max(\epsilon_c,\lVert c_i\rVert^2)}\,c_i$$
 
-Readout $y=Uz_{T+1}$, $\epsilon_c=10^{-2}$. The only difference from N1s: the fast store is read with the current token, $(S\odot A)d_t$, and written as a normalized delta rule on token transitions $d_{t-1}\to d_t$, while the slow weights $W$ stay on the recurrent state. So each fast row is an associative memory of what followed which token: the same key at storage and at query, which is what MQAR needs and what a group multiplication table needs. The now-key, its gate and recommit are unchanged and still carry the held item and the composition. The slot identity $h_i\leftarrow(1-\rho g)h_i+\rho g\,r_i$ above the floor is unit-tested.
+Readout $y=Uz_{T+1}$, $\epsilon_c=10^{-2}$. Differences from N1s: (i) the write rate and retention are input-gated, $\eta_t=\eta\,\sigma(w_e^\top d_t+u_e^\top z_t+b_e)$ and $\lambda_{t,i}=\sigma(\lambda_i+w_l^\top d_t+u_l^\top z_t)$ (not shown in the equations above); (ii) the fast store is read with the current token, $(S\odot A)d_t$, and written as a normalized delta rule on token transitions $d_{t-1}\to d_t$, while the slow weights $W$ stay on the recurrent state. So each fast row is an associative memory of what followed which token: the same key at storage and at query, which is what MQAR needs and what a group multiplication table needs. The now-key, its gate and recommit are unchanged and still carry the held item and the composition. The slot identity $h_i\leftarrow(1-\rho g)h_i+\rho g\,r_i$ above the floor is unit-tested.
 
 **Training (`unified.py`, `singleT`).** Phase 1: 2,500 steps `distractPDmix` (P 2–4, D ∈ {0, 4, 16, 32}) with oracle fading. Phase 2: 6,000 steps, 50% `reselectDmix` and 50% `composemix`, lr 2e-3, teacher windows after each QUERY and after the first operator, faded to zero by 60%. The teacher never reaches evaluation (`test_no_oracle_at_evaluation`). Benchmarks (`bench/run.py`): AdamW, warmup and cosine; S3 with a length curriculum 2 → 64 over half of 6,000 steps; MQAR 3,000 steps at length 64. Every model sees identical generated data.
 
@@ -82,6 +85,8 @@ Reading: the capabilities compete for what 64 units can represent at once, and w
 
 ## 6. Defects found and fixed
 
+- **2026-12-11, external source audit:** N5k mislabelled as key-only (it has `dyn=True`; true key-only arm N1k added); `state_reals()` omitted the previous drive of input-keyed arms (1,152 reported instead of 1,280 at N = 128; fixed, earlier benchmark rows carry the old value); `flops_per_step()` was not arm-specific (now counts the input key, dyn, recommit and bilinear terms); `suite.py confirm` ran a superseded schedule (now refuses); `unified.py` now refuses seeds ≥ 200 unless `NAGARE_HELD=conf`, a preregistration naming the code hash, and the frozen `singleT 2500 6000`, and records split and code hash in every row.
+
 - **Unseeded initialization** in `suite.py` and `unified.py` before 2026-12-11: earlier per-seed numbers are single draws that cannot be reproduced exactly. Both now seed initial weights; repeat runs of one seed are identical (checked).
 - `probes.intermediate_transplant` assumed a slot on arms without one; fixed.
 - The old FLOP counter missed elementwise edge products; replaced by the analytic count.
@@ -94,7 +99,7 @@ Binary latch N2 and N3 (joint: one seed collapses), gate delay lines N2t and N1s
 
 Frozen only on the user's approval; after freezing, no file in the code hash may change and the preregistration records the hash.
 
-- **Arms:** N5k at N = 128 (treatment, `singleT`); N1s at N = 128 (state-keyed, the ablation of the one change); N5k without the teacher (`noteach`); Gated DeltaNet with matched state, both untaught and with recommit plus equivalent supervision (to be built before freezing); GRU and LSTM on the benchmarks.
+- **Arms:** N5k at N = 128 (treatment, `singleT`); N1k (key only) and N4 (dyn only) as the two single-change ablations; N1s at N = 128 (neither); N5k without the teacher (`noteach`); Gated DeltaNet with matched state, both untaught and with recommit plus equivalent supervision (to be built before freezing); GRU and LSTM on the benchmarks.
 - **Fresh seeds:** 200–209 (10), initial weights seeded from the run seed.
 - **Reserved split:** `NAGARE_HELD=conf`. Held-out operator pairs (1,0), (2,1), (3,2), (0,3), which development trained on and never measured as held-out. Development pairs are not used.
 - **One checkpoint per seed** evaluated on every endpoint, n_eval = 2,000 per measure.

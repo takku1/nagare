@@ -10,6 +10,7 @@ error classes (bindperm2g in / held), intermediate transplant.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import sys
@@ -25,6 +26,9 @@ from rdm.baselines import build_baseline  # noqa: E402
 from rdm.core import Nagare, build_core  # noqa: E402
 from rdm.medium import Medium  # noqa: E402
 from rdm.tasks import OP0, OUT, SUITE, VOCAB, bindperm2, compose_errors, composemix  # noqa: E402
+from rdm.tasks import HELD, HELD_CONF  # noqa: E402
+CONFIRM_FILES = ("rdm/core.py", "rdm/medium.py", "rdm/tasks.py", "rdm/tasks_base.py", "rdm/probes.py",
+                 "rdm/protocol.py", "rdm/baselines.py", "experiments/unified.py")
 
 
 def make(arm, units, deg):
@@ -109,6 +113,18 @@ def main():
     st1 = int(sys.argv[4]) if len(sys.argv) > 4 else 2500
     st2 = int(sys.argv[5]) if len(sys.argv) > 5 else 4000
     ck = ROOT / "results" / "ckpt" / "unified"; ck.mkdir(parents=True, exist_ok=True)
+    # Confirmation guard: seeds >= 200 are confirmatory. They run only with the reserved operator split, a
+    # preregistration file (NAGARE_PREREG) naming the current code hash, and the frozen schedule (singleT, 2500, 6000).
+    code_hash = hashlib.sha256(b"".join((ROOT / f).read_bytes() for f in CONFIRM_FILES)).hexdigest()[:12]
+    split = "conf" if HELD == HELD_CONF else "dev"
+    if s >= 200:
+        if os.environ.get("NAGARE_HELD") != "conf" or split != "conf":
+            sys.exit("confirmatory seed: set NAGARE_HELD=conf (reserved operator split)")
+        pre = os.environ.get("NAGARE_PREREG")
+        if not pre or not Path(pre).exists() or code_hash not in Path(pre).read_text(encoding="utf-8"):
+            sys.exit(f"confirmatory seed: NAGARE_PREREG must name a preregistration that contains code hash {code_hash}")
+        if (kind, len(sys.argv) > 4 and sys.argv[4], len(sys.argv) > 5 and sys.argv[5]) != ("singleT", "2500", "6000"):
+            sys.exit("confirmatory seed: the frozen protocol is singleT 2500 6000")
     t0 = time.time()
     torch.manual_seed(s)             # initial weights are part of the seed (unseeded before 2026-12-11)
     units = int(os.environ.get("NAGARE_UNITS", "64"))     # capacity sweep; tag "_N{units}" when not 64
@@ -173,7 +189,8 @@ def main():
         rows += probes.intermediate_transplant(m, s)
     with (ROOT / "results" / "unified.jsonl").open("a") as f:
         for r in rows:
-            f.write(json.dumps(dict(arm=arm + tag, mix=kind, seed=s, st1=st1, st2=st2, **r)) + "\n")
+            f.write(json.dumps(dict(arm=arm + tag, mix=kind, seed=s, st1=st1, st2=st2, split=split, code=code_hash,
+                                    **r)) + "\n")
     sel = {(r["P"], r["D"]): r["selection"] for r in rows if r["probe"] == "outcomes"}
     rs = {(r["P"], r["D"]): r for r in rows if r["probe"] == "reselect"}
     cp = {r["held_out"]: r["correct"] for r in rows if r["probe"] == "compose"}
