@@ -109,6 +109,7 @@ Reading: the capabilities compete for what 64 units can represent at once, and w
 
 - **Parity:** forward outputs and gradients match `medium.py` (5 arm pairs); trained-checkpoint outputs within 7e-6.
 - **Cost per step (analytic, `flops_per_step`):** N1 11,268 at N = 64; N1s adds the recommit readout and embedding product. N = 128 doubles state and roughly doubles FLOPs; any baseline must get the same budget.
+- **Capacity work in progress (2026-12-11):** theory D6 (per-row rank limit), D7 (sparse keys, N7; corrected to a heuristic with an optimum sparsity), D8 (per-row RLS writes, N8/N8s) and the open-problems agenda; MQAR 32-pair runs pending.
 - **Speed attempt (chilicrisp, 2026-12-11):** brief "train at least twice as fast, identical losses"; per-sequence caching and whole-sequence drive gathers kept the losses identical but measured no reliable gain (CPU time per step 0.42 s baseline vs 0.44 s candidate, Â±30% run-to-run noise from co-running jobs); fusing the store reads into one matmul was slower. Verdict `over_budget`; not merged. The step is bound by the number of small ops per time step; a fused kernel is the remaining route.
 - **Memory and speed (N = 64):** autograd 171.8 → 26.8 MiB per training step, 318 → 164 ms, versus the dense `medium.py`.
 - **Tests:** 37 unit tests (`tests/test_core.py`), including the N4 and N6s start-as-N1s equivalences, the exact slot update, no oracle at evaluation, the write-protection identity and the reserved held-out split.
