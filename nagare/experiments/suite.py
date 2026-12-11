@@ -2,7 +2,6 @@
 
     py experiments/suite.py smoke                       # plumbing: every default arm, tiny budget (~3 min)
     py experiments/suite.py dev [--arms N0,N1,A2G,...]  # seeds 100-102, full budget; exploratory, never evidence
-    py experiments/suite.py confirm --prereg F          # 10 fresh seeds; refuses to run without a preregistration
                                                         # file that names the current code hash
 
 Per (arm, seed):
@@ -150,12 +149,8 @@ def main():
         cfg["schedule"] = a.schedule
     code_hash = hashlib.sha256(b"".join((ROOT / f).read_bytes() for f in CODE_FILES)).hexdigest()[:12]
     if a.mode == "confirm":
-        sys.exit("suite.py confirm runs the superseded separate-track schedule. Confirmation uses the frozen joint "
-                 "protocol: NAGARE_HELD=conf NAGARE_PREREG=<file> py experiments/unified.py <arm> <seed> singleT 2500 6000")
-        if not a.prereg or not Path(a.prereg).exists():
-            sys.exit("confirm mode needs --prereg <file> naming the code hash, thresholds and analysis (theory §8.2)")
-        if code_hash not in Path(a.prereg).read_text(encoding="utf-8"):
-            sys.exit(f"preregistration does not name the current code hash {code_hash}")
+        sys.exit("suite.py confirm ran the superseded separate-track schedule. Confirmation is experiments/unified.py "
+                 "(seed >= 200 with NAGARE_HELD=conf and NAGARE_PREREG naming the code hash).")
     out = ROOT / "results" / f"{a.out or 'suite_' + a.mode}.jsonl"
     if a.mode == "smoke":
         out.unlink(missing_ok=True)

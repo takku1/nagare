@@ -1,6 +1,0 @@
-[1] nowread   A2Nr      distractPmix 1500 0.003 s101  acc 0.835  236s
-[1] nowread   A2Nr      bindperm     1500 0.003 s100  acc 0.313  79s
-[1] nowread   A2Nrl     distractPmix 1500 0.003 s102  acc 0.532  239s
-[1] nowread   A2Nrl     bindperm     1500 0.003 s101  acc 0.361  80s
-[1] nowread   A2Nrshift reselectmix  1500 0.003 s100  acc 0.489  239s
-[1] nowread   A2Nrshift bindperm     1500 0.003 s102  acc 0.277  75s

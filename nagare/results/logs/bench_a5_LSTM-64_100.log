@@ -1,1 +1,0 @@
-a5 LSTM:64 s100 params 41020 loss 3.999 T64 tok 0.041 seq 0.000 T128 tok 0.027 seq 0.000 T256 tok 0.022 seq 0.000 133s

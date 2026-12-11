@@ -14,10 +14,8 @@ from rdm.tasks import SUITE
 
 
 def train_fade(m, task, steps, seed, lr=3e-3, batch=64, ramp=0.6, schedule="linear"):
-    """schedule "linear": f ramps 0 -> 1 over the first 
-amp of training; "abrupt": f = 0 (oracle gate only) for the
-    first 
-amp of training, then f = 1 at once (the control for gradual fading)."""
+    """schedule "linear": f ramps 0 -> 1 over the first `ramp` fraction of training; "abrupt": f = 0 (oracle gate only) for the
+    first `ramp` fraction of training, then f = 1 at once (the control for gradual fading)."""
     torch.manual_seed(seed)
     g = torch.Generator().manual_seed(seed)
     params = [p for p in m.parameters() if p.requires_grad]

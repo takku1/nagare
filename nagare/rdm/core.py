@@ -28,7 +28,6 @@ from torch import nn
 
 from rdm.medium import Medium, _StepSTE, block_graph, ring_graph
 
-QUERY = 17
 # RLS prior P_0 = I / delta: small delta makes the row solve exact least squares (ridge bias ~delta), first gain ~a/|a|^2.
 RLS_DELTA = 0.01
 # Floor on the per-row now-pattern energy sum_{k in N(i)} c_k^2. The slot change per row is exactly g rho err_i at any
@@ -42,7 +41,7 @@ class Nagare(nn.Module):
                  gated: bool = True, topology: str = "ring", w_scale: float = 0.5, lam_init: float = 0.999,
                  eta_init: float = 0.5, tag_k: int = 4, hard: bool = False,
                  recommit: str = "state", taps: int = 0, protect: bool = False,
-                 dyn: bool = False, key: str = "state", bilinear: int = 0, read_gate: bool = False,
+                 dyn: bool | str = False, key: str = "state", bilinear: int = 0, read_gate: bool = False,
                  key_active: int = 0, rls: bool = False):
         super().__init__()
         assert now in ("none", "oracle", "learned")

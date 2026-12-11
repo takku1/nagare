@@ -1,3 +1,0 @@
-A2 plain 100 phase1 sel 0.65 0.43 0.31 0.20 0.12 | resel 0.37/0.63 0.29/0.44 0.22/0.31 | presence new nan old-stale nan
-A2 plain 100 phase2 sel 0.62 0.39 0.30 0.18 0.13 | resel 0.43/0.57 0.31/0.38 0.22/0.30 | presence new nan old-stale nan
-done 484s

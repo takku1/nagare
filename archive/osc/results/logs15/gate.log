@@ -1,9 +1,0 @@
-100 role GX15 0.003 35 acc=0.666  30s
-101 role GX15 0.003 35 acc=0.767  31s
-102 role GX15 0.003 35 acc=0.637  31s
-100 role GX15s 0.003 34 acc=0.997  31s
-101 role GX15s 0.003 34 acc=0.997  31s
-102 role GX15s 0.003 34 acc=0.998  30s
-100 role GX15r 0.003 35 acc=0.999  30s
-101 role GX15r 0.003 35 acc=0.991  30s
-102 role GX15r 0.003 35 acc=0.999  31s

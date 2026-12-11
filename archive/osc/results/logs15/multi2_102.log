@@ -1,2 +1,0 @@
-102 multi:core6 BIL15 0.003 30 acc=0.846 recall120=1.000 bg4=0.809 bg4_pc=0.647 transform20=1.000 transform_perm20=0.744 compose2=0.541 compose2_opkey=0.980 218s
-102 multi:core6 TF15 0.003 28 acc=0.708 recall120=1.000 bg4=0.245 bg4_pc=0.026 transform20=1.000 transform_perm20=0.984 compose2=0.519 compose2_opkey=0.501 76s

@@ -8,3 +8,11 @@ settings.local.json
 *.env
 .venv/
 venv/
+
+# run outputs: JSONL rows are the evidence and stay tracked; checkpoints, logs and media do not
+nagare/results/**/*.pt
+nagare/results/**/*.log
+nagare/results/**/*.err
+nagare/results/**/*.gif
+nagare/results/**/*.mp4
+nagare/results/**/*.png

@@ -1,5 +1,0 @@
-N0   none s102 m2gI 0.57 (int 0.06 skip 0.03) | m2gH 0.32 (int 0.12 skip 0.09) | rmgI 0.29 (int 0.12 skip 0.08) | rmgH 0.25 (int 0.11 skip 0.11)  104s
-N1   q    s102 m2gI 0.99 (int 0.00 skip 0.00) | m2gH 0.41 (int 0.20 skip 0.03) | rmgI 0.54 (int 0.18 skip 0.06) | rmgH 0.29 (int 0.22 skip 0.08)  171s
-N1   qa   s102 m2gI 0.95 (int 0.01 skip 0.00) | m2gH 0.50 (int 0.09 skip 0.03) | rmgI 0.41 (int 0.12 skip 0.03) | rmgH 0.27 (int 0.14 skip 0.10)  145s
-N1u  q    s102 m2gI 0.94 (int 0.00 skip 0.01) | m2gH 0.49 (int 0.06 skip 0.11) | rmgI 0.48 (int 0.08 skip 0.05) | rmgH 0.22 (int 0.11 skip 0.11)  141s
-N1u  qa   s102 m2gI 0.88 (int 0.02 skip 0.01) | m2gH 0.42 (int 0.14 skip 0.12) | rmgI 0.54 (int 0.12 skip 0.05) | rmgH 0.30 (int 0.16 skip 0.12)  139s

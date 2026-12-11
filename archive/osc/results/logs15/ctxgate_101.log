@@ -1,8 +1,0 @@
-101 bg4 GX15s_a1 0.003 34 acc=0.994 pc=0.993 bg4=0.994 bg4_pc=0.993 25s
-101 bg4 GX15s_a0 0.003 34 acc=0.997 pc=0.992 bg4=0.997 bg4_pc=0.992 26s
-101 compose2 GX15s_a1 0.003 34 acc=0.997  19s
-101 compose2 GX15s_a0 0.003 34 acc=0.503  20s
-101 role GX15s_a1 0.003 34 acc=0.995  28s
-101 role GX15s_a0 0.003 34 acc=0.997  24s
-101 kk GX15s_a1 0.003 34 acc=0.616  27s
-101 kk GX15s_a0 0.003 34 acc=0.339  26s

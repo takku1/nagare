@@ -1,7 +1,0 @@
-D0 two_token s100 step 0 loss 2.819 gn 0.24 0s
-D0 two_token s100 step 250 loss 2.694 gn 0.20 102s
-D0 two_token s100 step 500 loss 2.197 gn 0.41 189s
-D0 two_token s100 step 750 loss 2.137 gn 0.51 285s
-D0 two_token s100 step 1000 loss 2.415 gn 0.70 387s
-D0 two_token s100 step 1250 loss 2.236 gn 0.60 477s
-[{"arm": "D0", "binding": "two_token", "seed": 100, "updates": 1500, "graph": "5fa67ee072c94070", "probe": "train", "loss_first": 2.819010019302368, "loss_last": 2.184326648712158, "gn_median": 0.5492034256458282, "clip_frac": 0.0006666666666666666, "sec": 563.5077192783356}, {"arm": "D0", "binding": "two_token", "seed": 100, "updates": 1500, "graph": "5fa67ee072c94070", "probe": "gate", "P": 2, "D": 0, "first": 0.995}, {"arm": "D0", "binding": "two_token", "seed": 100, "updates": 1500, "graph": "5fa67ee072c94070", "probe": "gate", "P": 4, "D": 0, "first": 0.849}]

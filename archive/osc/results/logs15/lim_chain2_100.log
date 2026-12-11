@@ -1,6 +1,0 @@
-100 chain16 GX15sa 0.003 32 acc=0.121  45s
-100 chain16 GX15ra 0.003 32 acc=0.112  41s
-100 pipeline40 GX15sa 0.003 32 acc=0.351  130s
-100 pipeline40 GX15ra 0.003 32 acc=0.349  131s
-100 tp_heldout GX15sa 0.003 32 acc=0.336  64s
-100 tp_heldout GX15ra 0.003 32 acc=0.286  66s

@@ -1,5 +1,0 @@
-table built 376328
-seed 30 done
-seed 31 done
-seed 32 done
-{"balanced2": {"n": 150, "frac": 0.2733333333333333}, "balanced3": {"n": 150, "frac": 0.62}, "chain": {"n": 300, "frac": 0.24}, "irregular": {"n": 300, "frac": 0.44333333333333336}, "shared": {"n": 300, "frac": 0.5333333333333333}}

@@ -1,1 +1,0 @@
-s3 GRU:64 s100 params 25734 loss 0.000 T64 tok 1.000 seq 1.000 T128 tok 1.000 seq 1.000 T256 tok 1.000 seq 1.000 242s

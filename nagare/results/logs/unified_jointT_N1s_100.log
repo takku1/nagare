@@ -1,1 +1,0 @@
-N1s jointT s100 sel D0 0.50/0.26 D16 0.49/0.27 D64 0.50 | resel D16 0.50/0.50 D0 0.49/0.51 | pres 0.50 | comp 0.44/0.22 | mid-swap heldcross 0.22 | 816s

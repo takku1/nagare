@@ -1,3 +1,0 @@
-N0   none s102 m2gI 0.69 (int 0.04 skip 0.02) | m2gH 0.34 (int 0.12 skip 0.08) | rmgI 0.35 (int 0.13 skip 0.05) | rmgH 0.27 (int 0.10 skip 0.09)  81s
-N1   q    s102 m2gI 0.99 (int 0.00 skip 0.00) | m2gH 0.41 (int 0.20 skip 0.03) | rmgI 0.54 (int 0.18 skip 0.06) | rmgH 0.29 (int 0.22 skip 0.08)  258s
-N1u  q    s102 m2gI 0.94 (int 0.00 skip 0.01) | m2gH 0.49 (int 0.06 skip 0.11) | rmgI 0.48 (int 0.08 skip 0.05) | rmgH 0.22 (int 0.11 skip 0.11)  259s

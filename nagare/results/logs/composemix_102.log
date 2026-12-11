@@ -1,2 +1,0 @@
-N0   none composemix s102 m2gI 0.64 (int 0.06 skip 0.05) | m2gH 0.45 (int 0.14 skip 0.08) | rmgI 0.33 (int 0.33 skip 0.10) | rmgH 0.35 (int 0.30 skip 0.12)  133s
-N1   q    composemix s102 m2gI 0.91 (int 0.02 skip 0.02) | m2gH 0.44 (int 0.16 skip 0.20) | rmgI 0.41 (int 0.38 skip 0.10) | rmgH 0.34 (int 0.40 skip 0.16)  252s

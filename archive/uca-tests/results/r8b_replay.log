@@ -1,4 +1,0 @@
-seed 30 done
-seed 31 done
-seed 32 done
-{"R8b-Q": {"per_seed": [true, true, true], "pass": true}, "R8b-MATH": {"per_seed": [true, true, true], "pass": true}, "R8b-LEARN": {"per_seed": [true, false, true], "pass": false}, "R8b-ECON": {"per_seed": [true, true, true], "pass": true}, "R8b-INT": {"per_seed": [true, true, true], "pass": true}, "MATCHED": {"per_seed": [false, false, false], "pass": false}}

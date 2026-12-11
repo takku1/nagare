@@ -1,6 +1,0 @@
-100 chain12to4 GX15 0.003 35 acc=0.154  23s
-100 chain12to4 GX15s 0.003 34 acc=0.147  23s
-100 pipeline40 GX15 0.003 35 acc=0.306  148s
-100 pipeline40 GX15s 0.003 34 acc=0.315  138s
-100 recall120to240 GX15 0.003 35 acc=0.740  311s
-100 recall120to240 GX15s 0.003 34 acc=0.756  278s
