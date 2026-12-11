@@ -253,10 +253,12 @@ def intermediate_transplant(model, seed, n=2000):
         c = ((mid == mid[i]) & ((v != v[i]) | (a != a[i]))).nonzero().squeeze(1)
         if len(c):
             same[i] = c[int(torch.randint(0, len(c), (1,), generator=gd))]
+    # full = every per-sequence state the model carries: z, S and (input-keyed arms) the previous drive d_{t-1}
     carriers = ["full", "z"] + (["slot"] if getattr(model, "now", "none") != "none" else [])
 
     def run(idx, carrier, zero=False):
         zD, SD = donor_state[0][idx], donor_state[1][idx]
+        dD = donor_state[2][idx] if torch.is_tensor(donor_state[2]) else None   # previous drive (input key)
 
         def put(t, st):
             if t == T - 1:
@@ -268,7 +270,10 @@ def intermediate_transplant(model, seed, n=2000):
                 else:
                     tgt = torch.zeros_like(z) if zero else model.slot(SD)
                     S = model.slot_set(S, tgt)
-                st = (z, S, st[2], st[3])
+                dp = st[2]
+                if carrier == "full" and torch.is_tensor(dp):
+                    dp = torch.zeros_like(dp) if zero else dD
+                st = (z, S, dp, st[3])
             return st, {}
         with torch.no_grad():
             return model(x, hook=put).argmax(1)

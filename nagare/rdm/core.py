@@ -40,7 +40,8 @@ class Nagare(nn.Module):
                  gated: bool = True, topology: str = "ring", w_scale: float = 0.5, lam_init: float = 0.999,
                  eta_init: float = 0.5, tag_k: int = 4, hard: bool = False,
                  recommit: str = "state", taps: int = 0, protect: bool = False,
-                 dyn: bool = False, key: str = "state", bilinear: int = 0, read_gate: bool = False):
+                 dyn: bool = False, key: str = "state", bilinear: int = 0, read_gate: bool = False,
+                 key_active: int = 0):
         super().__init__()
         assert now in ("none", "oracle", "learned")
         N = units
@@ -85,6 +86,11 @@ class Nagare(nn.Module):
         # differs between storage and query because the history differs. W stays on the recurrent state.
         assert key in ("state", "input")
         self.key = key
+        # key_active a (N7, theory D7): the fast store's key is a sparse code of the drive, the a largest |d_j| kept and
+        # the rest zeroed (dentate-gyrus / mushroom-body sparse coding, ~2-5% active). A row is read and written only
+        # for tokens whose active units fall in its neighbourhood, so its load drops from P to about P*a*k/N and the
+        # per-row rank limit (D6) binds at P ~ N/a instead of P ~ k. Values (the delta target d_t) stay dense.
+        self.key_active = key_active if key == "input" else 0
         # bilinear r (N6): a rank-r multiplicative term in the activity update, Q[(P_h hbar_t) * (P_d d_t)], where hbar_t is
         # the read slot (the recommitted symbol). With symbol recommit the slot is a code of one of |V| symbols, so the
         # update is a learned table T(state symbol, input) -> next symbol; an additive tanh update cannot express a
@@ -164,6 +170,11 @@ class Nagare(nn.Module):
         return g
 
     # -- dynamics -----------------------------------------------------------------------------
+    def _sparse(self, v):
+        """Keep the key_active largest |v_j| per sequence, zero the rest (straight-through on the kept values)."""
+        idx = v.abs().topk(self.key_active, -1).indices
+        return v * torch.zeros_like(v).scatter_(-1, idx, 1.0)
+
     def init_state(self, B):
         return torch.zeros(B, self.N), torch.zeros(B, self.N, self.deg), None, None
 
@@ -172,9 +183,10 @@ class Nagare(nn.Module):
         z, S, dp, _ = state
         if self.key == "input":
             dp = torch.zeros_like(d) if dp is None else dp                  # previous drive d_{t-1}
-            fast = (S * d[:, self.nb]).sum(-1)                               # current token queries the fast store
+            kd, kdp = (self._sparse(d), self._sparse(dp)) if self.key_active else (d, dp)
+            fast = (S * kd[:, self.nb]).sum(-1)                              # current token queries the fast store
             pred = (self.w_edges() * z[:, self.nb]).sum(-1) + fast
-            spred = (S * dp[:, self.nb]).sum(-1)                             # what the store predicts from d_{t-1}
+            spred = (S * kdp[:, self.nb]).sum(-1)                            # what the store predicts from d_{t-1}
         else:
             pred = self.mv(S, z)                                               # what the synapses predict
         d_in, g = d, None
@@ -193,16 +205,16 @@ class Nagare(nn.Module):
         z1 = torch.tanh(self.a * z + pred + d_in + self.b)
         eps = d - (spred if self.key == "input" else pred)
         if decay:
-            if self.dyn:
+            if self.dyn in (True, "lam"):
                 shift = (d @ self.dw_lv + z @ self.dw_lu)[:, None]
                 S = torch.sigmoid(self.lam_raw[None, :] + shift)[..., None] * S
             else:
                 S = torch.sigmoid(self.lam_raw)[None, :, None] * S
         if write:
-            zn = (dp if self.key == "input" else z)[:, self.nb]                 # (B, N, deg) presynaptic
+            zn = (kdp if self.key == "input" else z)[:, self.nb]                # (B, N, deg) presynaptic
             norm = 1.0 + (zn * zn).sum(-1)
             inc = (nn.functional.softplus(self.eta_raw) * eps / norm)[..., None] * zn
-            if self.dyn:
+            if self.dyn in (True, "eta"):
                 inc = torch.sigmoid(d @ self.dw_ev + z @ self.dw_eu + self.dw_eb)[:, None, None] * inc
             if self.protect:
                 cp = self.now_c[self.nb]
@@ -341,7 +353,12 @@ CORE_ARMS = {
     "N5": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", topology="random"),
     "N5r": dict(now="learned", gated=True, recommit="symbol", dyn=True, topology="random"),   # topology only
     "N5k": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input"),         # input key + input-gated plasticity (N4 + key)
-    "N1k": dict(now="learned", gated=True, recommit="symbol", key="input"),                   # input key only: N1s with key="input"
+    "N1k": dict(now="learned", gated=True, recommit="symbol", key="input"),
+    "N7": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", key_active=4),   # N5k + sparse key (D7)
+    "N7a2": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", key_active=2),
+    "N7a8": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", key_active=8),
+    "N5ke": dict(now="learned", gated=True, recommit="symbol", dyn="eta", key="input"),   # key + input-gated write rate only
+    "N5kl": dict(now="learned", gated=True, recommit="symbol", dyn="lam", key="input"),   # key + input-gated retention only                   # input key only: N1s with key="input"
     "N6": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", topology="random",
                bilinear=64, read_gate=True),            # N5 + bilinear state x input transition + own read gate
     "N6s": dict(now="learned", gated=True, recommit="symbol", bilinear=64, read_gate=True),  # N1s + D5 only

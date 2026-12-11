@@ -12,7 +12,8 @@
      - N5: all three of the above.
      - N6 / N6s: bilinear state × input transition plus a separate read gate, from derivation D5 (recommit makes length generalization a finite table).
      - A `noteach` schedule tests teacher removal.
-  5. Then: DeltaNet + recommit control (does the composition lead belong to the medium?), confirmation protocol (power, Holm, transplant as primary endpoint), freeze on approval, run seeds 200+.
+  5. **Recall capacity (open problems P1, theory D6â€“D7):** degree sweep, write vs retention split, and the sparse-key arm N7 (dentate-gyrus / mushroom-body sparse coding, capacity $P\le N/a$) are running on MQAR 32 pairs. Agenda: `docs/current/Nagare-Open-Problems.md`.
+  6. Then: DeltaNet + recommit control (does the composition lead belong to the medium?), confirmation protocol (power, Holm, transplant as primary endpoint), freeze on approval, run seeds 200+.
 - **Architecture Summary:** One sparse medium: activity z on N scalar units and fast synapses S on a constant-degree graph. Each step the synapses predict the input drive and a normalized delta rule writes the error into S. A designated now-key pattern holds one item: a learned gate closes its read and overwrites it exactly, and with symbol recommit it stores the value code the readout predicts. All arms are flags on one class, `Nagare` in `rdm/core.py`, tested for parity against the dense reference `rdm/medium.py`.
 - **Key Decisions:**
   - 2026-12-11: repo cleaned to the current core. Pre-core docs, the DFO track, the UCA reports and medium-era experiments are archived. The old STATUS decision log is in `docs/archive/2026-12-11-pre-core-nagare/STATUS-before-cleanup.md`.

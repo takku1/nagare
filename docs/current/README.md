@@ -1,6 +1,7 @@
 # Current documentation
 
-- [Nagare: RDM theory](Nagare-RDM-Theory.md): **the current theory**, one living document. The core law is §4.0 (reference arm N1s at N = 128, derivations D1–D5, capacity and baseline tables, industry benchmarks). Later sections are the development record that led to the core.
+- [Nagare: RDM theory](Nagare-RDM-Theory.md): **the current theory**, one living document. The core law is §4.0 (reference arm N5k at N = 128, derivations D1–D7, factorial, capacity and baseline tables, industry benchmarks). Later sections are the development record that led to the core.
+- [Nagare open problems](Nagare-Open-Problems.md): what a Transformer does and the Nagare way to do it, each with a derivation, a test and its sources. P1 (recall capacity at fixed state) is the top priority.
 - [Nagare core report](Nagare-Core-Report.md) ([html](Nagare-Core-Report.html)): the current core, its results on development seeds, diagnostics, known defects and the draft confirmation protocol.
 
 Code: `nagare/` (core `rdm/core.py`, joint harness `experiments/unified.py`, benchmarks `bench/`). Project state: `../STATUS.md`.

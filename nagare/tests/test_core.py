@@ -213,3 +213,20 @@ def test_confirmatory_seed_refuses_without_reserved_split(tmp_path):
     r = subprocess.run([_s.executable, "experiments/unified.py", "N1k", "200", "singleT", "2500", "6000"],
                        cwd=str(Path(__file__).resolve().parents[1]), env=env, capture_output=True, text=True)
     assert r.returncode != 0 and "code hash" in (r.stderr + r.stdout)
+
+
+def test_dyn_split_arms():
+    e, l = build_core("N5ke", VOCAB, OUT, 64), build_core("N5kl", VOCAB, OUT, 64)
+    assert e.dyn == "eta" and l.dyn == "lam" and e.key == l.key == "input"
+    x = torch.randint(0, VOCAB, (2, 10))
+    with torch.no_grad():
+        assert torch.isfinite(e(x)).all() and torch.isfinite(l(x)).all()
+
+
+def test_sparse_key_keeps_a_units():
+    m = build_core("N7", VOCAB, OUT, 64)
+    v = torch.randn(3, 64)
+    k = m._sparse(v)
+    assert ((k != 0).sum(-1) == 4).all() and torch.equal(k[k != 0], v[k != 0])
+    with torch.no_grad():
+        assert torch.isfinite(m(torch.randint(0, VOCAB, (2, 10)))).all()

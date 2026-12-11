@@ -79,7 +79,7 @@ def make(spec, vocab, out):
     if kind in CORE_ARMS:            # N1s:128 or N5:128:d16 (in-degree override)
         deg = int(a[1][1:]) if len(a) > 1 else 8
         m = build_core(kind, vocab, out, int(a[0]), degree=deg)
-        m.state = m.N + m.N * m.deg
+        m.state = m.state_reals()
         return m
     a = [int(v) for v in a]
     if kind in ("GRU", "LSTM"):

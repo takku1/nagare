@@ -123,8 +123,8 @@ def main():
         pre = os.environ.get("NAGARE_PREREG")
         if not pre or not Path(pre).exists() or code_hash not in Path(pre).read_text(encoding="utf-8"):
             sys.exit(f"confirmatory seed: NAGARE_PREREG must name a preregistration that contains code hash {code_hash}")
-        if (kind, len(sys.argv) > 4 and sys.argv[4], len(sys.argv) > 5 and sys.argv[5]) != ("singleT", "2500", "6000"):
-            sys.exit("confirmatory seed: the frozen protocol is singleT 2500 6000")
+        if kind not in ("singleT", "noteach") or (len(sys.argv) > 5 and sys.argv[4:6]) != ["2500", "6000"]:
+            sys.exit("confirmatory seed: the frozen protocol is singleT or noteach with 2500 6000")
     t0 = time.time()
     torch.manual_seed(s)             # initial weights are part of the seed (unseeded before 2026-12-11)
     units = int(os.environ.get("NAGARE_UNITS", "64"))     # capacity sweep; tag "_N{units}" when not 64
@@ -174,14 +174,15 @@ def main():
     torch.save(m.state_dict(), ck / f"{arm.replace(':', '-')}{tag}_{kind}_{st2}_{s}.pt")
     m.eval(); m.now_fade = None
     rows = []
+    ne = 2000 if s >= 200 else 1000          # confirmation: 2,000 evaluation trials per measure
     for D in (0, 16, 64):
-        rows += probes.outcomes(m, s, Ps=(2, 3, 4, 6, 8), Ds=(D,))
+        rows += probes.outcomes(m, s, n=ne, Ps=(2, 3, 4, 6, 8), Ds=(D,))
     for D in (0, 16):
-        rows += probes.reselect_probe(m, s, Ps=(2, 3, 4), D=D)
+        rows += probes.reselect_probe(m, s, n=ne, Ps=(2, 3, 4), D=D)
     if hasattr(m, "slot") and m.now != "none":
-        rows += probes.presence(m, s)
+        rows += probes.presence(m, s, n=ne)
     for held in (False, True):
-        x, y, _ = SUITE["bindperm2g"][int(held)](1000, torch.Generator().manual_seed(66_000 + s + 10 * held))
+        x, y, _ = SUITE["bindperm2g"][int(held)](ne, torch.Generator().manual_seed(66_000 + s + 10 * held))
         with torch.no_grad():
             p = m(x).argmax(1)
         rows.append(dict(probe="compose", held_out=held, **compose_errors(x, p)))
