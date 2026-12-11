@@ -228,6 +228,8 @@ S5 is at chance for every model at this budget (published S5 results use ~10⁹ 
 
 **Correction (2026-12-11, from an external source audit):** the arm registered as N5k also enables input-gated plasticity (`dyn=True`), so it is N4 + input key, not the input key alone. The claim that the input key alone caused the gains is withdrawn until the true key-only arm N1k (`key="input"`, no `dyn`) is measured (running). N4 alone (dyn without the key) stays at chance on S3 and MQAR, so dyn by itself does not produce them; whether the key needs dyn is open.
 
+**Key-only arm N1k [DEV, seeds 100–102] settles the attribution.** The input key alone gives S3 1.00 at length 1,024 on all three seeds, MQAR kv 8 token accuracy 0.97–0.98 (sequences 0.82–0.87; N5k 0.999 / 0.99), and on the joint task selection 1.00, reselection 0.97–1.00 / 0.00–0.01 and held-out composition 0.81–0.95 (transplant 0.81–0.94; N5k 0.96–1.00). Input-gated plasticity alone (N4) does nothing on S3 or MQAR. So **the input key causes the state tracking and most of the recall and composition gain; input-gated plasticity adds recall precision and about 0.08 held-out composition on top of the key.** N5k (both) stays the reference. Harder MQAR (32 pairs, length 256, vocabulary 1,024, seed 100): Transformer 1.00, 2-layer Gated DeltaNet 0.002 (fails at this budget); N5k and N1k still running.
+
 **Factorial result [DEV; joint task seeds 100–102, benchmarks seed 100 only; replication running].** The **input key is the cause**; the random graph alone does nothing and input-gated plasticity alone is small.
 
 | Arm (N = 128) | S3 T64 / T256 | MQAR kv 8 | Joint task: selection P2 / P4, reselection correct / stale, held-out composition |
@@ -235,6 +237,7 @@ S5 is at chance for every model at this budget (published S5 results use ~10⁹ 
 | N1s (reference) | 0.18 / 0.17 | 0.10 | 1.00 / 0.99–1.00, 0.98 / 0.00–0.01, **0.58–0.81** |
 | N4 (input-gated η, λ) | 0.19 / 0.17 | 0.15 | 1.00 / 1.00, 1.00 / 0.00, 0.40–0.70 |
 | N5r (random graph), d 8 / d 16 | 0.19 / 0.17 | – | – |
+| N1k (input key only) | 1.00 / 1.00, T1024 1.00 (3 seeds) | 0.97–0.98 (3 seeds) | 1.00 / 1.00, 0.97–1.00 / 0.00–0.01, 0.81–0.95 |
 | **N5k** (input key + input-gated plasticity, i.e. N4 + key) | **1.00 / 1.00, T1024 1.00 (3 seeds)** | **1.00 (3 seeds)** | **1.00 / 1.00, 1.00 / 0.00, 0.96–1.00** (transplant 0.97–1.00) |
 | **N5** (N4 + N5r + N5k) | **1.00 / 1.00, T1024 1.00 (3 seeds)** | **1.00 (3 seeds; kv 16: 1.00)** | **1.00 / 1.00, 1.00 / 0.00, 0.95–1.00** (transplant 0.95–0.99) |
 | N6 (N5 + bilinear + read gate) | 1.00 / 1.00 (T512 1.00) | 1.00 | 0.97–1.00 / 0.97–1.00, 0.96–1.00 / 0.00, 0.83–0.90 |
