@@ -29,6 +29,8 @@ from torch import nn
 from rdm.medium import Medium, _StepSTE, block_graph, ring_graph
 
 QUERY = 17
+# RLS prior P_0 = I / delta: small delta makes the row solve exact least squares (ridge bias ~delta), first gain ~a/|a|^2.
+RLS_DELTA = 0.01
 # Floor on the per-row now-pattern energy sum_{k in N(i)} c_k^2. The slot change per row is exactly g rho err_i at any
 # norm, but the synapse change scales as 1 / ||c_N(i)||, so a vanishing row would write unboundedly large S entries
 # (crosstalk into stored pairs). Trained rows have >= 0.026 (12 checkpoints), so the floor never binds in practice.
@@ -41,7 +43,7 @@ class Nagare(nn.Module):
                  eta_init: float = 0.5, tag_k: int = 4, hard: bool = False,
                  recommit: str = "state", taps: int = 0, protect: bool = False,
                  dyn: bool = False, key: str = "state", bilinear: int = 0, read_gate: bool = False,
-                 key_active: int = 0):
+                 key_active: int = 0, rls: bool = False):
         super().__init__()
         assert now in ("none", "oracle", "learned")
         N = units
@@ -91,6 +93,11 @@ class Nagare(nn.Module):
         # for tokens whose active units fall in its neighbourhood, so its load drops from P to about P*a*k/N and the
         # per-row rank limit (D6) binds at P ~ N/a instead of P ~ k. Values (the delta target d_t) stay dense.
         self.key_active = key_active if key == "input" else 0
+        # rls (N8, theory D8; proposal A of nagare-research-directions.md): replace the per-row NLMS write with classical
+        # recursive least squares on the row's local key, P_i = (sum a a^T + delta I)^-1, no forgetting in P (retention of S
+        # stays lambda). First write is a full-correction normalized step; later writes are decorrelated, so a row holds k transitions
+        # exactly (the D6 rank bound) instead of interfering below it. Costs N*deg^2 extra state reals.
+        self.rls = rls and key == "input"
         # bilinear r (N6): a rank-r multiplicative term in the activity update, Q[(P_h hbar_t) * (P_d d_t)], where hbar_t is
         # the read slot (the recommitted symbol). With symbol recommit the slot is a code of one of |V| symbols, so the
         # update is a learned table T(state symbol, input) -> next symbol; an additive tanh update cannot express a
@@ -180,7 +187,7 @@ class Nagare(nn.Module):
 
     def step(self, state, d, write: bool = True, decay: bool = True, rel=None, now_read: bool = True,
              now_write: bool = True, d_prev=None):
-        z, S, dp, _ = state
+        z, S, dp, Pm = state
         if self.key == "input":
             dp = torch.zeros_like(d) if dp is None else dp                  # previous drive d_{t-1}
             kd, kdp = (self._sparse(d), self._sparse(dp)) if self.key_active else (d, dp)
@@ -213,7 +220,15 @@ class Nagare(nn.Module):
         if write:
             zn = (kdp if self.key == "input" else z)[:, self.nb]                # (B, N, deg) presynaptic
             norm = 1.0 + (zn * zn).sum(-1)
-            inc = (nn.functional.softplus(self.eta_raw) * eps / norm)[..., None] * zn
+            if self.rls:
+                if Pm is None:
+                    Pm = torch.eye(self.deg).expand(zn.shape[0], self.N, self.deg, self.deg) / RLS_DELTA
+                Pa = (Pm @ zn[..., None]).squeeze(-1)                       # P_i a_i
+                gk = Pa / (1.0 + (zn * Pa).sum(-1))[..., None]               # RLS gain
+                inc = eps[..., None] * gk
+                Pm = Pm - gk[..., None] * Pa[..., None, :]
+            else:
+                inc = (nn.functional.softplus(self.eta_raw) * eps / norm)[..., None] * zn
             if self.dyn in (True, "eta"):
                 inc = torch.sigmoid(d @ self.dw_ev + z @ self.dw_eu + self.dw_eb)[:, None, None] * inc
             if self.protect:
@@ -230,7 +245,7 @@ class Nagare(nn.Module):
                     rate = nn.functional.softplus(self.now_eta_raw) * g / (1.0 + (self.now_c ** 2).sum())
                 inc = inc + (rate * err)[..., None] * cn
             S = S + inc
-        return z1, S, (d if self.key == "input" else None), None
+        return z1, S, (d if self.key == "input" else None), Pm
 
     def forward(self, x, return_state=False, hook=None, think: int = 1):
         B, T = x.shape
@@ -314,6 +329,8 @@ class Nagare(nn.Module):
         f += E                          # retention lambda * S
         f += 3 * E + 4 * N              # main write: zn^2 and row sum (2E), norm and rate (4N), outer product (E)
         f += E                          # S += inc
+        if self.rls:
+            f += 5 * N * self.deg * self.deg   # P a (2Nk^2), rank-one P update (3Nk^2)
         if self.now != "none":
             f += mv + 3 * N             # slot read and beta (1 - g) h into the drive
             f += 4 * N + 4              # gate: two length-N dot products + sigmoid
@@ -324,7 +341,8 @@ class Nagare(nn.Module):
 
     def state_reals(self) -> int:
         # activity z, fast synapses S, and for the input key the previous drive d_{t-1} (N reals)
-        return self.N + self.N * self.deg + (self.N if self.key == "input" else 0)
+        return (self.N + self.N * self.deg + (self.N if self.key == "input" else 0)
+                + (self.N * self.deg * self.deg if self.rls else 0))
 
     def load_medium(self, sd):
         """Load a medium.Medium state dict (arms A2 / A2Nrl / A2Gl); extra buffers are ignored."""
@@ -357,8 +375,10 @@ CORE_ARMS = {
     "N7": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", key_active=4),   # N5k + sparse key (D7)
     "N7a2": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", key_active=2),
     "N7a8": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", key_active=8),
+    "N8": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", rls=True),   # N5k + RLS write (D8)
+    "N8s": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", rls=True, key_active=4),  # + sparse key
     "N5ke": dict(now="learned", gated=True, recommit="symbol", dyn="eta", key="input"),   # key + input-gated write rate only
-    "N5kl": dict(now="learned", gated=True, recommit="symbol", dyn="lam", key="input"),   # key + input-gated retention only                   # input key only: N1s with key="input"
+    "N5kl": dict(now="learned", gated=True, recommit="symbol", dyn="lam", key="input"),   # key + input-gated retention only
     "N6": dict(now="learned", gated=True, recommit="symbol", dyn=True, key="input", topology="random",
                bilinear=64, read_gate=True),            # N5 + bilinear state x input transition + own read gate
     "N6s": dict(now="learned", gated=True, recommit="symbol", bilinear=64, read_gate=True),  # N1s + D5 only

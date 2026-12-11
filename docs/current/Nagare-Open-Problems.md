@@ -8,7 +8,7 @@
 
 | Transformer mechanism | What it buys | Nagare equivalent now | Status [DEV] | The Nagare way (proposal) |
 |---|---|---|---|---|
-| KV cache | every past token individually retrievable | fast synapses $S$, input-keyed (N5k) | 8 pairs 0.999; 32 pairs 0.90 token / 0.02 sequence (Transformer 1.00) | **sparse keys (D7, N7, running)**; capacity law $P\le N/a$ |
+| KV cache | every past token individually retrievable | fast synapses $S$, input-keyed (N5k) | 8 pairs 0.999; 32 pairs 0.90 token / 0.02 sequence (Transformer 1.00) | **sparse keys (D7, N7) + RLS writes (D8, N8), factorial running**; expected-load heuristic $P\lesssim N/a$ with an interior optimum $a^*$ |
 | Attention | content-based selection | input-keyed retrieval + learned gate | MQAR solved at 8 pairs | sparse-key retrieval; separate query and key codes (Q2) |
 | Multi-head attention | several retrieval views at once | none distinct | not established | **several sparse codes on disjoint unit groups** (P3) |
 | Positional encoding | order and distance | history in $z$; retention $\lambda$ | partial | **drifting temporal context** (P4) |
@@ -30,7 +30,7 @@
 
 **Why it fails (D6).** Each fast row stores a linear map from its $k$ local key coordinates, so it holds at most $k$ transitions exactly; at $k=8$ and $P=32$ about 75% of each row's targets are unexplained. Every transition is written, including the useless value→next-key ones, so the load is closer to $2P$.
 
-**The Nagare way (D7).** Recode the key sparsely before it touches the store, as the dentate gyrus does before CA3 (about 2% active) and the fly mushroom body does after a ~40× expansion (about 5% active). With the $a$ largest coordinates kept, a row is engaged with probability $ak/N$, so the exact condition becomes $P\le N/a$: capacity grows with units over code activity, not with in-degree, and the state stays fixed. This is the classical result that sparse patterns raise associative capacity, roughly as $1/(f\ln(1/f))$ for activity fraction $f$ (Tsodyks & Feigel'man 1988; asymptotics in arXiv 2112.06711). It is also what bounds every fixed-state model: recall is limited by state size (Arora et al. 2024), so the goal is the best recall per state real, not an unbounded cache.
+**The Nagare way (D7).** Recode the key sparsely before it touches the store, as the dentate gyrus does before CA3 (about 2% active) and the fly mushroom body does after a ~40× expansion (about 5% active). With the $a$ largest coordinates kept, a row is engaged with probability $ak/N$, so the expected row load becomes about $Pak/N$ and the heuristic condition $P\lesssim N/a$. This is not a guarantee (exact coverage $1-\binom{N-k}{a}/\binom{N}{a}$, overflow from load variance, and fewer rows to rebuild the value as $a$ falls), so the prediction is an optimum $a^*$, not monotone gains (theory D7, corrected). The state stays fixed. This is the classical result that sparse patterns raise associative capacity, roughly as $1/(f\ln(1/f))$ for activity fraction $f$ (Tsodyks & Feigel'man 1988; asymptotics in arXiv 2112.06711). It is also what bounds every fixed-state model: recall is limited by state size (Arora et al. 2024), so the goal is the best recall per state real, not an unbounded cache.
 
 **Tests (running).** N7 ($a=4$), N7a2, N7a8 on 32 pairs; N7 on 8 pairs and on the joint task. Predictions S1–S5 are in theory D7. Running alongside: the degree sweep $(N,k)$ at equal $Nk$ and at fixed $N$ (D6 P1–P2), and the write-rate vs retention split (D6 P3). **Next if D7 holds:** a capacity curve over $P\in\{8,16,32,64,128\}$ for N7 vs Transformer vs Gated DeltaNet at matched state, reporting recall per state real.
 
@@ -75,6 +75,25 @@
 ### P11. Learning across episodes (consolidation)
 
 **The Nagare way.** Complementary learning systems: fast synapses $S$ learn within an episode, slow weights $W$ learn across episodes by replaying what $S$ held, interleaved so old knowledge is not overwritten (McClelland, McNaughton & O'Reilly 1995). **Test:** a stream of episodes sharing a hidden rule; does replay $S\to W$ make later episodes faster without forgetting earlier ones?
+
+### P12. Endogenous addressing (the medium asks its own questions)
+
+**Gap.** Settling (P9) only continues current activity; nothing yet lets the medium *generate* a retrieval request. **The Nagare way.** One addressing law for external and internal queries, $q_t=\mathrm{Sparse}_a(B_d d_t+B_z z_t+B_h h_t)$, read $r=S\,q_t$: with $d_t=0$ the query comes from activity and the held item alone. **Test:** traversal of randomized association graphs, start cued externally, unseen paths, no intermediate tokens; compare with plain settling at equal compute; intervene on $q$ and $S$ to show the path runs through them; block repeated writes from fabricating memory. (Proposal D of `nagare-research-directions.md`.)
+
+### P13. Interference-aware metaplasticity
+
+Sparse keys make conflicting writes rarer; covariance-aware writes make them less damaging. Built as N8 (per-row RLS, theory D8) in a 2×2 factorial with N7, running. Equal-memory control required; diagonal approximation next if full RLS wins. Option from the same proposal: project ordinary writes off the now-key direction (earlier projection arms failed, so diagnostic only).
+
+### P14. Structural plasticity
+
+Under a fixed edge budget, move edges toward rows with persistent unmet demand (high residual, saturated load): $A_{t+1}=\mathcal G(A_t,S_t,z_t)$. Deferred until N7/N8 show whether a better code solves capacity cheaply. Controls: random rewiring at the same rate and a static larger graph; a growing graph counts as growing memory.
+
+## Notes from the external reviews (2026-12-11), adopted
+
+- **Sparse values to match sparse keys (N7 extension):** store a locally recoverable code $m(q)\odot E_\theta(v,q)$ on the rows the key reaches and let the recurrence rebuild the value; risk: different keys for the same value must rebuild the same content.
+- P2 should also test semantically equivalent cues that are geometrically different. P3's hand partition is an engineered baseline, not emergent specialization. P4: repeated items in different contexts. P5: a leak is not a residual; test gradient carry as well as retention. P7: timescales need causal evidence of abstraction levels. P10: surprise is not relevance; predictable but important content must still be kept. P11: the replay generator is unspecified.
+- **Four properties.** Activity (what is happening), plasticity (what experience changes), geometry (what can interact), regulation (what may change). The working question is whether these four suffice for P1–P14, rather than adding a module per problem.
+- The alternate concept `nagare-research-directions.md` maps onto this list: A → P13, B → P1/P2, C → P11/P14, D → P12/P3, E → P6/P7/P8, F → P9/P10/P4. Its experimental order (freeze N5k confirmation; capacity grid with pair count, vocabulary and delay varied separately; report per-write damage and the address Gram spectrum) is adopted.
 
 ## What is not on this list
 

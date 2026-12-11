@@ -230,3 +230,20 @@ def test_sparse_key_keeps_a_units():
     assert ((k != 0).sum(-1) == 4).all() and torch.equal(k[k != 0], v[k != 0])
     with torch.no_grad():
         assert torch.isfinite(m(torch.randint(0, VOCAB, (2, 10)))).all()
+
+
+def test_rls_stores_k_transitions_exactly():
+    m = build_core("N8", VOCAB, OUT, 32)
+    assert m.state_reals() == 32 + 32 * m.deg + 32 + 32 * m.deg ** 2
+    # k orthogonal-ish random keys into one row: RLS recalls each target exactly (no interference below rank k)
+    k = m.deg
+    A = torch.randn(k, k)
+    Pm = torch.eye(k) / 0.01
+    s = torch.zeros(k)
+    v = torch.randn(k)
+    for j in range(k):
+        a = A[j]; Pa = Pm @ a; g = Pa / (1 + a @ Pa)
+        s = s + (v[j] - s @ a) * g; Pm = Pm - torch.outer(g, Pa)
+    assert torch.allclose(A @ s, v, atol=0.05 * v.abs().max())
+    with torch.no_grad():
+        assert torch.isfinite(m(torch.randint(0, VOCAB, (2, 10)))).all()
