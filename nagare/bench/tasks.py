@@ -13,9 +13,14 @@ MQAR (Arora et al. 2023, Zoology, Appendix E.1 Algorithm 1):
 from __future__ import annotations
 
 import itertools
+import sys
 from functools import lru_cache
+from pathlib import Path
 
 import torch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from lm.corpus import sample_windows as _lm_windows  # noqa: E402
 
 IGNORE = -100
 
@@ -41,6 +46,15 @@ def group(name: str):
         for j, b in enumerate(els):
             mul[i, j] = idx[tuple(a[b[k]] for k in range(len(a)))]
     return els, mul
+
+
+def lm_text(n: int, T: int, g: torch.Generator, split: str = "train"):
+    """Byte-level next-token windows from the LM corpus (vocab 256).
+
+    x (n, T-1) bytes, y (n, T-1) next bytes. Train/test regions are disjoint
+    by manifest construction; the guard gap exceeds any window length.
+    """
+    return _lm_windows(n, T, g, split)
 
 
 def word_problem(n: int, T: int, g: torch.Generator, name: str = "S5"):

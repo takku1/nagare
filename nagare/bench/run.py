@@ -19,7 +19,7 @@ from torch import nn
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from bench.tasks import IGNORE, group, mqar, word_problem  # noqa: E402
+from bench.tasks import IGNORE, group, lm_text, mqar, word_problem  # noqa: E402
 from rdm.baselines import GDNLayer  # noqa: E402
 from rdm.core import CORE_ARMS, build_core  # noqa: E402
 
@@ -96,15 +96,17 @@ def make(spec, vocab, out):
     raise ValueError(spec)
 
 
-def batch(task, n, T, g, a):
+def batch(task, n, T, g, a, split="train"):
     if task == "mqar":
         return mqar(n, T, a.kv, g, a.vocab)
+    if task == "lm":
+        return lm_text(n, T + 1, g, split)
     return word_problem(n, T, g, task.upper())
 
 
 def evaluate(m, task, T, seed, a, n=512):
     g = torch.Generator().manual_seed(50_000 + seed + T)
-    x, y = batch(task, n, T, g, a)
+    x, y = batch(task, n, T, g, a, split="test")
     device = next(m.parameters()).device
     with torch.no_grad():
         p = torch.cat([m.forward_seq(x[i:i + 128].to(device)).argmax(-1).cpu() for i in range(0, n, 128)])
@@ -116,7 +118,7 @@ def evaluate(m, task, T, seed, a, n=512):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("task", choices=["s3", "a5", "s5", "mqar"])
+    ap.add_argument("task", choices=["s3", "a5", "s5", "mqar", "lm"])
     ap.add_argument("model")
     ap.add_argument("seed", type=int)
     ap.add_argument("--steps", type=int, default=3000)
@@ -132,6 +134,8 @@ def main():
     a = ap.parse_args()
     if a.task == "mqar":
         vocab = out = a.vocab
+    elif a.task == "lm":
+        vocab = out = 256
     else:
         vocab = out = len(group(a.task.upper())[0])
     torch.manual_seed(a.seed)
