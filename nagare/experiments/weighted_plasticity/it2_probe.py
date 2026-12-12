@@ -76,6 +76,9 @@ def run_arm(model, args, gen_kw, n=64, seed=70000):
     x, y, role = gen_study(n, args["train_len"], args["kv"], g, args["vocab"], **gen_kw)
     state = model.init_state(n)
     stats = defaultdict(lambda: defaultdict(float))
+    samples = defaultdict(list)
+    from collections import defaultdict as dd
+    tokstats = dd(lambda: dd(lambda: [0.0, 0]))
     correct = total = 0
     for t in range(x.shape[1]):
         z, store, previous, covariance = state
@@ -97,10 +100,27 @@ def run_arm(model, args, gen_kw, n=64, seed=70000):
             e["weight_sum"] += weight[mask].sum().item()
             e["key_energy"] += energy[mask].sum().item()
             e["accepted_key_energy"] += (weight[mask] * energy[mask]).sum().item()
+            wvals = weight[mask].detach().cpu().tolist()
+            samples[name].extend(wvals)
+            for tok_id, wval in zip(x[mask, t].tolist(), wvals):
+                te = tokstats[name][tok_id]
+                te[0] += wval
+                te[1] += 1
         state = next_state
-    return {"token_accuracy": correct / total,
-            "roles": {k: {"count": int(v["count"]), "mean_gate": v["weight_sum"] / v["count"]}
-                      for k, v in stats.items()}}
+    import numpy as np
+    roles = {}
+    for k, v in stats.items():
+        a = np.array(samples[k])
+        roles[k] = {"count": int(v["count"]), "mean_gate": v["weight_sum"] / v["count"],
+                    "std_gate": float(a.std()),
+                    "quantiles_0_25_50_75_100": [float(q) for q in np.quantile(a, [0, .25, .5, .75, 1])],
+                    "frac_open_gt_09": float((a > 0.9).mean()),
+                    "frac_closed_lt_01": float((a < 0.1).mean())}
+    pertoken = {k: {str(tok): round(s / c, 4) for tok, (s, c) in d.items() if c > 0}
+                for k, d in tokstats.items()
+                if k in ("start", "pair_completing", "pair_opening")}
+    return {"token_accuracy": correct / total, "roles": roles,
+            "per_token_study_gate_mean": pertoken}
 
 
 @torch.no_grad()

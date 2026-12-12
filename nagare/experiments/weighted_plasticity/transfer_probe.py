@@ -43,7 +43,11 @@ def mqar_swapped(n, T, D, g, vocab=8192, alpha=0.1):
 
 
 @torch.no_grad()
-def probe(directory, n=64, seed_offset=0):
+def probe(directory, n=64, seed_offset=0, clamp="none"):
+    """clamp applies to the remapped arm only: force gate open on pair-
+    completing study moves ('completing') or every study move ('study').
+    Diagnostic intervention (no learning): separates gate rejection as the
+    blocker from downstream direction-lock in storage/retrieval."""
     manifest = json.loads((directory / "manifest.json").read_text())
     args = manifest["args"]
     model = build_model(args["model"], args["vocab"])
@@ -66,10 +70,13 @@ def probe(directory, n=64, seed_offset=0):
             if t < 2 * kv:
                 if t == 0:
                     role[:] = 0  # study start
-                elif label == "original":
-                    role[:] = 1 if t % 2 else 2  # odd t: k->v completes
                 else:
-                    role[:] = 2 if t % 2 else 1  # odd t: v->k completes; mirror codes
+                    # Completion is positional (second token of a pair), not
+                    # directional: odd t completes in BOTH orders. A 2026-12-12
+                    # audit caught this arm mirroring the codes with the token
+                    # order; see test_probe_labels.py. Do not reintroduce label
+                    # mirroring here.
+                    role[:] = 1 if t % 2 else 2
             else:
                 role[y[:, t] != IGNORE] = 3
                 if t:
@@ -78,7 +85,20 @@ def probe(directory, n=64, seed_offset=0):
             names = {0: "start", 1: "pair_completing", 2: "pair_opening",
                      3: "query", 4: "filler_to_filler", 5: "nonfiller_to_filler"}
             energy = previous.square().sum(-1)
-            next_state = model.step(state, drive)
+            force = clamp != "none" and label == "remapped" and t < 2 * kv and (
+                clamp == "study" or bool((role == 1).all()))
+            if force:
+                # Diagnostic force-write: saturate the shared write-gate bias
+                # for this uniform-role step, then restore. Changes the S
+                # trajectory (real intervention); learns nothing.
+                saved = model.dw_eb.detach().clone()
+                # Measured gate-dot range on this checkpoint is |.|<=9.3, so
+                # +25 saturates the sigmoid (>=15.7 preactivation) on every sample.
+                model.dw_eb.data.fill_(25.0)
+                next_state = model.step(state, drive)
+                model.dw_eb.data.copy_(saved)
+            else:
+                next_state = model.step(state, drive)
             predicted = model.out(next_state[0]).argmax(-1)
             queried = y[:, t] != IGNORE
             correct += int(((predicted == y[:, t]) & queried).sum())
@@ -98,7 +118,7 @@ def probe(directory, n=64, seed_offset=0):
                         "key_energy": v["key_energy"],
                         "accepted_key_energy": v["accepted_key_energy"]}
                  for name, v in stats.items()}
-        out[label] = {"token_accuracy": correct / total, "roles": roles}
+        out[label] = {"token_accuracy": correct / total, "roles": roles, "clamp": clamp if label == "remapped" else "none"}
     return {"model": args["model"], "seed": args["seed"], "episodes": n,
             "scope": "frozen-checkpoint transfer probe; remapped shares statistics, flips surface order",
             **out}
@@ -109,9 +129,10 @@ if __name__ == "__main__":
     parser.add_argument("--directory", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--episodes", type=int, default=64)
+    parser.add_argument("--clamp", choices=("none", "completing", "study"), default="none")
     args = parser.parse_args()
     torch.set_num_threads(1)
-    result = probe(args.directory, n=args.episodes)
+    result = probe(args.directory, n=args.episodes, clamp=args.clamp)
     args.output.write_text(json.dumps(result, indent=2), encoding="utf-8")
     for label in ("original", "remapped"):
         r = result[label]
