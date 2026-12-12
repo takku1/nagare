@@ -47,3 +47,19 @@ Working brief: `Nagare-Research-Mandate.md`. Reference architecture (N5k) stays 
 **Iteration 3 (revised; gate-only retraining DEPRIORITIZED).** Interpretive matrix for the proposed retrain: success would show the gate *can* re-adapt, not that embeddings are innocent (frozen readout and direction-locked storage stay as confounds); failure would be ambiguous across optimization, frozen readout, and storage direction. The clamp result already answers the cheaper question (gate is not the sole cause), so retraining now buys little. Next highest-value step under the mandate: P15/L2 stripping (offline spectral work, CPU-only) or the k/P pair-count sweep design — no new full-budget training proposed at this time.
 
 **Next after Q1.** P15/L2 stripping (remove axiom checks / 4-D selection from table recovery one at a time); k/P pair-count sweep design. Queued, not started.
+
+## Iteration 3 (2026-12-12): L2 prior-stripping cut 1 + runtime profile + competitive prereqs
+
+**Candidate pricing (from repo state, before spending).** k/P sweep needs new full-budget training (no P≠32 hard-MQAR rows exist; GPU campaign controller was stopped; ~13 GPU-min/run) — deferred, design recorded below. Gate-only retrain stays deprioritized (clamp answered the cheaper question). L2 tabulation and runtime profiling cost CPU minutes with no training — executed.
+
+**1. Discovered (L2, `l2_robustness.py`, `l2_robustness.json`).** Cluster dimensions mirror the irrep decomposition exactly (A5: 1,3×6,4×4,5×5; S5: 1×2,4×8,5×10,6×6), and a faithful 4-D cluster is found for 20/20 commutant seeds on all six tables — recovery is robust, not lucky. But faithful clusters exist in dims [3,4,5] (A5) and [4,5,6] (S5): faithfulness+closure alone do NOT select the compiled 4-D rep, and smallest-faithful would pick the 3-D irrep for A5. So the dim==4 filter is load-bearing for selecting the standard representation; the remaining supplied kernel is the commutant construction itself plus the Latin/identity/associativity validation. The Latin/identity/associativity asserts are pure validators (removing them changes no output on valid tables) — the next real cut is partial/noisy tables, not assert removal.
+
+**2. Eliminated.** "Recovery depended on a lucky commutant seed" (20/20 refutes); "minimality recovers the compiled rep" (min faithful dim is 3≠4 for A5); "dim==4 is redundant given faithfulness" (multiple faithful dims coexist).
+
+**3. Uncertain.** Whether the commutant idea can be motivated without representation theory; partial-table recovery threshold; k/P knee shape (no data yet).
+
+**4. Objective improved.** Scientific understanding (learnability mapping) + efficiency (runtime baseline). No capability or generalization gain claimed.
+
+**5. Competitive position.** Reference eval profile (`runtime_profile_d32_cpu.json`): 14.8k tok/s eval, 3.9 ms/step at batch 64, CPU single-thread fp32, 280,838 params. Training throughput not yet profiled. Framework status: matched baselines exist in `bench/run.py` (GRU/LSTM/GatedDeltaNet/Transformer, identical data+seeds); no external/LM harness exists — `brain/` holds mixed-language public-domain books with no tokenizer or data pipeline, so micro-LM prerequisites are tokenizer + corpus pipeline + LM head + held-out protocol, all unbuilt.
+
+**6. Next + cost.** (a) k/P sweep design: P∈{8,16,48} × d∈{8,16,32} at 3000-step/batch-64 on GPU ≈ 9 runs × ~13 min — needs GPU campaign relaunch (approval required; this is the substantial-compute gate). (b) L2 partial-table cut: mask X% of table entries, test recovery vs completion — CPU-only, no approval needed. (b) runs next; (a) waits for approval.
