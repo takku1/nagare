@@ -129,6 +129,8 @@ def main():
     ap.add_argument("--kv", type=int, default=8)
     ap.add_argument("--vocab", type=int, default=8192)
     ap.add_argument("--out", default="bench")
+    ap.add_argument("--save", default=None,
+                    help="optional path prefix for torch.save of final model state (eval ablations)")
     ap.add_argument("--curriculum", type=float, default=0.0,
                     help="fraction of steps over which the training length grows from 2 to --train-len (0 = off)")
     a = ap.parse_args()
@@ -156,6 +158,8 @@ def main():
         opt.zero_grad(); loss.backward()
         nn.utils.clip_grad_norm_(m.parameters(), 1.0)
         opt.step(); sched.step()
+    if a.save:
+        torch.save(m.state_dict(), a.save)
     m.eval()
     res = {}
     for T in (int(v) for v in a.test_lens.split(",")):
