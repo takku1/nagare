@@ -98,20 +98,28 @@ def main():
     ap.add_argument("--batch", type=int, default=32)
     ap.add_argument("--train-len", type=int, default=64)
     ap.add_argument("--probe-every", type=int, default=100)
+    ap.add_argument("--a2-nowrite", action="store_true",
+                    help="consolidation probe: relearn A in phase A2 with writes disabled")
+    ap.add_argument("--arms", default="all",
+                    help="comma list among intact,nowrite,gru; default all (use intact for the consolidation probe)")
     args = ap.parse_args()
     torch.set_num_threads(1)
     setA, setB = fixed_sets()
     result = {"scope": "E2 A-B-A savings; fixed disjoint pair-sets, native-dynamics eval",
               "design": {"steps_per_phase": args.steps, "pairs_per_set": 32, "vocab": 1024}}
+    want = set(args.arms.split(",")) if args.arms != "all" else None
     for spec, label, no_write in (("N5k:64", "n5k_intact", False),
                                   ("N5k:64", "n5k_nowrite", True),
                                   ("GRU:64", "gru", False)):
+        if want is not None and label not in want:
+            continue
         torch.manual_seed(100)
         m = make(spec, 1024, 1024)
         curves = {}
         t0 = time.time()
         for phase, ps, seed in (("A1", setA, 1000), ("B", setB, 2000), ("A2", setA, 3000)):
-            curves[phase] = train(m, ps, args.steps, args.batch, args.train_len, seed, no_write,
+            nw = no_write or (args.a2_nowrite and phase == "A2")
+            curves[phase] = train(m, ps, args.steps, args.batch, args.train_len, seed, nw,
                                   args.probe_every)
         m.eval()
         result[label] = {"curves": curves, "seconds": round(time.time() - t0, 1),

@@ -76,6 +76,8 @@ def main():
     ap.add_argument("--probe-every", type=int, default=100)
     ap.add_argument("--prior", choices=("same", "unrelated"), default="same",
                     help="same: standard-A then flipped-A; unrelated: standard-B then flipped-A")
+    # NOTE: each train_on call builds a fresh AdamW, so phase 2 always starts
+    # with reset optimizer state; no carryover confound by construction.
     args = ap.parse_args()
     torch.set_num_threads(1)
     setA, setB = fixed_sets()

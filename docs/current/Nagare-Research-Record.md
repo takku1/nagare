@@ -141,11 +141,23 @@ Working brief: `Nagare-Research-Mandate.md`. Reference architecture (N5k) stays 
 
 **2. Eliminated.** "Gate re-specialization causes forgetting" (frozen gate forgets equally); "B's trace is erased" (intact dynamics retrieve it at 0.63); "a learned gate is needed for acquisition" (static random gate learns all phases to 1.0 — with the E2 caveat that the learned gate does accelerate transfer to novel sets, 0.61 vs 0.03 at B[25]).
 
-**3. Uncertain.** Whether B's dynamics-dependent trace can be converted into dynamics-independent storage (the consolidation question, now precisely posed); whether the static gate's lower interference generalizes; optimizer-state confound on all transfer-speed claims (reset control queued).
+**3. Uncertain.** Whether B's dynamics-dependent trace can be converted into dynamics-independent storage (the consolidation question, now precisely posed); whether the static gate's lower interference generalizes. Resolved by code inspection (no run needed): every training phase builds a fresh AdamW, so all transfer-speed comparisons already start phase 2 with reset optimizer state — the warmup-vs-knowledge split (E3: 0.45 general vs 0.27 relevance-specific) is about weights, not optimizer carryover. Queued reset control cancelled as redundant.
 
 **4/5. Objectives and position.** The lifecycle now has measured stages: acquisition (all arms), stabilization (A: dynamics-independent; B: dynamics-dependent only), coexistence (fails: B overwritten), reactivation (works via plasticity, fails without it). No arm demonstrates consolidation of B or multi-set coexistence. The missing CLS leg diagnosis stands: with the fast store wiped per episode and the gate frozen out as the cause, the overwrite happens in slow weights during plastic B-phase training.
 
 **6. Next + cost.** Optimizer-reset transfer control (separates warmup from knowledge; rerun E3 arms with fresh Adam state; CPU, ~20 min). Then a consolidation probe proper: does B survive if A2 is trained with writes disabled (reuse without overwriting)? Both cheap; no campaigns; sweep parked.
+
+## Iteration 10 (2026-12-12): consolidation probe — A2 with writes disabled
+
+**1. Discovered (`e2_savings.py --arms n5k_intact --a2-nowrite`, `e2_consolidation.json`).** Relearning A without writes still reaches 1.0 — but B ends at 0.03, far worse than intact A2's 0.63. Disabling writes does NOT save B; the overwrite happens in slow weights regardless, and removing the fast path makes it total. Inverted reading: fast plasticity during relearning partially SHIELDS old knowledge (0.63 retained vs 0.03 without it), even though it also drives acquisition that ultimately displaces B. The "reuse without overwriting by gating plasticity" hypothesis is refuted in this form; the shield hypothesis (fast weights absorb relearning that would otherwise fully overwrite slow weights) replaces it.
+
+**2. Eliminated.** "Write activity during A2 causes the forgetting" (no-write A2 forgets more); "slow weights alone retain B under relearning pressure" (0.03 without writes).
+
+**3. Uncertain.** Whether the shield effect scales (partial B protection vs full coexistence); what fraction of relearning the fast path absorbs; whether capped/plasticity-limited A2 preserves B while still re-acquiring A.
+
+**4/5. Objectives and position.** First result where the adaptive machinery's net effect on preservation is positive relative to the non-plastic control of the same relearning — though absolute retention (0.63) still trails the no-write-from-scratch arm's 1.0/1.0. The tradeoff sharpens: plasticity accelerates acquisition AND cushions forgetting, but causes the interference it cushions against. No architectural change proposed; the mechanism to understand is now the division of relearning between fast absorption and slow overwrite.
+
+**6. Next + cost.** Partial-plasticity A2 (cap write magnitude rather than binary on/off; tests the shield dose-response; CPU). Then revisit whether any coexistence regime exists. No campaigns; sweep parked.
 
 ## Iteration 7 (2026-12-12): E1 regime shift (EN→DE bytes)
 
