@@ -131,6 +131,9 @@ def main():
     ap.add_argument("--out", default="bench")
     ap.add_argument("--save", default=None,
                     help="optional path prefix for torch.save of final model state (eval ablations)")
+    ap.add_argument("--curve", default=None,
+                    help="optional jsonl path receiving {step, loss_nats, seconds} every --curve-every steps")
+    ap.add_argument("--curve-every", type=int, default=500)
     ap.add_argument("--curriculum", type=float, default=0.0,
                     help="fraction of steps over which the training length grows from 2 to --train-len (0 = off)")
     a = ap.parse_args()
@@ -158,6 +161,11 @@ def main():
         opt.zero_grad(); loss.backward()
         nn.utils.clip_grad_norm_(m.parameters(), 1.0)
         opt.step(); sched.step()
+        if a.curve and ((i + 1) % a.curve_every == 0 or i + 1 == a.steps):
+            with (ROOT / "results" / f"{a.curve}.jsonl").open("a") as f:
+                f.write(json.dumps({"step": i + 1, "loss_nats": float(loss.detach()),
+                                    "bits_per_byte": float(loss.detach()) / 0.6931471805599453,
+                                    "seconds": round(time.time() - t0, 1)}) + "\n")
     if a.save:
         torch.save(m.state_dict(), a.save)
     m.eval()
