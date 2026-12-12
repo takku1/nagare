@@ -32,7 +32,9 @@
 
 **Completed degree/coding tests [DEV].** At fixed N=128, k=8/16/32 gives 89.81/99.44/99.969% token and 2.34/83.01/99.023% sequence on seed 100. At roughly equal Nk, 256??4 collapses to 45.11% token while degrees 8???30 reach 88???91%; a minimum useful local degree matters. Sparse keys a=2/4/8 give 54.22/74.26/87.33%, all below dense N5k on hard MQAR. The expected engagement formula is correct, but sparse load reduction did not yield the predicted accuracy advantage. Preserve those negative outcomes rather than continuing to call N7 the preferred solution.
 
-**Plasticity correction and next tests (D8???D9).** Original N8 updates inverse curvature using observations its memory gate rejects. N8w weights both equations consistently and uses the retained-state residual. It improves the 600-step acquisition screen on all three development seeds, but equal-total-state degree-72 NLMS also reaches ceiling on seed 100. Thus the next test is the full 3,000-step, batch-64 hard-MQAR comparison at 9,472 dynamic reals, alongside independent degree-16/32 replications. Those runs are active in `nagare/results/weighted_plasticity/`; original N8/N8s hard results are still pending. Do not duplicate the campaign. Then measure capacity across more pair counts and lengths, with matched state, effective parameters and baseline training.
+**Plasticity correction and decided tests (D8???D9).** Original N8 updates inverse curvature using observations its memory gate rejects. N8w weights both equations consistently and uses the retained-state residual. It improves the 600-step acquisition screen on all three development seeds, but equal-total-state degree-72 NLMS also reaches ceiling on seed 100. The full 3,000-step, batch-64 hard-MQAR comparison has now completed on seed 100 (cuda graph backend, `Nagare-Capacity-Results.md`): N8/N8s bench rows 90???91 give 49.04%/0% and 90.15%/2.93%; N8w reaches 79.83%/0% against degree-72 NLMS at 100%/100% with identical parameter counts (280,838), and degree-32 N5k at 99.97%/99.02% with less than half the state. The RLS state-efficiency advantage is therefore **refuted at these settings** (single development seed), not merely unestablished; the screen-level N8w ceiling does not transfer to hard MQAR. The CPU degree-16/32 seed-101/102 replications stalled without log progress and their processes were stopped on 2026-12-12; partial logs are retained, relaunch cleanly rather than resuming. Next: capacity across more pair counts and lengths, with matched state, effective parameters and baseline training.
+
+**Threshold hypothesis (testable).** Per-row exact storage of arbitrary targets needs key-row-rank P, hence P???k for a row acting alone; but k=16 reaches 83% sequence at P=32, so rows do not act alone and learned value codes share constraints across rows. The knee (k=8: 2%, k=16: 83%, k=32: 99%) predicts a transition at k???c??P with c<1 under distributed coding. Falsification: vary the pair count P at fixed k; the knee must move with P. If it stays at absolute k, the constraint is row-local rank, not load ratio. Heterogeneous-pair-count workloads (some rows overloaded, some idle) then test whether a fixed edge budget can be redistributed by demand (P14).
 
 ### P2. Selection by content, not by the exact token
 
@@ -88,7 +90,21 @@ Sparse keys make conflicting writes rarer; covariance-aware writes make them les
 
 ### P14. Structural plasticity
 
-Under a fixed edge budget, move edges toward rows with persistent unmet demand (high residual, saturated load): $A_{t+1}=\mathcal G(A_t,S_t,z_t)$. Deferred until N7/N8 show whether a better code solves capacity cheaply. Controls: random rewiring at the same rate and a static larger graph; a growing graph counts as growing memory.
+Under a fixed edge budget, move edges toward rows with persistent unmet demand (high residual, saturated load): $A_{t+1}=\mathcal G(A_t,S_t,z_t)$. Deferred until N7/N8 show whether a better code solves capacity cheaply. Controls: random rewiring at the same rate and a static larger graph; a growing graph counts as growing memory. First discriminating workload: heterogeneous pair counts, where uniform allocation wastes edges on idle rows and an oracle reallocation wins; compare uniform, random and demand-driven rewiring at identical budgets.
+
+### P15. Staged algebraic-structure learning (from the D14 group witness)
+
+End-to-end A5/S5 training is at chance, but the compiled witness gives a known solution inside N6s to measure against. Supply strictly less at each stage and locate where learning breaks; each stage gets held-out tests and a matched conventional control (finite-state lookup on the same labels).
+
+| Stage | Supplied | Must be learned | Status |
+|---|---|---|---|
+| L0 | Representation and multiplication | Nothing; capability witness | Done (D14, `group_ceiling_certified.json`) |
+| L1 | Representation | Transformation from transition labels | Open |
+| L2 | Multiplication mechanism | Representation from relabeled table | Partially probed: `group_from_table` recovers codes, but with group-axiom checks, spectral prior and offline compiler supplied |
+| L3 | Bilinear architecture only | Both, from labels alone | Open |
+| L4 | Sequential demonstrations only | Both, with runtime acquisition | Open; this is the emergence target |
+
+Diagnostics, not training losses (supplying structure as a loss begs the question): representation-homomorphism residual $\|\Phi(ab)-F_\theta(\Phi(a),\Phi(b))\|$ and associativity residual $\|F_\theta(F_\theta(x,y),z)-F_\theta(x,F_\theta(y,z))\|$ against the compiled reference, measured without requiring identical coordinates. L2 is the next run: strip the axiom checks and the 4-dimensional selection one at a time and record which removal breaks recovery.
 
 ## Notes from the external reviews (2026-12-11), adopted
 
