@@ -37,10 +37,10 @@ class RNNTagger(nn.Module):
 
 
 class GDNTagger(nn.Module):
-    def __init__(self, vocab, out, d, dk, layers):
+    def __init__(self, vocab, out, d, dk, layers, *, retention_init=None, rank_one=False):
         super().__init__()
         self.E = nn.Embedding(vocab, d)
-        self.layers = nn.ModuleList([GDNLayer(d, dk) for _ in range(layers)])
+        self.layers = nn.ModuleList([GDNLayer(d, dk, retention_init=retention_init, rank_one=rank_one) for _ in range(layers)])
         self.proj = nn.ModuleList([nn.Linear(dk, d) for _ in range(layers)])
         self.mlp = nn.ModuleList([nn.Sequential(nn.LayerNorm(d), nn.Linear(d, 2 * d), nn.GELU(), nn.Linear(2 * d, d))
                                   for _ in range(layers)])
@@ -69,8 +69,8 @@ class TFTagger(nn.Module):
 
     def forward_seq(self, x):
         T = x.shape[1]
-        mask = torch.triu(torch.full((T, T), float("-inf")), 1)
-        h = self.E(x) + self.P(torch.arange(T))[None]
+        mask = torch.triu(torch.full((T, T), float("-inf"), device=x.device), 1)
+        h = self.E(x) + self.P(torch.arange(T, device=x.device))[None]
         return self.out(self.tf(h, mask=mask, is_causal=True))
 
 
@@ -86,6 +86,11 @@ def make(spec, vocab, out):
         return RNNTagger(vocab, out, a[0], kind)
     if kind == "GDN":
         return GDNTagger(vocab, out, *a)
+    if kind == "GDNi":
+        # Initialization control, not a claim to reproduce the official implementation.
+        model = GDNTagger(vocab, out, *a, retention_init=.999, rank_one=True)
+        model.state += a[2] * 9 * a[1]  # causal width-4 q/k/v convolution cache
+        return model
     if kind == "TF":
         return TFTagger(vocab, out, *a)
     raise ValueError(spec)
@@ -100,8 +105,9 @@ def batch(task, n, T, g, a):
 def evaluate(m, task, T, seed, a, n=512):
     g = torch.Generator().manual_seed(50_000 + seed + T)
     x, y = batch(task, n, T, g, a)
+    device = next(m.parameters()).device
     with torch.no_grad():
-        p = torch.cat([m.forward_seq(x[i:i + 128]).argmax(-1) for i in range(0, n, 128)])
+        p = torch.cat([m.forward_seq(x[i:i + 128].to(device)).argmax(-1).cpu() for i in range(0, n, 128)])
     lab = y != IGNORE
     tok = float(((p == y) & lab).sum() / lab.sum())
     seq = float(((p == y) | ~lab).all(1).float().mean())
@@ -150,12 +156,12 @@ def main():
     res = {}
     for T in (int(v) for v in a.test_lens.split(",")):
         res[T] = evaluate(m, a.task, T, a.seed, a)
-    row = dict(task=a.task, model=a.model, seed=a.seed, steps=a.steps, lr=a.lr, train_len=a.train_len, kv=a.kv, curriculum=a.curriculum,
+    row = dict(task=a.task, model=a.model, seed=a.seed, steps=a.steps, batch=a.batch, lr=a.lr, train_len=a.train_len, kv=a.kv, curriculum=a.curriculum,
                vocab=vocab, params=params, state=getattr(m, "state", None), final_loss=float(loss.detach()),
                acc={str(T): {"token": r[0], "sequence": r[1]} for T, r in res.items()}, seconds=round(time.time() - t0))
     with (ROOT / "results" / f"{a.out}.jsonl").open("a") as f:
         f.write(json.dumps(row) + "\n")
-    print(a.task, a.model, f"s{a.seed}", f"params {params}", f"loss {float(loss):.3f}",
+    print(a.task, a.model, f"s{a.seed}", f"params {params}", f"loss {float(loss.detach()):.3f}",
           " ".join(f"T{T} tok {r[0]:.3f} seq {r[1]:.3f}" for T, r in res.items()), f"{row['seconds']}s", flush=True)
 
 

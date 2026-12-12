@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "name": "nagare-local-math-checks",
+  "story": "Keep deterministic mathematical checks cheap enough to rerun during research. These are local measurements, not enforced limits or benchmark accuracy evidence.",
+  "budgets": {"peak_memory_bytes": "512MiB", "wall_seconds": "15s"},
+  "rules": ["The verifier must finish with the same stdout for every repetition."],
+  "hints": ["The workload checks sparse support and linear algebra without importing the training system."]
+}

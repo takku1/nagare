@@ -232,18 +232,20 @@ def test_sparse_key_keeps_a_units():
         assert torch.isfinite(m(torch.randint(0, VOCAB, (2, 10)))).all()
 
 
-def test_rls_stores_k_transitions_exactly():
+def test_rls_ridge_loop_and_model_smoke():
     m = build_core("N8", VOCAB, OUT, 32)
     assert m.state_reals() == 32 + 32 * m.deg + 32 + 32 * m.deg ** 2
-    # k orthogonal-ish random keys into one row: RLS recalls each target exactly (no interference below rank k)
+    # Unmodified ridge RLS equals batch ridge, not exact interpolation at finite ridge.
+    torch.manual_seed(928)
     k = m.deg
-    A = torch.randn(k, k)
-    Pm = torch.eye(k) / 0.01
-    s = torch.zeros(k)
-    v = torch.randn(k)
+    A = torch.randn(k, k, dtype=torch.float64)
+    Pm = torch.eye(k, dtype=torch.float64) / 0.01
+    s = torch.zeros(k, dtype=torch.float64)
+    v = torch.randn(k, dtype=torch.float64)
     for j in range(k):
         a = A[j]; Pa = Pm @ a; g = Pa / (1 + a @ Pa)
         s = s + (v[j] - s @ a) * g; Pm = Pm - torch.outer(g, Pa)
-    assert torch.allclose(A @ s, v, atol=0.05 * v.abs().max())
+    expected = torch.linalg.solve(A.T @ A + .01 * torch.eye(k, dtype=torch.float64), A.T @ v)
+    torch.testing.assert_close(s, expected, atol=1e-10, rtol=1e-10)
     with torch.no_grad():
         assert torch.isfinite(m(torch.randint(0, VOCAB, (2, 10)))).all()

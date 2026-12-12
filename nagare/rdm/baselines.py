@@ -35,12 +35,19 @@ class GRUNet(nn.Module):
 
 
 class GDNLayer(nn.Module):
-    def __init__(self, d_in, dk):
+    def __init__(self, d_in, dk, *, retention_init=None, rank_one=False):
         super().__init__()
         self.qkv = nn.Linear(d_in, 3 * dk, bias=False)
         self.conv = nn.Conv1d(3 * dk, 3 * dk, 4, groups=3 * dk, padding=3)
         self.ab = nn.Linear(d_in, 2)
+        if retention_init is not None:
+            if not 0 < retention_init < 1:
+                raise ValueError("retention_init must lie strictly between zero and one")
+            with torch.no_grad():
+                self.ab.weight[0].zero_()
+                self.ab.bias[0].copy_(torch.logit(torch.tensor(retention_init)))
         self.dk = dk
+        self.rank_one = rank_one
 
     def forward(self, x):
         B, T, _ = x.shape
@@ -55,7 +62,12 @@ class GDNLayer(nn.Module):
         outs = []
         for t in range(T):
             kt, vt = k[:, t], v[:, t]
-            S = a[:, t] * (S @ (I - b[:, t] * kt[:, :, None] * kt[:, None, :])) + b[:, t] * vt[:, :, None] * kt[:, None, :]
+            if self.rank_one:
+                retained = a[:, t] * S
+                prediction = torch.bmm(retained, kt[:, :, None]).squeeze(-1)
+                S = retained + b[:, t] * (vt - prediction)[:, :, None] * kt[:, None, :]
+            else:
+                S = a[:, t] * (S @ (I - b[:, t] * kt[:, :, None] * kt[:, None, :])) + b[:, t] * vt[:, :, None] * kt[:, None, :]
             outs.append(torch.einsum("bij,bj->bi", S, q[:, t]))
         return torch.stack(outs, 1), S
 

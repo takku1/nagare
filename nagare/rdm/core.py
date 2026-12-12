@@ -16,8 +16,8 @@ For N = 64, deg = 8 this is 8x less state and transmission work than medium.py. 
 medium.Medium, so a Medium state dict of arm A2 / A2Nrl / A2Gl loads here, and tests/test_core.py checks the
 two produce the same outputs and gradients.
 
-State per sequence: z (N), S (N * deg), and nothing else (m, abar of medium.py are unused by these arms;
-they are kept as None slots so medium-style hooks (z, S, m, abar) still unpack).
+State per sequence: z (N), S (N * deg), previous drive (N) for input-keyed arms,
+and inverse-curvature matrices (N * deg^2) for the experimental N8 arms.
 """
 from __future__ import annotations
 
@@ -95,7 +95,8 @@ class Nagare(nn.Module):
         # rls (N8, theory D8; proposal A of nagare-research-directions.md): replace the per-row NLMS write with classical
         # recursive least squares on the row's local key, P_i = (sum a a^T + delta I)^-1, no forgetting in P (retention of S
         # stays lambda). First write is a full-correction normalized step; later writes are decorrelated, so a row holds k transitions
-        # exactly (the D6 rank bound) instead of interfering below it. Costs N*deg^2 extra state reals.
+        # approximately in the unmodified, well-conditioned small-ridge case. The actual gate/retention/NOW modifications
+        # break the classical batch-LS equivalence (theory D8-D9). Costs N*deg^2 extra state reals.
         self.rls = rls and key == "input"
         # bilinear r (N6): a rank-r multiplicative term in the activity update, Q[(P_h hbar_t) * (P_d d_t)], where hbar_t is
         # the read slot (the recommitted symbol). With symbol recommit the slot is a code of one of |V| symbols, so the
@@ -143,7 +144,7 @@ class Nagare(nn.Module):
 
     # -- edge algebra -------------------------------------------------------------------------
     def w_edges(self):
-        return self.W[torch.arange(self.N)[:, None], self.nb]                 # (N, deg)
+        return self.W[torch.arange(self.N, device=self.W.device)[:, None], self.nb]  # (N, deg)
 
     def mv(self, S, v):
         """((W + S) * A) v for v of shape (B, N) or (N,): sparse, per row over its deg neighbours."""
@@ -162,7 +163,7 @@ class Nagare(nn.Module):
 
     def gate(self, z, d, rel, d_prev=None):
         if self.now == "oracle":
-            g = rel if rel is not None else torch.zeros(z.shape[0])
+            g = rel if rel is not None else z.new_zeros(z.shape[0])
             return g[:, None].expand_as(z)
         if self.gated:
             logit = d @ self.ng_v + z @ self.ng_u + self.ng_c
@@ -182,7 +183,7 @@ class Nagare(nn.Module):
         return v * torch.zeros_like(v).scatter_(-1, idx, 1.0)
 
     def init_state(self, B):
-        return torch.zeros(B, self.N), torch.zeros(B, self.N, self.deg), None, None
+        return self.E.new_zeros(B, self.N), self.E.new_zeros(B, self.N, self.deg), None, None
 
     def step(self, state, d, write: bool = True, decay: bool = True, rel=None, now_read: bool = True,
              now_write: bool = True, d_prev=None):
@@ -221,7 +222,7 @@ class Nagare(nn.Module):
             norm = 1.0 + (zn * zn).sum(-1)
             if self.rls:
                 if Pm is None:
-                    Pm = torch.eye(self.deg).expand(zn.shape[0], self.N, self.deg, self.deg) / RLS_DELTA
+                    Pm = torch.eye(self.deg, dtype=zn.dtype, device=zn.device).expand(zn.shape[0], self.N, self.deg, self.deg) / RLS_DELTA
                 Pa = (Pm @ zn[..., None]).squeeze(-1)                       # P_i a_i
                 gk = Pa / (1.0 + (zn * Pa).sum(-1))[..., None]               # RLS gain
                 inc = eps[..., None] * gk
@@ -249,8 +250,8 @@ class Nagare(nn.Module):
     def forward(self, x, return_state=False, hook=None, think: int = 1):
         B, T = x.shape
         state = self.init_state(B)
-        zeros = torch.zeros(B, self.N)
-        win = (Medium.oracle_window(x, self.tag_k)
+        zeros = self.E.new_zeros(B, self.N)
+        win = (Medium.oracle_window(x.cpu(), self.tag_k).to(x.device)
                if self.now == "oracle" or self.now_fade is not None else None)
         V = self.E.shape[0]
         hist = [zeros] * self.taps                    # drive delay line for the gate (taps arms only)
@@ -264,7 +265,7 @@ class Nagare(nn.Module):
             else:
                 d = zeros
             if win is not None and "rel" not in ctrl:
-                ctrl["rel"] = win[:, t] if t < T else torch.zeros(B)
+                ctrl["rel"] = win[:, t] if t < T else zeros[:, 0]
             if self.taps:
                 ctrl["d_prev"] = torch.stack(hist)
                 hist = [d] + hist[:-1]
@@ -277,7 +278,7 @@ class Nagare(nn.Module):
         the readout of z_{t+1} is the prediction at position t. No teacher, no think step."""
         B, T = x.shape
         state = self.init_state(B)
-        zeros = torch.zeros(B, self.N)
+        zeros = self.E.new_zeros(B, self.N)
         V = self.E.shape[0]
         hist = [zeros] * self.taps
         ys = []

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "name": "nagare-gdn-rank-one-factorization",
+  "story": "Factor S(I-beta*k*k^T) into S-beta*(S*k)*k^T. Seek at least 5 percent lower process wall time with at most 10 percent more measured memory on an identical workload. Numerical forward/gradient equivalence is checked separately.",
+  "budgets": {"peak_memory_bytes": "110%", "wall_seconds": "95%"},
+  "rules": ["Identical stdout and finite forward/backward passes. No network, training data changes, or algorithmic approximation."]
+}
