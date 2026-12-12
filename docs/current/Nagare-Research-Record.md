@@ -117,6 +117,20 @@ Working brief: `Nagare-Research-Mandate.md`. Reference architecture (N5k) stays 
 
 **6. Next + cost.** E1 regime-shift (EN→DE bytes, CPU tens of minutes, uses existing corpus + ablation harness) is the cheapest test of whether the boundary mechanism transfers or re-specializes — run next, no approval needed (within approved gate-basis scope). E3 rule-flip design queued behind it. No full-budget campaigns; sweep parked.
 
+## Iteration 8 (2026-12-12): E2 savings + E3 rule-flip (fixed 32-pair sets)
+
+**E2 design note.** The first E2 attempt (16 fixed pairs) ceilinged by step 100 in all arms — no measurable transient (recorded as a design failure, not a result). Hardened to 32 pairs at length 128 with 25-step probes; the intact-arm partial output from an interrupted run reproduced exactly (A1 0.19/0.74, finalB 0.63), confirming determinism of the finding below.
+
+**1. Discovered (`e2_savings.py`, `e2_savings.json`; `e3_flip.py`, `e3_flip.json`).** Savings exist but belong to slow weights, not plasticity: A2 reaches 1.0 by step 25 in ALL arms (intact, no-write, GRU) against A1 curves needing 75–100+ steps — re-acquisition is 3–4x faster everywhere, including the recurrent-only control. E3 agrees: continued (standard->flipped) hits 1.0 by step 25 while fresh needs ~75–100. Plasticity's distinctive signatures point the other way: (a) forward transfer — intact learns novel set B far faster after A (B[25] 0.61 vs A1[25] 0.19) while no-write starts B slower than A1 (0.03 vs 0.14); (b) catastrophic forgetting — intact ends at finalB 0.63 (replicated across runs: 0.6675 then 0.6315) while no-write and GRU hold 1.0/1.0. The fast machinery accelerates new acquisition and erases old associations in slow weights; the slow-weights-only arm reuses without forgetting.
+
+**2. Eliminated.** "Savings require plasticity" (no-write saves equally); "plasticity protects prior knowledge" (only the plastic arm forgets); "relearning needs ~100 steps" (continued needs <=25; E3 fresh needs ~100).
+
+**3. Uncertain.** Whether B-forgetting is gate-driven (write policy from A misapplied) or slow-weight overwrite via plastic-shaped gradients — separable by freezing gates at the A→B boundary (queued probe); whether E3's speedup is relevant-prior vs more-total-training (unrelated-prior control queued).
+
+**4/5. Objectives and position.** Sharpest mandate result so far on the state-vs-capability distinction: the medium re-specializes fast (E3 <=25 steps, E2 forward transfer) but cannot hold two specializations (B forgotten). Adaptive re-specialization: partially demonstrated (fast); adaptive organization (keep both): absent. Competitive reading unchanged — GRU acquires fastest from scratch (0.97 at step 25) and forgets nothing.
+
+**6. Next + cost.** Gate-freeze-at-boundary probe (does intact keep B if the gate is locked at A→B? distinguishes gate vs gradient cause; short retrain, CPU). Then the unrelated-prior control for E3. No new campaigns; sweep parked.
+
 ## Iteration 7 (2026-12-12): E1 regime shift (EN→DE bytes)
 
 **1. Discovered (`e1_shift.py`, `e1_shift.json`; frozen 10k checkpoints, matched DE data).** Zero-shot: tie on accuracy (N5k 0.267 vs GRU 0.261, both collapsed from EN levels) but N5k better calibrated (3.06 vs 3.50 nats, 0.63 bits/byte). Plasticity HURTS zero-shot transfer: intact 0.2672 < no-write 0.2739 — EN-learned writes actively interfere in the new regime (frozen == no-write again). The gate basis transfers: boundary preference intact on German (ws 0.38 highest, alpha 0.011), sparser still after adaptation (ws 0.28, nonprint 0.10). Adaptation over 500 matched steps: GRU 2.02→1.69, N5k 2.15→1.88 with a shared data-order bump at step 400 — GRU re-adapts faster and further; post-adaptation gap ≈0.19 nats, similar to the EN gap.
