@@ -29,7 +29,9 @@ def fixed_sets(seed=0, P=32, vocab=1024):
     g = torch.Generator().manual_seed(seed)
     half = vocab // 2
     keys = torch.randperm(half - 1, generator=g)[: 2 * P].reshape(2, P) + 1
-    vals = torch.randint(half, vocab, (2, P), generator=g)
+    # Values sampled WITHOUT replacement across both sets: disjoint value
+    # populations, as documented (2026-12-12 audit found randint overlap).
+    vals = (torch.randperm(half, generator=g)[: 2 * P] + half).reshape(2, P)
     return (keys[0], vals[0]), (keys[1], vals[1])
 
 
@@ -96,7 +98,7 @@ def main():
     ap.add_argument("--output", type=Path, required=True)
     ap.add_argument("--steps", type=int, default=800)
     ap.add_argument("--batch", type=int, default=32)
-    ap.add_argument("--train-len", type=int, default=64)
+    ap.add_argument("--train-len", type=int, default=128)
     ap.add_argument("--probe-every", type=int, default=100)
     ap.add_argument("--a2-nowrite", action="store_true",
                     help="consolidation probe: relearn A in phase A2 with writes disabled")
@@ -105,8 +107,9 @@ def main():
     args = ap.parse_args()
     torch.set_num_threads(1)
     setA, setB = fixed_sets()
+    assert 4 * 32 <= args.train_len, "need train_len>=128 for 32 pairs (no query room)"
     result = {"scope": "E2 A-B-A savings; fixed disjoint pair-sets, native-dynamics eval",
-              "design": {"steps_per_phase": args.steps, "pairs_per_set": 32, "vocab": 1024}}
+              "design": {**vars(args), "vocab": 1024}}
     want = set(args.arms.split(",")) if args.arms != "all" else None
     for spec, label, no_write in (("N5k:64", "n5k_intact", False),
                                   ("N5k:64", "n5k_nowrite", True),

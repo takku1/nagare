@@ -159,6 +159,20 @@ Working brief: `Nagare-Research-Mandate.md`. Reference architecture (N5k) stays 
 
 **6. Next + cost.** Partial-plasticity A2 (cap write magnitude rather than binary on/off; tests the shield dose-response; CPU). Then revisit whether any coexistence regime exists. No campaigns; sweep parked.
 
+## Iteration 11 (2026-12-12): E5 online capability — plasticity necessary, not just helpful
+
+**Design note.** E2/E3 used fixed bindings, and the scramble probe (`memorization_probe.py`: scrambled-study accuracy 1.0 = normal) proved those runs measured slow-weight memorization, not computation. E5 samples fresh bindings every episode, so memorization is impossible — the study phase must be read. This supersedes E2/E3's savings/forgetting numbers as capability evidence (they stand only as association-memory results). Generator issues fixed in passing: values now sampled without replacement (audit found 1 overlap), full args in metadata, default length guarded.
+
+**1. Discovered (`e5_online.py`, `e5_online.json`; P=16 online, N=64, 800 steps/phase).** Only the plastic path learns: intact A1 climbs 0.00@200 → 0.34@400 → 0.68@800 while no-write stays at chance (0.002) in every phase and GRU:64 stalls at 0.05 despite 58k params vs 38k. Plasticity is NECESSARY here, not merely helpful — the slow-only control learns literally nothing. Interference is real at capability level: B-phase (flipped, barely learnable: 0.06 at 800) knocks standard-order skill from 0.68 to 0.13. Relearning is fast and exceeds: A2 rebuilds 0.13 → 0.87, above A1's trajectory. The shield/forgetting pattern from E2 reappears in capability form: B destroys, A2 rebuilds higher.
+
+**2. Eliminated.** "Slow weights alone acquire online binding" (0.002 flat); "matched-param GRU learns it" (0.05); "E2/E3 measured computation" (scramble probe: study-independent); "B-phase preserves A" (0.68 → 0.13).
+
+**3. Uncertain.** Whether GRU:128+ learns it (control is size-matched-ish, not capability-matched); whether flipped is intrinsically harder or A-blocked; whether A2's overshoot (0.87 > 0.68) is transfer or just more total standard-order steps; single seed throughout.
+
+**4/5. Objectives and position.** First capability that ONLY the adaptive path demonstrates among tested arms — the competitive reading flips from all prior iterations: on memorization GRU wins, on online binding GRU scores 0.05. Absolute level (0.87) is modest and slow (800 steps), and efficiency still favors alternatives that cannot do the task at all — which is precisely the "different kind of computation" hypothesis from the mandate. No architectural change proposed.
+
+**6. Next + cost.** Larger-GRU control (decides "plasticity vs scale"; one 800-step run, CPU); B-phase hardness probe (flipped-from-scratch at N=64: is B unlearnable or A-blocked?); A2-overshoot decomposition. No campaigns; sweep parked.
+
 ## Iteration 7 (2026-12-12): E1 regime shift (EN→DE bytes)
 
 **1. Discovered (`e1_shift.py`, `e1_shift.json`; frozen 10k checkpoints, matched DE data).** Zero-shot: tie on accuracy (N5k 0.267 vs GRU 0.261, both collapsed from EN levels) but N5k better calibrated (3.06 vs 3.50 nats, 0.63 bits/byte). Plasticity HURTS zero-shot transfer: intact 0.2672 < no-write 0.2739 — EN-learned writes actively interfere in the new regime (frozen == no-write again). The gate basis transfers: boundary preference intact on German (ws 0.38 highest, alpha 0.011), sparser still after adaptation (ws 0.28, nonprint 0.10). Adaptation over 500 matched steps: GRU 2.02→1.69, N5k 2.15→1.88 with a shared data-order bump at step 400 — GRU re-adapts faster and further; post-adaptation gap ≈0.19 nats, similar to the EN gap.
