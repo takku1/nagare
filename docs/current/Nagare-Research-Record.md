@@ -125,11 +125,27 @@ Working brief: `Nagare-Research-Mandate.md`. Reference architecture (N5k) stays 
 
 **2. Eliminated.** "Savings require plasticity" (no-write saves equally); "plasticity protects prior knowledge" (only the plastic arm forgets); "relearning needs ~100 steps" (continued needs <=25; E3 fresh needs ~100).
 
+**Correction to the E3 claim (unrelated-prior control, `e3_flip_unrelated.json`).** Prior-B-then-flipped-A reaches 0.73 at step 25 vs fresh 0.28 vs same-prior 1.0. The 4x speedup decomposes: ~0.45 from warmup/general prior (continued-unrelated vs fresh, same optimizer state carried over — confounded, not pure knowledge), ~0.27 relevance-specific (same vs unrelated prior, both warmed up). The Iteration 8 "relevant experience" reading was overstated; most of the early boost needs no relevant content. An optimizer-reset control is still required to separate warmup from knowledge.
+
 **3. Uncertain.** Whether B-forgetting is gate-driven (write policy from A misapplied) or slow-weight overwrite via plastic-shaped gradients — separable by freezing gates at the A→B boundary (queued probe); whether E3's speedup is relevant-prior vs more-total-training (unrelated-prior control queued).
 
 **4/5. Objectives and position.** Sharpest mandate result so far on the state-vs-capability distinction: the medium re-specializes fast (E3 <=25 steps, E2 forward transfer) but cannot hold two specializations (B forgotten). Adaptive re-specialization: partially demonstrated (fast); adaptive organization (keep both): absent. Competitive reading unchanged — GRU acquires fastest from scratch (0.97 at step 25) and forgets nothing.
 
 **6. Next + cost.** Gate-freeze-at-boundary probe (does intact keep B if the gate is locked at A→B? distinguishes gate vs gradient cause; short retrain, CPU). Then the unrelated-prior control for E3. No new campaigns; sweep parked.
+
+## Iteration 9 (2026-12-12): E4 lifecycle — gate freeze + accessibility split
+
+**Procedural note.** E4 launched without `--probe-every 25` (default 100), so all acquisition curves ceilinged from the first probe —gatefrozen/staticgate learning-speed comparisons are lost. The final-eval answers below do not need transients. Rerunning only for curve shapes is deferred as low value.
+
+**1. Discovered (`e4_lifecycle.py`, `e4_lifecycle.json`).** (a) Gate freeze does NOT rescue B: gatefrozen ends at 0.58 vs intact 0.63 — the forgetting is slow-weight overwrite via plastic-shaped gradients, not B-phase gate re-specialization. (b) A random static gate forgets LESS (0.77) than the learned gate: active learned writing drives more interference, consistent with (a). (c) Accessibility split: the same intact weights score B=0.63 with writes on but B=0.007 with writes off, while A=1.0 under both. B's trace is retrievable only through live plastic dynamics; A's survives without them. Storage loss vs accessibility loss is now measured, not hypothesized: A is consolidated (dynamics-independent), B is accessible-only-through-plasticity. (d) No-write eval of all arms gives A=1.0 — the slow weights hold A in every case; only B's status varies.
+
+**2. Eliminated.** "Gate re-specialization causes forgetting" (frozen gate forgets equally); "B's trace is erased" (intact dynamics retrieve it at 0.63); "a learned gate is needed for acquisition" (static random gate learns all phases to 1.0 — with the E2 caveat that the learned gate does accelerate transfer to novel sets, 0.61 vs 0.03 at B[25]).
+
+**3. Uncertain.** Whether B's dynamics-dependent trace can be converted into dynamics-independent storage (the consolidation question, now precisely posed); whether the static gate's lower interference generalizes; optimizer-state confound on all transfer-speed claims (reset control queued).
+
+**4/5. Objectives and position.** The lifecycle now has measured stages: acquisition (all arms), stabilization (A: dynamics-independent; B: dynamics-dependent only), coexistence (fails: B overwritten), reactivation (works via plasticity, fails without it). No arm demonstrates consolidation of B or multi-set coexistence. The missing CLS leg diagnosis stands: with the fast store wiped per episode and the gate frozen out as the cause, the overwrite happens in slow weights during plastic B-phase training.
+
+**6. Next + cost.** Optimizer-reset transfer control (separates warmup from knowledge; rerun E3 arms with fresh Adam state; CPU, ~20 min). Then a consolidation probe proper: does B survive if A2 is trained with writes disabled (reuse without overwriting)? Both cheap; no campaigns; sweep parked.
 
 ## Iteration 7 (2026-12-12): E1 regime shift (EN→DE bytes)
 

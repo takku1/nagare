@@ -74,16 +74,19 @@ def main():
     ap.add_argument("--batch", type=int, default=32)
     ap.add_argument("--train-len", type=int, default=64)
     ap.add_argument("--probe-every", type=int, default=100)
+    ap.add_argument("--prior", choices=("same", "unrelated"), default="same",
+                    help="same: standard-A then flipped-A; unrelated: standard-B then flipped-A")
     args = ap.parse_args()
     torch.set_num_threads(1)
-    setA, _ = fixed_sets()
+    setA, setB = fixed_sets()
+    prior = setA if args.prior == "same" else setB
     result = {"scope": "E3 standard->swapped rule flip; same pairs, flipped order",
-              "design": {"steps_per_phase": args.steps, "pairs": 32}}
+              "design": {"steps_per_phase": args.steps, "pairs": 32, "prior": args.prior}}
     # Continued: standard then flipped.
     torch.manual_seed(100)
     m = make("N5k:64", 1024, 1024)
     t0 = time.time()
-    c1 = train_on(m, episodes, setA, args.steps, args.batch, args.train_len, 1000,
+    c1 = train_on(m, episodes, prior, args.steps, args.batch, args.train_len, 1000,
                   probe_every=args.probe_every)
     c2 = train_on(m, episodes_swapped, setA, args.steps, args.batch, args.train_len, 2000,
                   probe_every=args.probe_every)
